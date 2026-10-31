@@ -15,14 +15,14 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 4220,
-        "narrator_untranslated_or_ambiguous": 3074,
+        "narrator_untranslated_or_ambiguous": 2534,
         "text_ar_present": 5274,
         "matn_ar_present": 5274,
         "isnad_ar_present": 4996,
         "grade_ar_present": 5193,
         "source_reference_missing": 5274,
         "url_source_present": 5274,
-        "narrator_exact_match_arabic_suggestion": 1146,
+        "narrator_exact_match_arabic_suggestion": 1686,
         "narrator_missing": 1054,
         "isnad_ar_missing": 278,
         "grade_ar_missing": 81
@@ -45,9 +45,9 @@
         "source_reference_missing": 1322,
         "url_source_present": 1322,
         "narrator_present": 565,
-        "narrator_untranslated_or_ambiguous": 487,
-        "isnad_ar_missing": 101,
-        "narrator_exact_match_arabic_suggestion": 78
+        "narrator_untranslated_or_ambiguous": 277,
+        "narrator_exact_match_arabic_suggestion": 288,
+        "isnad_ar_missing": 101
       }
     },
     {
@@ -60,14 +60,14 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 1305,
-        "narrator_untranslated_or_ambiguous": 1297,
+        "narrator_untranslated_or_ambiguous": 1282,
         "text_ar_present": 1374,
         "matn_ar_present": 1374,
         "isnad_ar_present": 1338,
         "grade_ar_missing": 1374,
         "source_reference_missing": 1374,
         "url_source_present": 1374,
-        "narrator_exact_match_arabic_suggestion": 8,
+        "narrator_exact_match_arabic_suggestion": 23,
         "isnad_ar_missing": 36,
         "narrator_missing": 69
       }
@@ -82,14 +82,14 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 7163,
-        "narrator_exact_match_arabic_suggestion": 2678,
+        "narrator_exact_match_arabic_suggestion": 3912,
         "text_ar_present": 7252,
         "matn_ar_present": 7252,
         "isnad_ar_present": 6819,
         "grade_ar_missing": 7252,
         "source_reference_missing": 7252,
         "url_source_present": 7252,
-        "narrator_untranslated_or_ambiguous": 4485,
+        "narrator_untranslated_or_ambiguous": 3251,
         "isnad_ar_missing": 433,
         "narrator_missing": 89
       }
@@ -148,14 +148,14 @@
       "repeated_number_value_count": 43,
       "field_counts": {
         "narrator_present": 1157,
-        "narrator_exact_match_arabic_suggestion": 336,
+        "narrator_exact_match_arabic_suggestion": 555,
         "text_ar_present": 1557,
         "matn_ar_present": 1556,
         "isnad_ar_missing": 1322,
         "grade_ar_missing": 1557,
         "source_reference_missing": 1053,
         "url_source_present": 1557,
-        "narrator_untranslated_or_ambiguous": 821,
+        "narrator_untranslated_or_ambiguous": 602,
         "narrator_missing": 400,
         "source_reference_present": 504,
         "isnad_ar_present": 235,
@@ -205,14 +205,14 @@
       "repeated_number_value_count": 4,
       "field_counts": {
         "narrator_present": 4228,
-        "narrator_exact_match_arabic_suggestion": 41,
+        "narrator_exact_match_arabic_suggestion": 705,
         "text_ar_present": 4339,
         "matn_ar_present": 4339,
         "isnad_ar_present": 4252,
         "grade_ar_missing": 4339,
         "source_reference_missing": 4339,
         "url_source_present": 4339,
-        "narrator_untranslated_or_ambiguous": 4187,
+        "narrator_untranslated_or_ambiguous": 3523,
         "isnad_ar_missing": 87,
         "narrator_missing": 111
       }
@@ -234,7 +234,7 @@
       "repeated_number_value_count": 6,
       "field_counts": {
         "narrator_present": 1764,
-        "narrator_untranslated_or_ambiguous": 1763,
+        "narrator_untranslated_or_ambiguous": 1754,
         "text_ar_present": 1846,
         "matn_ar_present": 1846,
         "isnad_ar_present": 751,
@@ -243,7 +243,7 @@
         "url_source_present": 1846,
         "isnad_ar_missing": 1095,
         "narrator_missing": 82,
-        "narrator_exact_match_arabic_suggestion": 1
+        "narrator_exact_match_arabic_suggestion": 10
       }
     },
     {
@@ -264,8 +264,8 @@
         "url_source_present": 5306,
         "isnad_ar_present": 482,
         "narrator_present": 2810,
-        "narrator_untranslated_or_ambiguous": 2137,
-        "narrator_exact_match_arabic_suggestion": 673,
+        "narrator_untranslated_or_ambiguous": 2020,
+        "narrator_exact_match_arabic_suggestion": 790,
         "grade_ar_missing": 503,
         "source_reference_present": 1
       }
@@ -280,7 +280,7 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 3020,
-        "narrator_untranslated_or_ambiguous": 2273,
+        "narrator_untranslated_or_ambiguous": 1724,
         "text_ar_present": 3087,
         "matn_ar_present": 3087,
         "isnad_ar_present": 2638,
@@ -288,7 +288,7 @@
         "source_reference_missing": 3087,
         "url_source_present": 3087,
         "isnad_ar_missing": 449,
-        "narrator_exact_match_arabic_suggestion": 747,
+        "narrator_exact_match_arabic_suggestion": 1296,
         "narrator_missing": 67
       }
     },
@@ -302,7 +302,7 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 5652,
-        "narrator_untranslated_or_ambiguous": 5494,
+        "narrator_untranslated_or_ambiguous": 4472,
         "text_ar_present": 5754,
         "matn_ar_present": 5754,
         "isnad_ar_present": 5483,
@@ -310,8 +310,8 @@
         "source_reference_missing": 5754,
         "url_source_present": 5754,
         "narrator_missing": 102,
-        "isnad_ar_missing": 271,
-        "narrator_exact_match_arabic_suggestion": 158
+        "narrator_exact_match_arabic_suggestion": 1180,
+        "isnad_ar_missing": 271
       }
     },
     {
@@ -346,7 +346,7 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 40,
-        "narrator_untranslated_or_ambiguous": 38,
+        "narrator_untranslated_or_ambiguous": 36,
         "text_ar_present": 40,
         "matn_ar_present": 40,
         "isnad_ar_present": 24,
@@ -355,7 +355,7 @@
         "url_source_present": 40,
         "isnad_ar_missing": 16,
         "source_reference_missing": 1,
-        "narrator_exact_match_arabic_suggestion": 2
+        "narrator_exact_match_arabic_suggestion": 4
       }
     },
     {
@@ -368,7 +368,7 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 1852,
-        "narrator_untranslated_or_ambiguous": 1036,
+        "narrator_untranslated_or_ambiguous": 700,
         "text_ar_present": 1896,
         "matn_ar_present": 1896,
         "isnad_ar_present": 949,
@@ -378,7 +378,7 @@
         "isnad_ar_missing": 947,
         "narrator_missing": 44,
         "source_reference_missing": 415,
-        "narrator_exact_match_arabic_suggestion": 816
+        "narrator_exact_match_arabic_suggestion": 1152
       }
     },
     {
@@ -416,8 +416,8 @@
         "source_reference_missing": 402,
         "url_source_present": 402,
         "narrator_present": 278,
-        "narrator_exact_match_arabic_suggestion": 104,
-        "narrator_untranslated_or_ambiguous": 174,
+        "narrator_exact_match_arabic_suggestion": 134,
+        "narrator_untranslated_or_ambiguous": 144,
         "isnad_ar_missing": 21,
         "matn_ar_missing": 7
       }
@@ -436,14 +436,14 @@
       "repeated_number_value_count": 3,
       "field_counts": {
         "narrator_present": 3770,
-        "narrator_untranslated_or_ambiguous": 2742,
+        "narrator_exact_match_arabic_suggestion": 1564,
         "text_ar_present": 3954,
         "matn_ar_present": 3954,
         "isnad_ar_present": 3901,
         "grade_ar_missing": 3954,
         "source_reference_missing": 3954,
         "url_source_present": 3954,
-        "narrator_exact_match_arabic_suggestion": 1028,
+        "narrator_untranslated_or_ambiguous": 2206,
         "narrator_missing": 184,
         "isnad_ar_missing": 53
       }
@@ -451,14 +451,14 @@
   ],
   "totals": {
     "narrator_present": 37866,
-    "narrator_untranslated_or_ambiguous": 30041,
+    "narrator_untranslated_or_ambiguous": 24558,
     "text_ar_present": 46891,
     "matn_ar_present": 46883,
     "isnad_ar_present": 36882,
     "grade_ar_present": 9996,
     "source_reference_missing": 44827,
     "url_source_present": 46891,
-    "narrator_exact_match_arabic_suggestion": 7825,
+    "narrator_exact_match_arabic_suggestion": 13308,
     "narrator_missing": 9025,
     "isnad_ar_missing": 10009,
     "grade_ar_missing": 36895,
@@ -477,32 +477,8 @@
       "occurrences": 593
     },
     {
-      "value": "Aishah",
-      "occurrences": 503
-    },
-    {
-      "value": "Ibn `Abbas",
-      "occurrences": 478
-    },
-    {
-      "value": "Ibn 'Abbas",
-      "occurrences": 448
-    },
-    {
-      "value": "Ibn 'Umar",
-      "occurrences": 435
-    },
-    {
-      "value": "It was narrated that Abu Hurairah",
-      "occurrences": 385
-    },
-    {
       "value": "the Prophet",
       "occurrences": 332
-    },
-    {
-      "value": "Ibn `Umar",
-      "occurrences": 323
     },
     {
       "value": "God's messenger",
@@ -513,76 +489,8 @@
       "occurrences": 315
     },
     {
-      "value": "It was narrated that 'Aishah",
-      "occurrences": 296
-    },
-    {
-      "value": "It was narrated from Abu Hurairah that the Messenger of Allah",
-      "occurrences": 274
-    },
-    {
-      "value": "A'isha",
-      "occurrences": 234
-    },
-    {
-      "value": "AbuHurayrah",
-      "occurrences": 192
-    },
-    {
-      "value": "Abdullah bin `Umar",
-      "occurrences": 181
-    },
-    {
-      "value": "It was narrated that Ibn 'Abbas",
-      "occurrences": 168
-    },
-    {
-      "value": "Anas b. Malik",
-      "occurrences": 160
-    },
-    {
-      "value": "Jabir bin `Abdullah",
-      "occurrences": 160
-    },
-    {
-      "value": "Abu Hurayra",
-      "occurrences": 158
-    },
-    {
-      "value": "It was narrated that Anas bin Malik",
-      "occurrences": 142
-    },
-    {
-      "value": "Ibn Umar",
-      "occurrences": 139
-    },
-    {
-      "value": "It was narrated that Anas",
-      "occurrences": 131
-    },
-    {
-      "value": "It was narrated that Jabir",
-      "occurrences": 124
-    },
-    {
       "value": "It is",
       "occurrences": 122
-    },
-    {
-      "value": "It was narrated that Ibn 'Umar",
-      "occurrences": 119
-    },
-    {
-      "value": "Abu Sa`id Al-Khudri",
-      "occurrences": 117
-    },
-    {
-      "value": "Abu Sa'id al-Khudri",
-      "occurrences": 112
-    },
-    {
-      "value": "Ibn Mas'ud",
-      "occurrences": 108
     },
     {
       "value": "It was narrated from Abu Hurairah that the Prophet",
@@ -595,10 +503,6 @@
     {
       "value": "God's Messenger",
       "occurrences": 97
-    },
-    {
-      "value": "Umm Salamah",
-      "occurrences": 96
     },
     {
       "value": "isha",
@@ -867,6 +771,102 @@
     {
       "value": "Thabit",
       "occurrences": 27
+    },
+    {
+      "value": "It was narrated from Ibn 'Umar that the Messenger of Allah",
+      "occurrences": 27
+    },
+    {
+      "value": "Thawban",
+      "occurrences": 26
+    },
+    {
+      "value": "Samurah",
+      "occurrences": 26
+    },
+    {
+      "value": "Az-Zuhri",
+      "occurrences": 26
+    },
+    {
+      "value": "Abu Juhaifa",
+      "occurrences": 26
+    },
+    {
+      "value": "Jabir bin Samurah",
+      "occurrences": 26
+    },
+    {
+      "value": "Buraida",
+      "occurrences": 25
+    },
+    {
+      "value": "that The Messenger of Allah said",
+      "occurrences": 25
+    },
+    {
+      "value": "It was narrated from Salim that his father",
+      "occurrences": 25
+    },
+    {
+      "value": "Usamah bin Zaid",
+      "occurrences": 24
+    },
+    {
+      "value": "Yahya",
+      "occurrences": 24
+    },
+    {
+      "value": "Qais",
+      "occurrences": 24
+    },
+    {
+      "value": "Abu Wail",
+      "occurrences": 24
+    },
+    {
+      "value": "Jabir b. Abdullah",
+      "occurrences": 24
+    },
+    {
+      "value": "Abu Hurairah narrated that the Prophet",
+      "occurrences": 24
+    },
+    {
+      "value": "Qatadah",
+      "occurrences": 23
+    },
+    {
+      "value": "Al-Bara' bin 'Azib",
+      "occurrences": 23
+    },
+    {
+      "value": "Amr",
+      "occurrences": 23
+    },
+    {
+      "value": "It was narrated that `Ali",
+      "occurrences": 23
+    },
+    {
+      "value": "Usama bin Zaid",
+      "occurrences": 23
+    },
+    {
+      "value": "Abu Salama",
+      "occurrences": 23
+    },
+    {
+      "value": "It was narrated from Jabir that the Messenger of Allah",
+      "occurrences": 23
+    },
+    {
+      "value": "Abu Ayyub",
+      "occurrences": 22
+    },
+    {
+      "value": "Tawus",
+      "occurrences": 22
     }
   ]
 }
