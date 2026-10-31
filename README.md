@@ -50,6 +50,11 @@
 - [سجل المصادر المنظم بصيغة JSON](data/source-registry.json)
 - [مخطط التحقق من سجل الحديث (JSON Schema)](schema/hadith-record.schema.json)
 - [قالب سجل حديث فارغ](templates/hadith-record.template.json)
+- [تأسيس قاعدة بيانات الفهرسة العلمية](docs/DATABASE_FOUNDATION.md)
+- [سجل المؤلفين الأولي](data/authors.json)
+- [قاموس تصنيفات الكتب](data/book-categories.json)
+- [فهرس الكتب الأولي](data/books.json)
+- [مخطط التحقق من بيانات الفهرسة](schema/catalog.schema.json)
 
 ## حالة المشروع
 
