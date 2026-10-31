@@ -1,5 +1,5 @@
 name: Audit and Arabic enrichment of imported hadith data
-# Rebuilds a separate, reversible review layer; never edits source snapshots. Mapping or comparison changes trigger a fresh report.
+# Rebuilds a separate, reversible review layer; never edits source snapshots. Mapping or comparison changes trigger a fresh report with a small Bukhari sample for manual review.
 
 on:
   workflow_dispatch:
