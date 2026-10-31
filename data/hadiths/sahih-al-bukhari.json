@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "sahih-al-bukhari",
+  "book_title": "صحيح البخاري",
+  "notice": "نص الرواية منقول مع النسبة إلى ويكي مصدر وفق الرخصة الظاهرة في صفحة المصدر CC BY-SA 4.0. جرى التحقق من موضع الرواية ومتنها بمقارنة مصدر مستقل. الحكم الحديثي معروض من مصدره منفصلاً عن مصدر المتن.",
+  "hadiths": [
+    {
+      "record_id": "bukhari-1",
+      "hadith_number": "1",
+      "book_section": "كتاب بدء الوحي",
+      "chapter": "باب كيف كان بدء الوحي إلى رسول الله ﷺ",
+      "narrator": "عمر بن الخطاب رضي الله عنه",
+      "matn_raw": "حدثنا الحميدي عبد الله بن الزبير قال: حدثنا سفيان قال: حدثنا يحيى بن سعيد الأنصاري قال: أخبرني محمد بن إبراهيم التيمي أنه سمع علقمة بن وقاص الليثي يقول: سمعت عمر بن الخطاب رضي الله تعالى عنه على المنبر قال: سمعت رسول الله ﷺ يقول: إنما الأعمال بالنيات وإنما لكل امرئ ما نوى فمن كانت هجرته إلى دنيا يصيبها أو إلى امرأة ينكحها فهجرته إلى ما هاجر إليه.",
+      "text_source": {
+        "source_name": "ويكي مصدر، صحيح البخاري/كتاب بدء الوحي",
+        "book_title": "صحيح البخاري",
+        "author": "محمد بن إسماعيل البخاري",
+        "editor": null,
+        "publisher": null,
+        "edition": "النص الرقمي بويكي مصدر؛ لا تُنسب إليه طبعة ورقية محددة",
+        "book_section": "كتاب بدء الوحي، باب كيف كان بدء الوحي إلى رسول الله ﷺ",
+        "hadith_number": "1",
+        "volume": null,
+        "page": null,
+        "source_url": "https://ar.wikisource.org/wiki/صحيح_البخاري/كتاب_بدء_الوحي",
+        "retrieved_at": "2026-10-31",
+        "source_version": "ويكي مصدر، آخر تعديل ظاهر للصفحة 2023-10-11"
+      },
+      "text_verification": [
+        {
+          "source_name": "موسوعة الحديث - الرئاسة العامة للبحوث العلمية والإفتاء (HadithWeb)",
+          "source_url": "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=5",
+          "note": "مطابقة متن الحديث ورقمه وإسناده في أول كتاب بدء الوحي."
+        }
+      ],
+      "gradings": [
+        {
+          "grader_name": "موسوعة الأحاديث النبوية (HadeethEnc)",
+          "grading_text_raw": "صحيح",
+          "grading_source_title": "موسوعة الأحاديث النبوية - حديث إنما الأعمال بالنيات",
+          "grading_source_url": "https://hadeethenc.com/ar/browse/hadith/66511",
+          "reference_number": "الأربعون النووية، الحديث الأول؛ وتذكر المراجع صحيح البخاري (1) وصحيح مسلم (1907)"
+        }
+      ],
+      "rights": {
+        "rights_holder": "مساهمو ويكي مصدر للنص الرقمي المشار إليه",
+        "license_name": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "permission_status": "granted",
+        "rights_status": "verified_for_intended_use",
+        "attribution_text": "المصدر: ويكي مصدر، صحيح البخاري/كتاب بدء الوحي. النص منشور وفق رخصة CC BY-SA 4.0. عند إعادة الاستخدام يجب النسبة إلى المصدر، وربط الرخصة، وبيان أي تعديل، وإتاحة المشتقات وفق الرخصة نفسها.",
+        "attribution_url": "https://ar.wikisource.org/wiki/صحيح_البخاري/كتاب_بدء_الوحي",
+        "reuse_restrictions": [
+          "إظهار النسبة والرابط إلى المصدر",
+          "إظهار رابط رخصة CC BY-SA 4.0",
+          "بيان التعديلات إن وجدت",
+          "توزيع أي عمل مشتق وفق الرخصة نفسها"
+        ],
+        "terms_checked_at": "2026-10-31",
+        "permission_evidence_url": "https://ar.wikisource.org/wiki/صحيح_البخاري/كتاب_بدء_الوحي"
+      },
+      "review": {
+        "status": "approved-for-publication",
+        "created_at": "2026-10-31",
+        "updated_at": "2026-10-31",
+        "reviewed_at": "2026-10-31",
+        "reviewer": "مراجعة مصدرية أولية للمشروع",
+        "change_log": [
+          "إدراج الرواية رقم 1 من كتاب بدء الوحي",
+          "مطابقة المتن مع مصدر مستقل من HadithWeb",
+          "فصل مصدر المتن عن مصدر الحكم الحديثي",
+          "تسجيل رخصة صفحة ويكي مصدر ومتطلبات النسبة والمشاركة بالمثل"
+        ]
+      }
+    }
+  ]
+}
