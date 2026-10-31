@@ -142,8 +142,8 @@ def main():
             "record_count_actual": len(records),
             "book_count": len(books) if isinstance(books, list) else 0,
             "chapter_count_detected": len(chapters),
-            "duplicate_hadith_number_values": duplicate_numbers[:100],
-            "duplicate_hadith_number_value_count": len(duplicate_numbers),
+            "repeated_number_values_across_collection_not_proven_duplicates": duplicate_numbers[:100],
+            "repeated_number_value_count": len(duplicate_numbers),
             "field_counts": dict(stats),
         }
         report["collections"].append(entry)
