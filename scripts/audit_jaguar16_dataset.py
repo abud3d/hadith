@@ -108,6 +108,14 @@ def walk_records(node):
 def is_arabic(value):
     return isinstance(value, str) and bool(re.search(r"[\u0600-\u06ff]", value))
 
+def normalize_arabic(value):
+    if not isinstance(value, str):
+        return ""
+    value = value.replace("ـ", "")
+    value = "".join(ch for ch in value if unicodedata.category(ch) != "Mn")
+    value = re.sub(r"[\\s\\W_]+", "", value, flags=re.UNICODE)
+    return value
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     report = {
@@ -180,6 +188,34 @@ def main():
             totals[key] += value
         totals["hadith_records"] += len(records)
         totals["collections"] += 1
+    # Compare the already-reviewed Bukhari records with the imported snapshot.
+    # This is a comparison aid, not a new approval decision.
+    approved_path = pathlib.Path("data/hadiths/sahih-al-bukhari.json")
+    if approved_path.exists():
+        approved = json.loads(approved_path.read_text(encoding="utf-8"))
+        imported_bukhari = json.loads((ROOT / "bukhari.json").read_text(encoding="utf-8"))
+        by_number = collections.defaultdict(list)
+        for rec in walk_records(imported_bukhari):
+            by_number[str(rec.get("hadith_number", ""))].append(rec)
+        comparisons = []
+        for trusted in approved.get("hadiths", []):
+            number = str(trusted.get("hadith_number", ""))
+            matches = by_number.get(number, [])
+            imported = matches[0] if len(matches) == 1 else None
+            trusted_text = trusted.get("matn_raw", "")
+            comparisons.append({
+                "trusted_record_id": trusted.get("record_id"),
+                "hadith_number": number,
+                "imported_matches_for_number": len(matches),
+                "imported_reference": imported.get("reference") if imported else None,
+                "imported_url_source": imported.get("url_source") if imported else None,
+                "narrator_original": imported.get("narrator") if imported else None,
+                "narrator_ar_suggestion": NARRATORS.get(imported.get("narrator")) if imported else None,
+                "full_text_matches_after_arabic_normalization": bool(imported and normalize_arabic(trusted_text) == normalize_arabic(imported.get("text_ar", ""))),
+                "matn_field_matches_after_arabic_normalization": bool(imported and normalize_arabic(trusted_text) == normalize_arabic(imported.get("matn_ar", ""))),
+                "status": "comparison_only_requires_human_source_review",
+            })
+        report["existing_bukhari_record_comparisons"] = comparisons
     report["totals"] = dict(totals)
     report["untranslated_narrator_values_top_100"] = [
         {"value": name, "occurrences": count} for name, count in unmatched.most_common(100)
