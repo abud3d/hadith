@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/abud3d/hadith/blob/main/schema/catalog.schema.json",
+  "title": "Hadith Bibliographic Catalog",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "books"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "books": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "book_id",
+          "title_ar",
+          "author_id",
+          "category_ids",
+          "primary_category_id",
+          "bibliographic_status"
+        ],
+        "properties": {
+          "book_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "title_ar": {
+            "type": "string",
+            "minLength": 1
+          },
+          "author_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "alternate_titles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "category_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "primary_category_id": {
+            "type": "string"
+          },
+          "bibliographic_status": {
+            "enum": [
+              "candidate",
+              "needs_review",
+              "verified"
+            ]
+          },
+          "verification_source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "edition_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rights_status": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": true
+}
