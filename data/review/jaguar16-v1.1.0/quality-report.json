@@ -11,8 +11,8 @@
       "record_count_actual": 5274,
       "book_count": 43,
       "chapter_count_detected": 1887,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 4220,
         "narrator_untranslated_or_ambiguous": 3074,
@@ -34,8 +34,8 @@
       "record_count_actual": 1322,
       "book_count": 57,
       "chapter_count_detected": 575,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_missing": 757,
         "text_ar_present": 1322,
@@ -56,8 +56,8 @@
       "record_count_actual": 1374,
       "book_count": 8,
       "chapter_count_detected": 0,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 1305,
         "narrator_untranslated_or_ambiguous": 1297,
@@ -78,8 +78,8 @@
       "record_count_actual": 7252,
       "book_count": 97,
       "chapter_count_detected": 3570,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 7163,
         "narrator_exact_match_arabic_suggestion": 2678,
@@ -100,7 +100,7 @@
       "record_count_actual": 1557,
       "book_count": 16,
       "chapter_count_detected": 18,
-      "duplicate_hadith_number_values": [
+      "repeated_number_values_across_collection_not_proven_duplicates": [
         "532",
         "533",
         "782",
@@ -145,7 +145,7 @@
         "1431",
         "1432"
       ],
-      "duplicate_hadith_number_value_count": 43,
+      "repeated_number_value_count": 43,
       "field_counts": {
         "narrator_present": 1157,
         "narrator_exact_match_arabic_suggestion": 336,
@@ -168,8 +168,8 @@
       "record_count_actual": 3406,
       "book_count": 24,
       "chapter_count_detected": 0,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_missing": 3406,
         "text_ar_present": 3406,
@@ -186,8 +186,8 @@
       "record_count_actual": 0,
       "book_count": 0,
       "chapter_count_detected": 0,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {}
     },
     {
@@ -196,13 +196,13 @@
       "record_count_actual": 4339,
       "book_count": 38,
       "chapter_count_detected": 1515,
-      "duplicate_hadith_number_values": [
+      "repeated_number_values_across_collection_not_proven_duplicates": [
         "2464",
         "2476",
         "2477",
         "2528"
       ],
-      "duplicate_hadith_number_value_count": 4,
+      "repeated_number_value_count": 4,
       "field_counts": {
         "narrator_present": 4228,
         "narrator_exact_match_arabic_suggestion": 41,
@@ -223,7 +223,7 @@
       "record_count_actual": 1846,
       "book_count": 61,
       "chapter_count_detected": 0,
-      "duplicate_hadith_number_values": [
+      "repeated_number_values_across_collection_not_proven_duplicates": [
         "1",
         "2",
         "3",
@@ -231,7 +231,7 @@
         "5",
         "13"
       ],
-      "duplicate_hadith_number_value_count": 6,
+      "repeated_number_value_count": 6,
       "field_counts": {
         "narrator_present": 1764,
         "narrator_untranslated_or_ambiguous": 1763,
@@ -252,8 +252,8 @@
       "record_count_actual": 5306,
       "book_count": 29,
       "chapter_count_detected": 254,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_missing": 2496,
         "text_ar_present": 5306,
@@ -276,8 +276,8 @@
       "record_count_actual": 3087,
       "book_count": 56,
       "chapter_count_detected": 1332,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 3020,
         "narrator_untranslated_or_ambiguous": 2273,
@@ -298,8 +298,8 @@
       "record_count_actual": 5754,
       "book_count": 52,
       "chapter_count_detected": 2527,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 5652,
         "narrator_untranslated_or_ambiguous": 5494,
@@ -320,8 +320,8 @@
       "record_count_actual": 42,
       "book_count": 0,
       "chapter_count_detected": 0,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 42,
         "narrator_untranslated_or_ambiguous": 33,
@@ -342,8 +342,8 @@
       "record_count_actual": 40,
       "book_count": 0,
       "chapter_count_detected": 0,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 40,
         "narrator_untranslated_or_ambiguous": 38,
@@ -364,8 +364,8 @@
       "record_count_actual": 1896,
       "book_count": 20,
       "chapter_count_detected": 368,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 1852,
         "narrator_untranslated_or_ambiguous": 1036,
@@ -387,8 +387,8 @@
       "record_count_actual": 40,
       "book_count": 0,
       "chapter_count_detected": 0,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_missing": 40,
         "text_ar_present": 40,
@@ -405,8 +405,8 @@
       "record_count_actual": 402,
       "book_count": 57,
       "chapter_count_detected": 0,
-      "duplicate_hadith_number_values": [],
-      "duplicate_hadith_number_value_count": 0,
+      "repeated_number_values_across_collection_not_proven_duplicates": [],
+      "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_missing": 124,
         "text_ar_present": 402,
@@ -428,12 +428,12 @@
       "record_count_actual": 3954,
       "book_count": 49,
       "chapter_count_detected": 2199,
-      "duplicate_hadith_number_values": [
+      "repeated_number_values_across_collection_not_proven_duplicates": [
         "2735",
         "3093",
         "3723"
       ],
-      "duplicate_hadith_number_value_count": 3,
+      "repeated_number_value_count": 3,
       "field_counts": {
         "narrator_present": 3770,
         "narrator_untranslated_or_ambiguous": 2742,
