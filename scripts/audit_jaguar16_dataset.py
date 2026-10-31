@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+"""Audit the Jaguar16 snapshot and add conservative Arabic narrator suggestions.
+
+Original imported JSON files are never modified. Only exact, curated name matches
+are emitted into a separate review overlay. Unknown/ambiguous names remain blank.
+"""
+import collections
+import json
+import pathlib
+import re
+import unicodedata
+
+ROOT = pathlib.Path("data/imports/jaguar16-v1.1.0")
+OUT = pathlib.Path("data/review/jaguar16-v1.1.0")
+NARRATORS = {
+    "Umar": "عمر بن الخطاب رضي الله عنه",
+    "Umar bin Al-Khattab": "عمر بن الخطاب رضي الله عنه",
+    "Umar ibn Al-Khattab": "عمر بن الخطاب رضي الله عنه",
+    "Aisha": "عائشة أم المؤمنين رضي الله عنها",
+    "Aisha bint Abu Bakr": "عائشة أم المؤمنين رضي الله عنها",
+    "Abu Huraira": "أبو هريرة رضي الله عنه",
+    "Abu Hurairah": "أبو هريرة رضي الله عنه",
+    "Abu Sa'id Al-Khudri": "أبو سعيد الخدري رضي الله عنه",
+    "Abu Saeed Al-Khudri": "أبو سعيد الخدري رضي الله عنه",
+    "Anas": "أنس بن مالك رضي الله عنه",
+    "Anas bin Malik": "أنس بن مالك رضي الله عنه",
+    "Anas ibn Malik": "أنس بن مالك رضي الله عنه",
+    "Ibn Abbas": "عبد الله بن عباس رضي الله عنهما",
+    "Abdullah ibn Abbas": "عبد الله بن عباس رضي الله عنهما",
+    "Abdullah bin Abbas": "عبد الله بن عباس رضي الله عنهما",
+    "Abdullah ibn Masood": "عبد الله بن مسعود رضي الله عنه",
+    "Abdullah bin Mas'ud": "عبد الله بن مسعود رضي الله عنه",
+    "Abdullah bin Masud": "عبد الله بن مسعود رضي الله عنه",
+    "Abdullah": None,
+    "Abu Musa": "أبو موسى الأشعري رضي الله عنه",
+    "Abu Musa Al-Ashari": "أبو موسى الأشعري رضي الله عنه",
+    "Jabir": "جابر بن عبد الله رضي الله عنهما",
+    "Jabir bin Abdullah": "جابر بن عبد الله رضي الله عنهما",
+    "Jabir ibn Abdullah": "جابر بن عبد الله رضي الله عنهما",
+    "Abu Bakr": "أبو بكر الصديق رضي الله عنه",
+    "Ali": "علي بن أبي طالب رضي الله عنه",
+    "Ali bin Abi Talib": "علي بن أبي طالب رضي الله عنه",
+    "Abu Dharr": "أبو ذر الغفاري رضي الله عنه",
+    "Abu Dharr Al-Ghifari": "أبو ذر الغفاري رضي الله عنه",
+    "Hudhaifa": "حذيفة بن اليمان رضي الله عنه",
+    "Hudhaifah": "حذيفة بن اليمان رضي الله عنه",
+    "Salama": "سلمة بن الأكوع رضي الله عنه",
+    "Salama bin Al-Akwa": "سلمة بن الأكوع رضي الله عنه",
+    "Abdullah bin Umar": "عبد الله بن عمر رضي الله عنهما",
+    "Abdullah ibn Umar": "عبد الله بن عمر رضي الله عنهما",
+    "Abdullah bin Amr": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+    "Abdullah ibn Amr": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+    "Abu Qatada": "أبو قتادة الأنصاري رضي الله عنه",
+    "Abu Qatadah": "أبو قتادة الأنصاري رضي الله عنه",
+    "Abu Darda": "أبو الدرداء رضي الله عنه",
+    "Abu al-Darda": "أبو الدرداء رضي الله عنه",
+    "Zaid bin Thabit": "زيد بن ثابت رضي الله عنه",
+    "Zayd bin Thabit": "زيد بن ثابت رضي الله عنه",
+    "Umm Salama": "أم سلمة رضي الله عنها",
+    "Umm Habiba": "أم حبيبة رضي الله عنها",
+    "Abu Rafi": "أبو رافع رضي الله عنه",
+    "Abu Rafi'": "أبو رافع رضي الله عنه",
+    "Abu Talha": "أبو طلحة الأنصاري رضي الله عنه",
+    "Abu Talhah": "أبو طلحة الأنصاري رضي الله عنه",
+    "It is": None,
+    "the mother of the faithful": None,
+}
+
+def walk_records(node):
+    if isinstance(node, dict):
+        if "hadith_number" in node and any(k in node for k in ("text_ar", "matn_ar", "isnad_ar")):
+            yield node
+        for value in node.values():
+            yield from walk_records(value)
+    elif isinstance(node, list):
+        for value in node:
+            yield from walk_records(value)
+
+def is_arabic(value):
+    return isinstance(value, str) and bool(re.search(r"[\\u0600-\\u06ff]", value))
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    report = {
+        "dataset": "Jaguar16/open-hadith-data",
+        "release": "v1.1.0",
+        "purpose": "structural audit and conservative Arabic metadata enrichment",
+        "important": "Research aid only. Does not verify hadith wording, authenticity, completeness, numbering, rights, or publication permission.",
+        "original_files_modified": False,
+        "collections": [],
+        "totals": {},
+    }
+    suggestions = []
+    totals = collections.Counter()
+    unmatched = collections.Counter()
+    for path in sorted(ROOT.glob("*.json")):
+        if path.name == "manifest.json":
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        cid = data.get("collection", {}).get("id", path.stem)
+        records = list(walk_records(data))
+        seen_numbers = collections.Counter(str(r.get("hadith_number", "")) for r in records)
+        duplicate_numbers = [n for n, count in seen_numbers.items() if n and count > 1]
+        stats = collections.Counter()
+        for rec in records:
+            narrator = rec.get("narrator")
+            if narrator:
+                stats["narrator_present"] += 1
+                if is_arabic(narrator):
+                    stats["narrator_already_arabic"] += 1
+                elif narrator in NARRATORS and NARRATORS[narrator]:
+                    stats["narrator_exact_match_arabic_suggestion"] += 1
+                    suggestions.append({
+                        "collection_id": cid,
+                        "hadith_number": str(rec.get("hadith_number", "")),
+                        "reference": rec.get("reference"),
+                        "narrator_original": narrator,
+                        "narrator_ar": NARRATORS[narrator],
+                        "url_source": rec.get("url_source"),
+                        "status": "suggested_exact_dictionary_match_not_independently_verified",
+                    })
+                else:
+                    stats["narrator_untranslated_or_ambiguous"] += 1
+                    unmatched[narrator] += 1
+            else:
+                stats["narrator_missing"] += 1
+            for field in ("text_ar", "matn_ar", "isnad_ar", "grade_ar", "source_reference", "url_source"):
+                if rec.get(field) not in (None, ""):
+                    stats[field + "_present"] += 1
+                else:
+                    stats[field + "_missing"] += 1
+            if rec.get("text_ar") and not is_arabic(rec.get("text_ar")):
+                stats["text_ar_without_arabic_characters"] += 1
+        books = data.get("books") or []
+        chapters = []
+        for book in books if isinstance(books, list) else []:
+            if isinstance(book, dict):
+                chapters.extend(book.get("chapters") or [])
+        entry = {
+            "collection_id": cid,
+            "collection_name_ar": data.get("collection", {}).get("name_ar"),
+            "record_count_actual": len(records),
+            "book_count": len(books) if isinstance(books, list) else 0,
+            "chapter_count_detected": len(chapters),
+            "duplicate_hadith_number_values": duplicate_numbers[:100],
+            "duplicate_hadith_number_value_count": len(duplicate_numbers),
+            "field_counts": dict(stats),
+        }
+        report["collections"].append(entry)
+        for key, value in stats.items():
+            totals[key] += value
+        totals["hadith_records"] += len(records)
+        totals["collections"] += 1
+    report["totals"] = dict(totals)
+    report["untranslated_narrator_values_top_100"] = [
+        {"value": name, "occurrences": count} for name, count in unmatched.most_common(100)
+    ]
+    (OUT / "quality-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    (OUT / "narrator-arabic-suggestions.json").write_text(json.dumps({
+        "status": "review_suggestions_only",
+        "method": "exact match against a small curated dictionary; no fuzzy matching",
+        "matched_records": len(suggestions),
+        "suggestions": suggestions,
+    }, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    (OUT / "narrator-map.json").write_text(json.dumps(NARRATORS, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    print(json.dumps({"collections": totals["collections"], "records": totals["hadith_records"], "arabic_narrator_suggestions": len(suggestions), "unmapped_narrator_values": len(unmatched)}, ensure_ascii=False))
+
+if __name__ == "__main__":
+    main()
