@@ -112,6 +112,10 @@ def normalize_arabic(value):
     if not isinstance(value, str):
         return ""
     value = value.replace("ـ", "")
+    value = value.replace("ﷺ", "صلى الله عليه وسلم")
+    value = value.replace("رضي الله تعالى عنه", "رضي الله عنه")
+    value = value.replace("رضي الله تعالى عنها", "رضي الله عنها")
+    value = value.replace("رضى الله", "رضي الله")
     value = "".join(ch for ch in value if unicodedata.category(ch) != "Mn")
     value = re.sub(r"[\s\W_]+", "", value, flags=re.UNICODE)
     return value
@@ -203,6 +207,14 @@ def main():
             matches = by_number.get(number, [])
             imported = matches[0] if len(matches) == 1 else None
             trusted_text = trusted.get("matn_raw", "")
+            trusted_matn = ""
+            extraction_rule = "not_extracted"
+            if trusted.get("record_id") == "bukhari-1" and "يقول:" in trusted_text:
+                trusted_matn = trusted_text.rsplit("يقول:", 1)[1]
+                extraction_rule = "text_after_final_yقول_marker"
+            elif trusted.get("record_id") == "bukhari-2" and "فقال رسول الله ﷺ:" in trusted_text:
+                trusted_matn = trusted_text.split("فقال رسول الله ﷺ:", 1)[1].split("قالت عائشة", 1)[0]
+                extraction_rule = "prophetic_reply_before_isha_comment"
             comparisons.append({
                 "trusted_record_id": trusted.get("record_id"),
                 "hadith_number": number,
@@ -212,13 +224,15 @@ def main():
                 "narrator_original": imported.get("narrator") if imported else None,
                 "narrator_ar_suggestion": NARRATORS.get(imported.get("narrator")) if imported else None,
                 "full_text_matches_after_arabic_normalization": bool(imported and normalize_arabic(trusted_text) == normalize_arabic(imported.get("text_ar", ""))),
-                "matn_field_matches_after_arabic_normalization": bool(imported and normalize_arabic(trusted_text) == normalize_arabic(imported.get("matn_ar", ""))),
+                "matn_field_matches_after_arabic_normalization": bool(imported and trusted_matn and normalize_arabic(trusted_matn) == normalize_arabic(imported.get("matn_ar", ""))),
+                "trusted_matn_extraction_rule": extraction_rule,
                 "approved_text_raw": trusted_text,
                 "imported_text_ar": imported.get("text_ar") if imported else None,
                 "imported_matn_ar": imported.get("matn_ar") if imported else None,
                 "imported_isnad_ar": imported.get("isnad_ar") if imported else None,
                 "normalized_lengths": {
                     "approved": len(normalize_arabic(trusted_text)),
+                    "approved_matn": len(normalize_arabic(trusted_matn)),
                     "imported_full_text": len(normalize_arabic(imported.get("text_ar", ""))) if imported else 0,
                     "imported_matn": len(normalize_arabic(imported.get("matn_ar", ""))) if imported else 0,
                 },
