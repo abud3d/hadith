@@ -91,6 +91,11 @@ NARRATORS = {
     "It was narrated from Abu Hurairah that the Prophet": "أبو هريرة رضي الله عنه",
     "Abu Hurairah narrated that the Messenger of Allah": "أبو هريرة رضي الله عنه",
     "Abdullah ibn Amr ibn al-'As": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+    "Jabir bin 'Abdullah Al-Ansari": "جابر بن عبد الله الأنصاري رضي الله عنه",
+    "Jabir bin 'Abdullah": "جابر بن عبد الله رضي الله عنهما",
+    "Said bin Jubair": "سعيد بن جبير رحمه الله",
+    "Sa'id bin Jubair": "سعيد بن جبير رحمه الله",
+    "Abdullah bin 'Abbas": "عبد الله بن عباس رضي الله عنهما",
     "It is": None,
     "the mother of the faithful": None,
 }
