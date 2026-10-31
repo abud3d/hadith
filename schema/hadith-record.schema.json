@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/abud3d/hadith/blob/main/schema/hadith-record.schema.json",
+  "title": "Hadith Record",
+  "description": "A single narration record. Text provenance, grading provenance, and reuse rights are recorded separately.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["record_id", "matn", "text_source", "gradings", "rights", "review"],
+  "properties": {
+    "record_id": { "type": "string", "minLength": 1 },
+    "matn": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["raw"],
+      "properties": {
+        "raw": { "type": "string", "minLength": 1, "description": "Exact source text; do not silently edit." },
+        "display": { "type": ["string", "null"] },
+        "normalization_notes": { "type": ["string", "null"] },
+        "variants": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "narrator": { "type": ["string", "null"] },
+    "text_source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "source_name"],
+      "properties": {
+        "source_id": { "type": "string", "minLength": 1 },
+        "source_name": { "type": "string", "minLength": 1 },
+        "book_title": { "type": ["string", "null"] },
+        "author": { "type": ["string", "null"] },
+        "editor": { "type": ["string", "null"] },
+        "publisher": { "type": ["string", "null"] },
+        "edition": { "type": ["string", "null"] },
+        "publication_year": { "type": ["integer", "null"] },
+        "book_category": { "type": ["string", "null"] },
+        "book_section": { "type": ["string", "null"] },
+        "hadith_number": { "type": ["string", "null"] },
+        "volume": { "type": ["string", "null"] },
+        "page": { "type": ["string", "null"] },
+        "source_url": { "type": ["string", "null"], "format": "uri" },
+        "retrieved_at": { "type": ["string", "null"], "format": "date-time" },
+        "source_version": { "type": ["string", "null"] }
+      }
+    },
+    "gradings": {
+      "type": "array",
+      "description": "Keep each scholar's grading as a separate record; never merge conflicting gradings.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["grader_name", "grading_text_raw", "grading_source_title"],
+        "properties": {
+          "grader_name": { "type": "string", "minLength": 1 },
+          "grading_text_raw": { "type": "string", "minLength": 1 },
+          "grading_source_title": { "type": "string", "minLength": 1 },
+          "grading_source_url": { "type": ["string", "null"], "format": "uri" },
+          "reference_number": { "type": ["string", "null"] },
+          "volume": { "type": ["string", "null"] },
+          "page": { "type": ["string", "null"] },
+          "retrieved_at": { "type": ["string", "null"], "format": "date-time" }
+        }
+      }
+    },
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rights_status", "permission_status"],
+      "properties": {
+        "rights_holder": { "type": ["string", "null"] },
+        "license_name": { "type": ["string", "null"] },
+        "license_url": { "type": ["string", "null"], "format": "uri" },
+        "permission_status": {
+          "type": "string",
+          "enum": ["unknown", "not_requested", "requested", "granted", "denied", "not_required"]
+        },
+        "rights_status": {
+          "type": "string",
+          "enum": ["not_verified", "under_review", "verified_for_intended_use", "restricted"]
+        },
+        "attribution_text": { "type": ["string", "null"] },
+        "attribution_url": { "type": ["string", "null"], "format": "uri" },
+        "reuse_restrictions": { "type": "array", "items": { "type": "string" } },
+        "terms_checked_at": { "type": ["string", "null"], "format": "date" },
+        "permission_evidence_url": { "type": ["string", "null"], "format": "uri" }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["pending-source", "rights-review", "verified-source", "approved-for-publication", "needs-review", "withdrawn"]
+        },
+        "created_at": { "type": ["string", "null"], "format": "date-time" },
+        "updated_at": { "type": ["string", "null"], "format": "date-time" },
+        "reviewed_at": { "type": ["string", "null"], "format": "date-time" },
+        "reviewer": { "type": ["string", "null"] },
+        "change_log": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}
