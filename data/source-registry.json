@@ -11,13 +11,27 @@
       "api_url": "https://dorar.net/api-services/hadith",
       "terms_url": "https://dorar.net/index.php/api-services/terms",
       "source_type": "hadith_database",
-      "potential_data": ["matn", "narrator", "grader", "grading_text", "book_reference", "source_record_url"],
+      "potential_data": [
+        "matn",
+        "narrator",
+        "grader",
+        "grading_text",
+        "book_reference",
+        "source_record_url"
+      ],
       "access_method": "official_api",
       "access_status": "approval_required",
       "rights_status": "not_verified",
       "permitted_operations": [],
-      "prohibited_or_unapproved_operations": ["bulk_import", "public_republication"],
-      "attribution_requirements": ["credit_source", "show_original_record_link", "preserve_grading_text_and_context"],
+      "prohibited_or_unapproved_operations": [
+        "bulk_import",
+        "public_republication"
+      ],
+      "attribution_requirements": [
+        "credit_source",
+        "show_original_record_link",
+        "preserve_grading_text_and_context"
+      ],
       "last_terms_reviewed_at": null,
       "permission_evidence_url": null,
       "implementation_note": "Do not call the API or import records until written approval and the current terms have been reviewed."
@@ -30,13 +44,26 @@
       "api_url": "https://sunnah.com/developers",
       "terms_url": "https://sunnah.com/",
       "source_type": "hadith_database",
-      "potential_data": ["matn", "book", "chapter", "hadith_number", "narrator", "reference"],
+      "potential_data": [
+        "matn",
+        "book",
+        "chapter",
+        "hadith_number",
+        "narrator",
+        "reference"
+      ],
       "access_method": "official_api_or_written_permission",
       "access_status": "api_key_required",
       "rights_status": "not_verified",
       "permitted_operations": [],
-      "prohibited_or_unapproved_operations": ["website_scraping", "bulk_collection_republication"],
-      "attribution_requirements": ["credit_source", "link_to_original_record"],
+      "prohibited_or_unapproved_operations": [
+        "website_scraping",
+        "bulk_collection_republication"
+      ],
+      "attribution_requirements": [
+        "credit_source",
+        "link_to_original_record"
+      ],
       "last_terms_reviewed_at": null,
       "permission_evidence_url": null,
       "implementation_note": "Request API access and confirm current storage and display permissions before importing or republishing any data."
@@ -49,16 +76,64 @@
       "api_url": null,
       "terms_url": "https://hadeethenc.com/",
       "source_type": "hadith_content_and_explanations",
-      "potential_data": ["matn", "explanation", "benefits", "translations", "references"],
+      "potential_data": [
+        "matn",
+        "explanation",
+        "benefits",
+        "translations",
+        "references"
+      ],
       "access_method": "source_terms_and_permission_review",
       "access_status": "review_required",
       "rights_status": "not_verified",
       "permitted_operations": [],
-      "prohibited_or_unapproved_operations": ["modified_republication", "bulk_import_without_permission"],
-      "attribution_requirements": ["credit_hadeethenc", "preserve_content_without_modification_if_reuse_is_authorized", "show_version_when_required", "keep_content_updated"],
+      "prohibited_or_unapproved_operations": [
+        "modified_republication",
+        "bulk_import_without_permission"
+      ],
+      "attribution_requirements": [
+        "credit_hadeethenc",
+        "preserve_content_without_modification_if_reuse_is_authorized",
+        "show_version_when_required",
+        "keep_content_updated"
+      ],
       "last_terms_reviewed_at": null,
       "permission_evidence_url": null,
       "implementation_note": "Confirm the current reuse policy, exact content scope, version requirements, and whether the intended website display is permitted."
+    },
+    {
+      "source_id": "wikisource-bukhari",
+      "name_ar": "ويكي مصدر - صحيح البخاري/كتاب بدء الوحي",
+      "name_en": "Wikisource - Sahih al-Bukhari, Book of Revelation",
+      "website_url": "https://ar.wikisource.org/wiki/صحيح_البخاري/كتاب_بدء_الوحي",
+      "api_url": null,
+      "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_type": "digitized_classical_text",
+      "potential_data": [
+        "matn",
+        "book_section",
+        "hadith_number"
+      ],
+      "access_method": "public_page_with_explicit_license",
+      "access_status": "public",
+      "rights_status": "verified_for_intended_use",
+      "permitted_operations": [
+        "republication_with_CC_BY_SA_4_0_attribution"
+      ],
+      "prohibited_or_unapproved_operations": [
+        "removing_attribution",
+        "applying_incompatible_license_to_derivatives"
+      ],
+      "attribution_requirements": [
+        "credit_wikisource",
+        "link_original_page",
+        "link_CC_BY_SA_4_0",
+        "indicate_changes",
+        "share_alike"
+      ],
+      "last_terms_reviewed_at": "2026-10-31",
+      "permission_evidence_url": "https://ar.wikisource.org/wiki/صحيح_البخاري/كتاب_بدء_الوحي",
+      "implementation_note": "Use only content covered by the page license; preserve attribution and ShareAlike requirements. A specific print edition is not claimed."
     }
   ]
 }
