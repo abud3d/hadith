@@ -154,12 +154,18 @@
         "available_grading"
       ],
       "access_method": "pinned_release_archive",
-      "access_status": "research_only_not_imported",
+      "access_status": "imported_research_snapshot_not_approved_for_publication",
       "rights_status": "under_review",
-      "permitted_operations": [],
+      "permitted_operations": [
+        "local_research",
+        "structural_quality_audit",
+        "non_public_arabic_metadata_enrichment"
+      ],
       "prohibited_or_unapproved_operations": [
-        "automatic_bulk_import_before_provenance_and_terms_review",
-        "treating_dataset_grading_as_independently_verified"
+        "public_republication",
+        "treating_dataset_grading_as_independently_verified",
+        "assuming_upstream_scrape_authorizes_sunnah_com_republication",
+        "replacing_or_merging_with_reviewed_hadith_records"
       ],
       "attribution_requirements": [
         "credit_dataset_repository",
@@ -169,7 +175,7 @@
       ],
       "last_terms_reviewed_at": "2026-10-31",
       "permission_evidence_url": "https://github.com/Jaguar16/open-hadith-data/blob/main/DATA_LICENSE.md",
-      "implementation_note": "The repository states structured data is CC0 and Arabic classical text is public domain, but also states the corpus was automatically extracted from Sunnah.com. The upstream website's terms and record-level provenance must be reconciled before copying the archive into this project. The repository itself warns that completeness and correctness are not guaranteed. Do not import English translations."
+      "implementation_note": "Imported as a pinned Arabic-only research snapshot at data/imports/jaguar16-v1.1.0/. This does not resolve the upstream Sunnah.com extraction/terms question or authorize public republication. Record-level source links are retained. Structural audits and reversible Arabic metadata enrichment may be performed in a separate review layer; original imported files remain immutable."
     },
     {
       "source_id": "mhashim6-open-hadith-data",
