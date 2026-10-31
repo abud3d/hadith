@@ -1,7 +1,7 @@
 {
   "status": "review_suggestions_only",
   "method": "exact match against a small curated dictionary; no fuzzy matching",
-  "matched_records": 13589,
+  "matched_records": 13664,
   "suggestions": [
     {
       "collection_id": "abudawud",
@@ -12947,6 +12947,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "4273",
+      "reference": "Sunan Abi Dawud 4273",
+      "narrator_original": "Sa'id bin Jubair",
+      "narrator_ar": "سعيد بن جبير رحمه الله",
+      "url_source": "https://sunnah.com/abudawud:4273",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "4275",
       "reference": "Sunan Abi Dawud 4275",
       "narrator_original": "Ibn 'Abbas",
@@ -18671,11 +18680,38 @@
     },
     {
       "collection_id": "bukhari",
+      "hadith_number": "4",
+      "reference": "Sahih al-Bukhari 4",
+      "narrator_original": "Jabir bin 'Abdullah Al-Ansari",
+      "narrator_ar": "جابر بن عبد الله الأنصاري رضي الله عنه",
+      "url_source": "https://sunnah.com/bukhari:4",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bukhari",
+      "hadith_number": "5",
+      "reference": "Sahih al-Bukhari 5",
+      "narrator_original": "Said bin Jubair",
+      "narrator_ar": "سعيد بن جبير رحمه الله",
+      "url_source": "https://sunnah.com/bukhari:5",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bukhari",
       "hadith_number": "6",
       "reference": "Sahih al-Bukhari 6",
       "narrator_original": "Ibn 'Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/bukhari:6",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bukhari",
+      "hadith_number": "7",
+      "reference": "Sahih al-Bukhari 7",
+      "narrator_original": "Abdullah bin 'Abbas",
+      "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
+      "url_source": "https://sunnah.com/bukhari:7",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -18901,6 +18937,15 @@
       "narrator_original": "Abu Huraira",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/bukhari:50",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bukhari",
+      "hadith_number": "51",
+      "reference": "Sahih al-Bukhari 51",
+      "narrator_original": "Abdullah bin 'Abbas",
+      "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
+      "url_source": "https://sunnah.com/bukhari:51",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -26717,6 +26762,15 @@
     },
     {
       "collection_id": "bukhari",
+      "hadith_number": "1855",
+      "reference": "Sahih al-Bukhari 1855",
+      "narrator_original": "Abdullah bin 'Abbas",
+      "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
+      "url_source": "https://sunnah.com/bukhari:1855",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bukhari",
       "hadith_number": "1856",
       "reference": "Sahih al-Bukhari 1856",
       "narrator_original": "Ibn `Abbas",
@@ -32914,6 +32968,15 @@
       "narrator_original": "Ali",
       "narrator_ar": "علي بن أبي طالب رضي الله عنه",
       "url_source": "https://sunnah.com/bukhari:3113",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bukhari",
+      "hadith_number": "3114",
+      "reference": "Sahih al-Bukhari 3114",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bukhari:3114",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -47372,6 +47435,15 @@
     },
     {
       "collection_id": "bukhari",
+      "hadith_number": "6299",
+      "reference": "Sahih al-Bukhari 6299",
+      "narrator_original": "Said bin Jubair",
+      "narrator_ar": "سعيد بن جبير رحمه الله",
+      "url_source": "https://sunnah.com/bukhari:6299",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bukhari",
       "hadith_number": "6301",
       "reference": "Sahih al-Bukhari 6301",
       "narrator_original": "Abu Huraira",
@@ -54167,6 +54239,15 @@
     },
     {
       "collection_id": "bulugh",
+      "hadith_number": "126",
+      "reference": "Bulugh al-Maram 126",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:126",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
       "hadith_number": "128",
       "reference": "Bulugh al-Maram 128",
       "narrator_original": "Ali",
@@ -54226,6 +54307,15 @@
       "narrator_original": "Ali",
       "narrator_ar": "علي بن أبي طالب رضي الله عنه",
       "url_source": "https://sunnah.com/bulugh:135",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
+      "hadith_number": "136",
+      "reference": "Bulugh al-Maram 136",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:136",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -55463,6 +55553,15 @@
     },
     {
       "collection_id": "bulugh",
+      "hadith_number": "451",
+      "reference": "Bulugh al-Maram 451",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:451",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
       "hadith_number": "454",
       "reference": "Bulugh al-Maram 454",
       "narrator_original": "Ibn 'Abbas",
@@ -56057,6 +56156,15 @@
     },
     {
       "collection_id": "bulugh",
+      "hadith_number": "742",
+      "reference": "Bulugh al-Maram 742",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:742",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
       "hadith_number": "744",
       "reference": "Bulugh al-Maram 744",
       "narrator_original": "Jabir",
@@ -56071,6 +56179,24 @@
       "narrator_original": "Ibn Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/bulugh:769",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
+      "hadith_number": "783",
+      "reference": "Bulugh al-Maram 783",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:783",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
+      "hadith_number": "785",
+      "reference": "Bulugh al-Maram 785",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:785",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -56111,6 +56237,15 @@
     },
     {
       "collection_id": "bulugh",
+      "hadith_number": "793",
+      "reference": "Bulugh al-Maram 793",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:793",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
       "hadith_number": "794",
       "reference": "Bulugh al-Maram 794",
       "narrator_original": "Ibn 'Umar",
@@ -56134,6 +56269,15 @@
       "narrator_original": "Ibn 'Umar",
       "narrator_ar": "عبد الله بن عمر رضي الله عنهما",
       "url_source": "https://sunnah.com/bulugh:802",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
+      "hadith_number": "805",
+      "reference": "Bulugh al-Maram 805",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:805",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -56291,6 +56435,15 @@
     },
     {
       "collection_id": "bulugh",
+      "hadith_number": "836",
+      "reference": "Bulugh al-Maram 836",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:836",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
       "hadith_number": "841",
       "reference": "Bulugh al-Maram 841",
       "narrator_original": "Ibn 'Umar",
@@ -56350,6 +56503,15 @@
       "narrator_original": "Anas bin Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/bulugh:851",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
+      "hadith_number": "852",
+      "reference": "Bulugh al-Maram 852",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:852",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -56489,6 +56651,15 @@
     },
     {
       "collection_id": "bulugh",
+      "hadith_number": "883",
+      "reference": "Bulugh al-Maram 883",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:883",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
       "hadith_number": "885",
       "reference": "Bulugh al-Maram 885",
       "narrator_original": "Abu Hurairah",
@@ -56530,6 +56701,15 @@
       "narrator_original": "Anas",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/bulugh:895",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
+      "hadith_number": "900",
+      "reference": "Bulugh al-Maram 900",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:900",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -57034,6 +57214,15 @@
       "narrator_original": "Abu Sa'id al-Khudri",
       "narrator_ar": "أبو سعيد الخدري رضي الله عنه",
       "url_source": "https://sunnah.com/bulugh:1017",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
+      "hadith_number": "1019",
+      "reference": "Bulugh al-Maram 1019",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:1019",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -58550,6 +58739,15 @@
     },
     {
       "collection_id": "bulugh",
+      "hadith_number": "1483",
+      "reference": "Bulugh al-Maram 1483",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/bulugh:1483",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "bulugh",
       "hadith_number": "1485",
       "reference": "Bulugh al-Maram 1485",
       "narrator_original": "Abu Hurairah",
@@ -58879,6 +59077,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:7",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "11",
+      "reference": "Sunan Ibn Majah 11",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/ibnmajah:11",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -64688,6 +64895,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "3777",
+      "reference": "Sunan Ibn Majah 3777",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/ibnmajah:3777",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "3782",
       "reference": "Sunan Ibn Majah 3782",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -64729,6 +64945,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:3792",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "3800",
+      "reference": "Sunan Ibn Majah 3800",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/ibnmajah:3800",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -86081,6 +86306,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "526",
+      "reference": "Sunan an-Nasa'i 526",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/nasai:526",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "532",
       "reference": "Sunan an-Nasa'i 532",
       "narrator_original": "It was narrated that Ibn 'Abbas",
@@ -87494,6 +87728,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "1396",
+      "reference": "Sunan an-Nasa'i 1396",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/nasai:1396",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "1405",
       "reference": "Sunan an-Nasa'i 1405",
       "narrator_original": "It was narrated that Ibn 'Umar",
@@ -87706,6 +87949,15 @@
       "narrator_original": "It was narrated that Jabir",
       "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
       "url_source": "https://sunnah.com/nasai:1548",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "1554",
+      "reference": "Sunan an-Nasa'i 1554",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/nasai:1554",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -88988,6 +89240,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "2258",
+      "reference": "Sunan an-Nasa'i 2258",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/nasai:2258",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "2263",
       "reference": "Sunan an-Nasa'i 2263",
       "narrator_original": "It was narrated that Jabir",
@@ -89416,6 +89677,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:2482",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "2489",
+      "reference": "Sunan an-Nasa'i 2489",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/nasai:2489",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -91130,6 +91400,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "3298",
+      "reference": "Sunan an-Nasa'i 3298",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/nasai:3298",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "3299",
       "reference": "Sunan an-Nasa'i 3299",
       "narrator_original": "It was narrated that Jabir",
@@ -91832,6 +92111,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "3636",
+      "reference": "Sunan an-Nasa'i 3636",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/nasai:3636",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "3638",
       "reference": "Sunan an-Nasa'i 3638",
       "narrator_original": "It was narrated that Jabir",
@@ -91945,6 +92233,15 @@
       "narrator_original": "It was narrated that Ibn 'Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/nasai:3691",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "3693",
+      "reference": "Sunan an-Nasa'i 3693",
+      "narrator_original": "Abdullah bin 'Abbas",
+      "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
+      "url_source": "https://sunnah.com/nasai:3693",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -93403,6 +93700,15 @@
       "narrator_original": "Zaid bin Thabit",
       "narrator_ar": "زيد بن ثابت رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:4539",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "4547",
+      "reference": "Sunan an-Nasa'i 4547",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/nasai:4547",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -95288,6 +95594,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "5545",
+      "reference": "Sunan an-Nasa'i 5545",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/nasai:5545",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "5548",
       "reference": "Sunan an-Nasa'i 5548",
       "narrator_original": "It was narrated that Ibn 'Abbas",
@@ -95329,6 +95644,15 @@
       "narrator_original": "It was narrated that Ibn 'Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/nasai:5559",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "5560",
+      "reference": "Sunan an-Nasa'i 5560",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/nasai:5560",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -95851,6 +96175,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/riyadussalihin:10",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "riyadussalihin",
+      "hadith_number": "11",
+      "reference": "Riyad as-Salihin 11",
+      "narrator_original": "Abdullah bin 'Abbas",
+      "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
+      "url_source": "https://sunnah.com/riyadussalihin:11",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -96890,6 +97223,15 @@
     },
     {
       "collection_id": "riyadussalihin",
+      "hadith_number": "191",
+      "reference": "Riyad as-Salihin 191",
+      "narrator_original": "Abdullah bin 'Abbas",
+      "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
+      "url_source": "https://sunnah.com/riyadussalihin:191",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "riyadussalihin",
       "hadith_number": "193",
       "reference": "Riyad as-Salihin 193",
       "narrator_original": "Hudhaifah",
@@ -96922,6 +97264,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/riyadussalihin:199",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "riyadussalihin",
+      "hadith_number": "203",
+      "reference": "Riyad as-Salihin 203",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/riyadussalihin:203",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -98141,6 +98492,15 @@
     },
     {
       "collection_id": "riyadussalihin",
+      "hadith_number": "441",
+      "reference": "Riyad as-Salihin 441",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/riyadussalihin:441",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "riyadussalihin",
       "hadith_number": "442",
       "reference": "Riyad as-Salihin 442",
       "narrator_original": "Anas",
@@ -98281,6 +98641,15 @@
       "narrator_original": "Anas bin Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/riyadussalihin:461",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "riyadussalihin",
+      "hadith_number": "463",
+      "reference": "Riyad as-Salihin 463",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/riyadussalihin:463",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -98488,6 +98857,15 @@
       "narrator_original": "Ibn 'Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/riyadussalihin:513",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "riyadussalihin",
+      "hadith_number": "517",
+      "reference": "Riyad as-Salihin 517",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/riyadussalihin:517",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -98704,6 +99082,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/riyadussalihin:561",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "riyadussalihin",
+      "hadith_number": "562",
+      "reference": "Riyad as-Salihin 562",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/riyadussalihin:562",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -99730,6 +100117,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/riyadussalihin:754",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "riyadussalihin",
+      "hadith_number": "755",
+      "reference": "Riyad as-Salihin 755",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/riyadussalihin:755",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -103037,6 +103433,15 @@
     },
     {
       "collection_id": "riyadussalihin",
+      "hadith_number": "1320",
+      "reference": "Riyad as-Salihin 1320",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/riyadussalihin:1320",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "riyadussalihin",
       "hadith_number": "1322",
       "reference": "Riyad as-Salihin 1322",
       "narrator_original": "Anas",
@@ -103933,6 +104338,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/riyadussalihin:1504",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "riyadussalihin",
+      "hadith_number": "1507",
+      "reference": "Riyad as-Salihin 1507",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/riyadussalihin:1507",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -105292,6 +105706,15 @@
       "narrator_original": "Ibn Mas'ud",
       "narrator_ar": "عبد الله بن مسعود رضي الله عنه",
       "url_source": "https://sunnah.com/riyadussalihin:1736",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "riyadussalihin",
+      "hadith_number": "1738",
+      "reference": "Riyad as-Salihin 1738",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/riyadussalihin:1738",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -113315,6 +113738,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "1370",
+      "reference": "Jami` at-Tirmidhi 1370",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:1370",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "1371",
       "reference": "Jami` at-Tirmidhi 1371",
       "narrator_original": "Ibn Abbas",
@@ -113329,6 +113761,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:1377",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1379",
+      "reference": "Jami` at-Tirmidhi 1379",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:1379",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -113522,6 +113963,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "1429",
+      "reference": "Jami` at-Tirmidhi 1429",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:1429",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "1430",
       "reference": "Jami` at-Tirmidhi 1430",
       "narrator_original": "Aishah",
@@ -113662,6 +114112,24 @@
       "narrator_original": "Ibn 'Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/tirmidhi:1462",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1466",
+      "reference": "Jami` at-Tirmidhi 1466",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:1466",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1472",
+      "reference": "Jami` at-Tirmidhi 1472",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:1472",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -113815,6 +114283,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:1512",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1521",
+      "reference": "Jami` at-Tirmidhi 1521",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:1521",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -115943,6 +116420,33 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2092",
+      "reference": "Jami` at-Tirmidhi 2092",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:2092",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2096",
+      "reference": "Jami` at-Tirmidhi 2096",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:2096",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2097",
+      "reference": "Jami` at-Tirmidhi 2097",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:2097",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2102",
       "reference": "Jami` at-Tirmidhi 2102",
       "narrator_original": "Abdullah bin Mas'ud",
@@ -116717,6 +117221,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2475",
+      "reference": "Jami` at-Tirmidhi 2475",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:2475",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2477",
       "reference": "Jami` at-Tirmidhi 2477",
       "narrator_original": "Abu Hurairah",
@@ -117347,6 +117860,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2699",
+      "reference": "Jami` at-Tirmidhi 2699",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:2699",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2700",
       "reference": "Jami` at-Tirmidhi 2700",
       "narrator_original": "Abu Hurairah",
@@ -117698,6 +118220,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2776",
+      "reference": "Jami` at-Tirmidhi 2776",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:2776",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2783",
       "reference": "Jami` at-Tirmidhi 2783",
       "narrator_original": "Ibn 'Umar",
@@ -117986,11 +118517,29 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2857",
+      "reference": "Jami` at-Tirmidhi 2857",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:2857",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2858",
       "reference": "Jami` at-Tirmidhi 2858",
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:2858",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2862",
+      "reference": "Jami` at-Tirmidhi 2862",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:2862",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -118292,6 +118841,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2925",
+      "reference": "Jami` at-Tirmidhi 2925",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:2925",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2928",
       "reference": "Jami` at-Tirmidhi 2928",
       "narrator_original": "Anas",
@@ -118472,6 +119030,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2967",
+      "reference": "Jami` at-Tirmidhi 2967",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:2967",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2976",
       "reference": "Jami` at-Tirmidhi 2976",
       "narrator_original": "Aishah",
@@ -118634,6 +119201,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "3015",
+      "reference": "Jami` at-Tirmidhi 3015",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:3015",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "3030",
       "reference": "Jami` at-Tirmidhi 3030",
       "narrator_original": "Ibn 'Abbas",
@@ -118747,6 +119323,24 @@
       "narrator_original": "Ali",
       "narrator_ar": "علي بن أبي طالب رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:3064",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3065",
+      "reference": "Jami` at-Tirmidhi 3065",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:3065",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3069",
+      "reference": "Jami` at-Tirmidhi 3069",
+      "narrator_original": "Abdullah bin 'Abbas",
+      "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:3069",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -119035,6 +119629,15 @@
       "narrator_original": "Anas",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:3131",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3133",
+      "reference": "Jami` at-Tirmidhi 3133",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:3133",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -121064,6 +121667,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "3684",
+      "reference": "Jami` at-Tirmidhi 3684",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:3684",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "3687",
       "reference": "Jami` at-Tirmidhi 3687",
       "narrator_original": "Ibn 'Umar",
@@ -121262,6 +121874,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "3730",
+      "reference": "Jami` at-Tirmidhi 3730",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:3730",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "3732",
       "reference": "Jami` at-Tirmidhi 3732",
       "narrator_original": "Ibn 'Abbas",
@@ -121289,6 +121910,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "3739",
+      "reference": "Jami` at-Tirmidhi 3739",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:3739",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "3744",
       "reference": "Jami` at-Tirmidhi 3744",
       "narrator_original": "Ali bin Abi Talib",
@@ -121303,6 +121933,15 @@
       "narrator_original": "Jabir",
       "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
       "url_source": "https://sunnah.com/tirmidhi:3745",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3752",
+      "reference": "Jami` at-Tirmidhi 3752",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:3752",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -121456,6 +122095,15 @@
       "narrator_original": "Ibn 'Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/tirmidhi:3784",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3786",
+      "reference": "Jami` at-Tirmidhi 3786",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:3786",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -121739,6 +122387,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "3848",
+      "reference": "Jami` at-Tirmidhi 3848",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:3848",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "3849",
       "reference": "Jami` at-Tirmidhi 3849",
       "narrator_original": "Anas bin Malik",
@@ -121753,6 +122410,15 @@
       "narrator_original": "Anas",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:3850",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3851",
+      "reference": "Jami` at-Tirmidhi 3851",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:3851",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -122050,6 +122716,15 @@
       "narrator_original": "Anas bin Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:3910",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3912",
+      "reference": "Jami` at-Tirmidhi 3912",
+      "narrator_original": "Jabir bin 'Abdullah",
+      "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
+      "url_source": "https://sunnah.com/tirmidhi:3912",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {

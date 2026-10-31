@@ -15,14 +15,14 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 4220,
-        "narrator_untranslated_or_ambiguous": 2461,
+        "narrator_untranslated_or_ambiguous": 2460,
         "text_ar_present": 5274,
         "matn_ar_present": 5274,
         "isnad_ar_present": 4996,
         "grade_ar_present": 5193,
         "source_reference_missing": 5274,
         "url_source_present": 5274,
-        "narrator_exact_match_arabic_suggestion": 1759,
+        "narrator_exact_match_arabic_suggestion": 1760,
         "narrator_missing": 1054,
         "isnad_ar_missing": 278,
         "grade_ar_missing": 81
@@ -82,15 +82,15 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 7163,
-        "narrator_exact_match_arabic_suggestion": 3912,
+        "narrator_exact_match_arabic_suggestion": 3919,
         "text_ar_present": 7252,
         "matn_ar_present": 7252,
         "isnad_ar_present": 6819,
         "grade_ar_missing": 7252,
         "source_reference_missing": 7252,
         "url_source_present": 7252,
-        "narrator_untranslated_or_ambiguous": 3251,
         "isnad_ar_missing": 433,
+        "narrator_untranslated_or_ambiguous": 3244,
         "narrator_missing": 89
       }
     },
@@ -148,14 +148,14 @@
       "repeated_number_value_count": 43,
       "field_counts": {
         "narrator_present": 1157,
-        "narrator_exact_match_arabic_suggestion": 555,
+        "narrator_exact_match_arabic_suggestion": 569,
         "text_ar_present": 1557,
         "matn_ar_present": 1556,
         "isnad_ar_missing": 1322,
         "grade_ar_missing": 1557,
         "source_reference_missing": 1053,
         "url_source_present": 1557,
-        "narrator_untranslated_or_ambiguous": 602,
+        "narrator_untranslated_or_ambiguous": 588,
         "narrator_missing": 400,
         "source_reference_present": 504,
         "isnad_ar_present": 235,
@@ -205,14 +205,14 @@
       "repeated_number_value_count": 4,
       "field_counts": {
         "narrator_present": 4228,
-        "narrator_exact_match_arabic_suggestion": 766,
+        "narrator_exact_match_arabic_suggestion": 769,
         "text_ar_present": 4339,
         "matn_ar_present": 4339,
         "isnad_ar_present": 4252,
         "grade_ar_missing": 4339,
         "source_reference_missing": 4339,
         "url_source_present": 4339,
-        "narrator_untranslated_or_ambiguous": 3462,
+        "narrator_untranslated_or_ambiguous": 3459,
         "isnad_ar_missing": 87,
         "narrator_missing": 111
       }
@@ -302,14 +302,14 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 5652,
-        "narrator_exact_match_arabic_suggestion": 1235,
+        "narrator_exact_match_arabic_suggestion": 1246,
         "text_ar_present": 5754,
         "matn_ar_present": 5754,
         "isnad_ar_present": 5483,
         "grade_ar_missing": 5754,
         "source_reference_missing": 5754,
         "url_source_present": 5754,
-        "narrator_untranslated_or_ambiguous": 4417,
+        "narrator_untranslated_or_ambiguous": 4406,
         "narrator_missing": 102,
         "isnad_ar_missing": 271
       }
@@ -368,7 +368,7 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 1852,
-        "narrator_untranslated_or_ambiguous": 700,
+        "narrator_untranslated_or_ambiguous": 689,
         "text_ar_present": 1896,
         "matn_ar_present": 1896,
         "isnad_ar_present": 949,
@@ -378,7 +378,7 @@
         "isnad_ar_missing": 947,
         "narrator_missing": 44,
         "source_reference_missing": 415,
-        "narrator_exact_match_arabic_suggestion": 1152
+        "narrator_exact_match_arabic_suggestion": 1163
       }
     },
     {
@@ -436,14 +436,14 @@
       "repeated_number_value_count": 3,
       "field_counts": {
         "narrator_present": 3770,
-        "narrator_exact_match_arabic_suggestion": 1655,
+        "narrator_exact_match_arabic_suggestion": 1683,
         "text_ar_present": 3954,
         "matn_ar_present": 3954,
         "isnad_ar_present": 3901,
         "grade_ar_missing": 3954,
         "source_reference_missing": 3954,
         "url_source_present": 3954,
-        "narrator_untranslated_or_ambiguous": 2115,
+        "narrator_untranslated_or_ambiguous": 2087,
         "narrator_missing": 184,
         "isnad_ar_missing": 53
       }
@@ -451,14 +451,14 @@
   ],
   "totals": {
     "narrator_present": 37866,
-    "narrator_untranslated_or_ambiguous": 24277,
+    "narrator_untranslated_or_ambiguous": 24202,
     "text_ar_present": 46891,
     "matn_ar_present": 46883,
     "isnad_ar_present": 36882,
     "grade_ar_present": 9996,
     "source_reference_missing": 44827,
     "url_source_present": 46891,
-    "narrator_exact_match_arabic_suggestion": 13589,
+    "narrator_exact_match_arabic_suggestion": 13664,
     "narrator_missing": 9025,
     "isnad_ar_missing": 10009,
     "grade_ar_missing": 36895,
@@ -579,10 +579,6 @@
     {
       "value": "It was narrated that 'Abdullah",
       "occurrences": 65
-    },
-    {
-      "value": "Jabir bin 'Abdullah",
-      "occurrences": 64
     },
     {
       "value": "Sahl bin Sa`d",
@@ -914,6 +910,10 @@
     },
     {
       "value": "Abdullah bin Mas`ud",
+      "occurrences": 22
+    },
+    {
+      "value": "Hisham",
       "occurrences": 22
     }
   ]
