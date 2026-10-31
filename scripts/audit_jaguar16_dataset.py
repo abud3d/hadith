@@ -190,7 +190,8 @@ def main():
                         "status": "structural_suggestion_only_not_verified",
                     })
                     stats["isnad_exact_segment_suggestion"] += 1
-            # Do not infer a missing matn from the remainder after isnad: it may contain grading or commentary.\n        books = data.get("books") or []
+            # Do not infer a missing matn from the remainder after isnad: it may contain grading or commentary.
+        books = data.get("books") or []
         chapters = []
         for book in books if isinstance(books, list) else []:
             if isinstance(book, dict):
