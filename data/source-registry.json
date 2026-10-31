@@ -134,6 +134,73 @@
       "last_terms_reviewed_at": "2026-10-31",
       "permission_evidence_url": "https://ar.wikisource.org/wiki/صحيح_البخاري/كتاب_بدء_الوحي",
       "implementation_note": "Use only content covered by the page license; preserve attribution and ShareAlike requirements. A specific print edition is not claimed."
+    },
+    {
+      "source_id": "jaguar16-open-hadith-data",
+      "name_ar": "Open Hadith Data — Jaguar16",
+      "name_en": "Open Hadith Data",
+      "website_url": "https://github.com/Jaguar16/open-hadith-data",
+      "api_url": null,
+      "terms_url": "https://github.com/Jaguar16/open-hadith-data/blob/main/DATA_LICENSE.md",
+      "source_type": "third_party_hadith_dataset",
+      "potential_data": [
+        "arabic_matn",
+        "isnad",
+        "narrator",
+        "collection",
+        "book",
+        "chapter",
+        "hadith_number",
+        "available_grading"
+      ],
+      "access_method": "pinned_release_archive",
+      "access_status": "research_only_not_imported",
+      "rights_status": "under_review",
+      "permitted_operations": [],
+      "prohibited_or_unapproved_operations": [
+        "automatic_bulk_import_before_provenance_and_terms_review",
+        "treating_dataset_grading_as_independently_verified"
+      ],
+      "attribution_requirements": [
+        "credit_dataset_repository",
+        "link_upstream_repository_and_release",
+        "preserve_record_level_source_references",
+        "disclose_automatic_extraction_and_unverified_accuracy"
+      ],
+      "last_terms_reviewed_at": "2026-10-31",
+      "permission_evidence_url": "https://github.com/Jaguar16/open-hadith-data/blob/main/DATA_LICENSE.md",
+      "implementation_note": "The repository states structured data is CC0 and Arabic classical text is public domain, but also states the corpus was automatically extracted from Sunnah.com. The upstream website's terms and record-level provenance must be reconciled before copying the archive into this project. The repository itself warns that completeness and correctness are not guaranteed. Do not import English translations."
+    },
+    {
+      "source_id": "mhashim6-open-hadith-data",
+      "name_ar": "Open-Hadith-Data — mhashim6",
+      "name_en": "Open-Hadith-Data",
+      "website_url": "https://github.com/mhashim6/Open-Hadith-Data",
+      "api_url": null,
+      "terms_url": "https://github.com/mhashim6/Open-Hadith-Data/blob/master/LICENSE",
+      "source_type": "third_party_hadith_database",
+      "potential_data": [
+        "arabic_hadith_text",
+        "tashkeel",
+        "elaboration"
+      ],
+      "access_method": "repository_csv_files",
+      "access_status": "research_only_not_imported",
+      "rights_status": "under_review",
+      "permitted_operations": [],
+      "prohibited_or_unapproved_operations": [
+        "bulk_import_without_database_license_compliance",
+        "republication_without_ODbL_and_DBCL_compliance"
+      ],
+      "attribution_requirements": [
+        "credit_dataset_repository",
+        "link_original_data_repository",
+        "comply_with_ODbL_and_DBCL",
+        "document_database_derivation"
+      ],
+      "last_terms_reviewed_at": "2026-10-31",
+      "permission_evidence_url": "https://github.com/mhashim6/Open-Hadith-Data/blob/master/LICENSE",
+      "implementation_note": "The project declares Open Database License 1.0 for the database and Database Contents License for individual contents. Nine collections are advertised. Review share-alike obligations, original CSV provenance, and the separate rights of elaborations before any import."
     }
   ]
 }
