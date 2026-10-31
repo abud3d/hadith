@@ -213,6 +213,15 @@ def main():
                 "narrator_ar_suggestion": NARRATORS.get(imported.get("narrator")) if imported else None,
                 "full_text_matches_after_arabic_normalization": bool(imported and normalize_arabic(trusted_text) == normalize_arabic(imported.get("text_ar", ""))),
                 "matn_field_matches_after_arabic_normalization": bool(imported and normalize_arabic(trusted_text) == normalize_arabic(imported.get("matn_ar", ""))),
+                "approved_text_raw": trusted_text,
+                "imported_text_ar": imported.get("text_ar") if imported else None,
+                "imported_matn_ar": imported.get("matn_ar") if imported else None,
+                "imported_isnad_ar": imported.get("isnad_ar") if imported else None,
+                "normalized_lengths": {
+                    "approved": len(normalize_arabic(trusted_text)),
+                    "imported_full_text": len(normalize_arabic(imported.get("text_ar", ""))) if imported else 0,
+                    "imported_matn": len(normalize_arabic(imported.get("matn_ar", ""))) if imported else 0,
+                },
                 "status": "comparison_only_requires_human_source_review",
             })
         report["existing_bukhari_record_comparisons"] = comparisons
