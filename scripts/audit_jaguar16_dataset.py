@@ -190,20 +190,7 @@ def main():
                         "status": "structural_suggestion_only_not_verified",
                     })
                     stats["isnad_exact_segment_suggestion"] += 1
-            if not matn_text and full_text and isnad_text and full_text.startswith(isnad_text):
-                candidate = full_text[len(isnad_text):].strip()
-                if candidate:
-                    segmentation_suggestions.append({
-                        "collection_id": cid,
-                        "hadith_number": str(rec.get("hadith_number", "")),
-                        "reference": rec.get("reference"),
-                        "url_source": rec.get("url_source"),
-                        "matn_ar_suggestion": candidate,
-                        "method": "exact_isnad_prefix_in_full_text",
-                        "status": "structural_suggestion_only_not_verified",
-                    })
-                    stats["matn_exact_segment_suggestion"] += 1
-        books = data.get("books") or []
+            # Do not infer a missing matn from the remainder after isnad: it may contain grading or commentary.\n        books = data.get("books") or []
         chapters = []
         for book in books if isinstance(books, list) else []:
             if isinstance(book, dict):
