@@ -1,0 +1,236 @@
+{
+  "dataset": "Jaguar16/open-hadith-data",
+  "release": "v1.1.0",
+  "upstream_repository": "https://github.com/Jaguar16/open-hadith-data",
+  "upstream_release": "https://github.com/Jaguar16/open-hadith-data/releases/tag/v1.1.0",
+  "upstream_archive": "collections-json.zip",
+  "archive_sha256": "13ffb061ea3afbfb009c015d76daf4a5c131fa966574f77ab8c2841a019972d2",
+  "imported_at_utc": "2026-10-31T04:04:28.486387+00:00",
+  "declared_collections": 18,
+  "imported_collections": 18,
+  "source_origin_disclosed_by_upstream": "Automatically extracted from https://sunnah.com",
+  "license_declaration": {
+    "structured_data": "CC0 1.0 as declared by upstream DATA_LICENSE.md",
+    "arabic_classical_text": "Public domain as declared by upstream DATA_LICENSE.md",
+    "english_translations": "Excluded from this import; upstream says translations may be copyrighted"
+  },
+  "review_status": "unreviewed_research_import_not_approved_for_publication",
+  "warning": "Upstream disclaims completeness and correctness. Collection counts, hadith numbering, text, isnad/matn separation and grades must be checked against named editions and independent references before approval.",
+  "collections": [
+    {
+      "id": "abudawud",
+      "file": "abudawud.json",
+      "name_ar": "سنن أبي داود",
+      "hadith_records_detected": 5274,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 43,
+        "total_chapters": 1887,
+        "total_hadiths": 5274
+      }
+    },
+    {
+      "id": "adab",
+      "file": "adab.json",
+      "name_ar": "الأدب المفرد",
+      "hadith_records_detected": 1322,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 57,
+        "total_chapters": 575,
+        "total_hadiths": 1322
+      }
+    },
+    {
+      "id": "ahmad",
+      "file": "ahmad.json",
+      "name_ar": "مسند أحمد",
+      "hadith_records_detected": 1374,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 8,
+        "total_chapters": 0,
+        "total_hadiths": 1374
+      }
+    },
+    {
+      "id": "bukhari",
+      "file": "bukhari.json",
+      "name_ar": "صحيح البخاري",
+      "hadith_records_detected": 7252,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 97,
+        "total_chapters": 3570,
+        "total_hadiths": 7252
+      }
+    },
+    {
+      "id": "bulugh",
+      "file": "bulugh.json",
+      "name_ar": "بلوغ المرام",
+      "hadith_records_detected": 1557,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 16,
+        "total_chapters": 18,
+        "total_hadiths": 1557
+      }
+    },
+    {
+      "id": "darimi",
+      "file": "darimi.json",
+      "name_ar": "سنن الدارمي",
+      "hadith_records_detected": 3406,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 24,
+        "total_chapters": 0,
+        "total_hadiths": 3406
+      }
+    },
+    {
+      "id": "hisn",
+      "file": "hisn.json",
+      "name_ar": "حصن المسلم",
+      "hadith_records_detected": 0,
+      "duas_detected": 268,
+      "upstream_stats": {
+        "total_chapters": 132,
+        "total_duas": 268
+      }
+    },
+    {
+      "id": "ibnmajah",
+      "file": "ibnmajah.json",
+      "name_ar": "سنن ابن ماجه",
+      "hadith_records_detected": 4339,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 38,
+        "total_chapters": 1515,
+        "total_hadiths": 4339
+      }
+    },
+    {
+      "id": "malik",
+      "file": "malik.json",
+      "name_ar": "موطأ الإمام مالك",
+      "hadith_records_detected": 1846,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 61,
+        "total_chapters": 0,
+        "total_hadiths": 1846
+      }
+    },
+    {
+      "id": "mishkat",
+      "file": "mishkat.json",
+      "name_ar": "مشكاة المصابيح",
+      "hadith_records_detected": 5306,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 29,
+        "total_chapters": 254,
+        "total_hadiths": 5306
+      }
+    },
+    {
+      "id": "muslim",
+      "file": "muslim.json",
+      "name_ar": "صحيح مسلم",
+      "hadith_records_detected": 3087,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 56,
+        "total_chapters": 1332,
+        "total_hadiths": 3087
+      }
+    },
+    {
+      "id": "nasai",
+      "file": "nasai.json",
+      "name_ar": "سنن النسائي",
+      "hadith_records_detected": 5754,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 52,
+        "total_chapters": 2527,
+        "total_hadiths": 5754
+      }
+    },
+    {
+      "id": "nawawi40",
+      "file": "nawawi40.json",
+      "name_ar": "الأربعون النووية",
+      "hadith_records_detected": 42,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 0,
+        "total_chapters": 0,
+        "total_hadiths": 42
+      }
+    },
+    {
+      "id": "qudsi40",
+      "file": "qudsi40.json",
+      "name_ar": "الأحاديث القدسية",
+      "hadith_records_detected": 40,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 0,
+        "total_chapters": 0,
+        "total_hadiths": 40
+      }
+    },
+    {
+      "id": "riyadussalihin",
+      "file": "riyadussalihin.json",
+      "name_ar": "رياض الصالحين",
+      "hadith_records_detected": 1896,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 20,
+        "total_chapters": 368,
+        "total_hadiths": 1896
+      }
+    },
+    {
+      "id": "shahwaliullah40",
+      "file": "shahwaliullah40.json",
+      "name_ar": "الأربعون لشاه ولي الله",
+      "hadith_records_detected": 40,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 0,
+        "total_chapters": 0,
+        "total_hadiths": 40
+      }
+    },
+    {
+      "id": "shamail",
+      "file": "shamail.json",
+      "name_ar": "الشمائل المحمدية",
+      "hadith_records_detected": 402,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 57,
+        "total_chapters": 0,
+        "total_hadiths": 402
+      }
+    },
+    {
+      "id": "tirmidhi",
+      "file": "tirmidhi.json",
+      "name_ar": "جامع الترمذي",
+      "hadith_records_detected": 3954,
+      "duas_detected": 0,
+      "upstream_stats": {
+        "total_books": 49,
+        "total_chapters": 2199,
+        "total_hadiths": 3954
+      }
+    }
+  ]
+}
