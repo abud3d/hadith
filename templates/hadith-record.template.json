@@ -1,0 +1,50 @@
+{
+  "_note": "Template only. Replace placeholders with verified information; do not publish this file as a hadith.",
+  "record_id": "REPLACE_WITH_STABLE_ID",
+  "matn": {
+    "raw": "",
+    "display": null,
+    "normalization_notes": null,
+    "variants": []
+  },
+  "narrator": null,
+  "text_source": {
+    "source_id": "",
+    "source_name": "",
+    "book_title": null,
+    "author": null,
+    "editor": null,
+    "publisher": null,
+    "edition": null,
+    "publication_year": null,
+    "book_category": null,
+    "book_section": null,
+    "hadith_number": null,
+    "volume": null,
+    "page": null,
+    "source_url": null,
+    "retrieved_at": null,
+    "source_version": null
+  },
+  "gradings": [],
+  "rights": {
+    "rights_holder": null,
+    "license_name": null,
+    "license_url": null,
+    "permission_status": "unknown",
+    "rights_status": "not_verified",
+    "attribution_text": null,
+    "attribution_url": null,
+    "reuse_restrictions": [],
+    "terms_checked_at": null,
+    "permission_evidence_url": null
+  },
+  "review": {
+    "status": "pending-source",
+    "created_at": null,
+    "updated_at": null,
+    "reviewed_at": null,
+    "reviewer": null,
+    "change_log": []
+  }
+}
