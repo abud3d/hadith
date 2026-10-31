@@ -1,4 +1,5 @@
 name: Audit and Arabic enrichment of imported hadith data
+# Rebuilds a separate, reversible review layer; never edits source snapshots.
 
 on:
   workflow_dispatch:
