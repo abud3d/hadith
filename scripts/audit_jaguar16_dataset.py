@@ -77,7 +77,7 @@ def walk_records(node):
             yield from walk_records(value)
 
 def is_arabic(value):
-    return isinstance(value, str) and bool(re.search(r"[\\u0600-\\u06ff]", value))
+    return isinstance(value, str) and bool(re.search(r"[\u0600-\u06ff]", value))
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
@@ -155,7 +155,7 @@ def main():
     report["untranslated_narrator_values_top_100"] = [
         {"value": name, "occurrences": count} for name, count in unmatched.most_common(100)
     ]
-    (OUT / "quality-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    (OUT / "quality-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (OUT / "narrator-arabic-suggestions.json").write_text(json.dumps({
         "status": "review_suggestions_only",
         "method": "exact match against a small curated dictionary; no fuzzy matching",
