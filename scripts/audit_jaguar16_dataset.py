@@ -132,6 +132,7 @@ def main():
         "totals": {},
     }
     suggestions = []
+    segmentation_suggestions = []
     totals = collections.Counter()
     unmatched = collections.Counter()
     for path in sorted(ROOT.glob("*.json")):
@@ -172,6 +173,36 @@ def main():
                     stats[field + "_missing"] += 1
             if rec.get("text_ar") and not is_arabic(rec.get("text_ar")):
                 stats["text_ar_without_arabic_characters"] += 1
+            full_text = rec.get("text_ar") or ""
+            matn_text = rec.get("matn_ar") or ""
+            isnad_text = rec.get("isnad_ar") or ""
+            if not isnad_text and full_text and matn_text:
+                position = full_text.find(matn_text)
+                if position > 0:
+                    segmentation_suggestions.append({
+                        "collection_id": cid,
+                        "hadith_number": str(rec.get("hadith_number", "")),
+                        "reference": rec.get("reference"),
+                        "url_source": rec.get("url_source"),
+                        "isnad_ar_suggestion": full_text[:position].strip(),
+                        "closing_ar_suggestion": full_text[position + len(matn_text):].strip() or None,
+                        "method": "exact_matn_substring_in_full_text",
+                        "status": "structural_suggestion_only_not_verified",
+                    })
+                    stats["isnad_exact_segment_suggestion"] += 1
+            if not matn_text and full_text and isnad_text and full_text.startswith(isnad_text):
+                candidate = full_text[len(isnad_text):].strip()
+                if candidate:
+                    segmentation_suggestions.append({
+                        "collection_id": cid,
+                        "hadith_number": str(rec.get("hadith_number", "")),
+                        "reference": rec.get("reference"),
+                        "url_source": rec.get("url_source"),
+                        "matn_ar_suggestion": candidate,
+                        "method": "exact_isnad_prefix_in_full_text",
+                        "status": "structural_suggestion_only_not_verified",
+                    })
+                    stats["matn_exact_segment_suggestion"] += 1
         books = data.get("books") or []
         chapters = []
         for book in books if isinstance(books, list) else []:
@@ -249,6 +280,12 @@ def main():
         "method": "exact match against a small curated dictionary; no fuzzy matching",
         "matched_records": len(suggestions),
         "suggestions": suggestions,
+    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (OUT / "text-segmentation-suggestions.json").write_text(json.dumps({
+        "status": "review_suggestions_only",
+        "method": "exact substring/prefix matches only; no inferred or generated wording",
+        "suggestion_count": len(segmentation_suggestions),
+        "suggestions": segmentation_suggestions,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (OUT / "narrator-map.json").write_text(json.dumps(NARRATORS, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"collections": totals["collections"], "records": totals["hadith_records"], "arabic_narrator_suggestions": len(suggestions), "unmapped_narrator_values": len(unmatched)}, ensure_ascii=False))
