@@ -1,5 +1,5 @@
 name: Audit and Arabic enrichment of imported hadith data
-# Rebuilds a separate, reversible review layer; never edits source snapshots.
+# Rebuilds a separate, reversible review layer; never edits source snapshots. Mapping changes trigger a fresh report.
 
 on:
   workflow_dispatch:
