@@ -1,16 +1,6 @@
 {
   "status": "review_suggestions_only",
   "method": "exact substring/prefix matches only; no inferred or generated wording",
-  "suggestion_count": 1,
-  "suggestions": [
-    {
-      "collection_id": "bulugh",
-      "hadith_number": "1043",
-      "reference": "Bulugh al-Maram 1043",
-      "url_source": "https://sunnah.com/bulugh:1043",
-      "matn_ar_suggestion": "\" \" } رَوَاهُ اَلتِّرْمِذِيُّ وَاسْتَغْرَبَهُ , وَرِجَالُهُ رِجَالُ اَلصَّحِيحِ 1 .1 - ضعيف . رواه الترمذي ( 1097 ) من طريق زياد بن عبد الله ، حدثنا عطاء بن السائب ، عن أبي عبد الرحمن ، عن ابن مسعود ، به . وزاد : \" ومن سمع سمع الله به \" ثم قال : \" حديث ابن مسعود لا نعرفه مرفوعا إلا من حديث زياد بن عبد الله . وزياد بن عبد الله كثير الغرائب والمناكير . قال : وسمعت محمد بن إسماعيل يذكر عن محمد بن عقبة قال : قال وكيع : زياد بن عبد الله مع شرفه يكذب في الحديث \" . قلت : وأيضا عطاء مختلط ، وسماع زياد منه بعد الاختلاط . وللحديث طرق وشواهد أخرى ، لكن كلها لا تصلح لتقوية الحديث.",
-      "method": "exact_isnad_prefix_in_full_text",
-      "status": "structural_suggestion_only_not_verified"
-    }
-  ]
+  "suggestion_count": 0,
+  "suggestions": []
 }
