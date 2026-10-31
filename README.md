@@ -44,6 +44,7 @@
 
 - [سياسة المحتوى والنقل](docs/CONTENT_POLICY.md)
 - [خطة استكمال إدخال مجموعات الحديث ومراجعة مجموعات البيانات المفتوحة](docs/IMPORT_ROADMAP.md)
+- [استيراد 17 مجموعة حديثية وحصن المسلم من Jaguar16 (نسخة عربية قيد المراجعة)](docs/JAGUAR16_IMPORT.md)
 - [المصادر وشروط النسبة](docs/SOURCES_AND_ATTRIBUTION.md)
 - [حقول سجل الحديث](docs/RECORD_SCHEMA.md)
 - [فهرس تصنيفات الكتب](docs/BOOK_CATALOG.md)
