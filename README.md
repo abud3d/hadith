@@ -43,6 +43,7 @@
 ## هيكل التوثيق داخل المستودع
 
 - [سياسة المحتوى والنقل](docs/CONTENT_POLICY.md)
+- [خطة استكمال إدخال مجموعات الحديث ومراجعة مجموعات البيانات المفتوحة](docs/IMPORT_ROADMAP.md)
 - [المصادر وشروط النسبة](docs/SOURCES_AND_ATTRIBUTION.md)
 - [حقول سجل الحديث](docs/RECORD_SCHEMA.md)
 - [فهرس تصنيفات الكتب](docs/BOOK_CATALOG.md)
