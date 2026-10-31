@@ -46,6 +46,10 @@
 - [المصادر وشروط النسبة](docs/SOURCES_AND_ATTRIBUTION.md)
 - [حقول سجل الحديث](docs/RECORD_SCHEMA.md)
 - [فهرس تصنيفات الكتب](docs/BOOK_CATALOG.md)
+- [عرض فهرس الكتب والمراجع في الموقع والفوتر](docs/BOOK_CATALOG_DISPLAY.md)
+- [سجل المصادر المنظم بصيغة JSON](data/source-registry.json)
+- [مخطط التحقق من سجل الحديث (JSON Schema)](schema/hadith-record.schema.json)
+- [قالب سجل حديث فارغ](templates/hadith-record.template.json)
 
 ## حالة المشروع
 
