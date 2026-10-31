@@ -113,7 +113,7 @@ def normalize_arabic(value):
         return ""
     value = value.replace("ـ", "")
     value = "".join(ch for ch in value if unicodedata.category(ch) != "Mn")
-    value = re.sub(r"[\\s\\W_]+", "", value, flags=re.UNICODE)
+    value = re.sub(r"[\s\W_]+", "", value, flags=re.UNICODE)
     return value
 
 def main():
