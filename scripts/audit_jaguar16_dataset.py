@@ -88,6 +88,9 @@ NARRATORS = {
     "It was narrated that Anas bin Malik": "أنس بن مالك رضي الله عنه",
     "It was narrated that Anas": "أنس بن مالك رضي الله عنه",
     "It was narrated that Jabir": "جابر بن عبد الله رضي الله عنهما",
+    "It was narrated from Abu Hurairah that the Prophet": "أبو هريرة رضي الله عنه",
+    "Abu Hurairah narrated that the Messenger of Allah": "أبو هريرة رضي الله عنه",
+    "Abdullah ibn Amr ibn al-'As": "عبد الله بن عمرو بن العاص رضي الله عنهما",
     "It is": None,
     "the mother of the faithful": None,
 }
