@@ -1,0 +1,6 @@
+{
+  "status": "review_suggestions_only",
+  "method": "exact match against a small curated dictionary; no fuzzy matching",
+  "matched_records": 0,
+  "suggestions": []
+}\n

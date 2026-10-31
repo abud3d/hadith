@@ -1,0 +1,709 @@
+{
+  "dataset": "Jaguar16/open-hadith-data",
+  "release": "v1.1.0",
+  "purpose": "structural audit and conservative Arabic metadata enrichment",
+  "important": "Research aid only. Does not verify hadith wording, authenticity, completeness, numbering, rights, or publication permission.",
+  "original_files_modified": false,
+  "collections": [
+    {
+      "collection_id": "abudawud",
+      "collection_name_ar": "سنن أبي داود",
+      "record_count_actual": 5274,
+      "book_count": 43,
+      "chapter_count_detected": 1887,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_present": 4220,
+        "narrator_already_arabic": 4191,
+        "text_ar_present": 5274,
+        "matn_ar_present": 5274,
+        "isnad_ar_present": 4996,
+        "grade_ar_present": 5193,
+        "source_reference_missing": 5274,
+        "url_source_present": 5274,
+        "text_ar_without_arabic_characters": 5064,
+        "narrator_missing": 1054,
+        "isnad_ar_missing": 278,
+        "narrator_untranslated_or_ambiguous": 29,
+        "grade_ar_missing": 81
+      }
+    },
+    {
+      "collection_id": "adab",
+      "collection_name_ar": "الأدب المفرد",
+      "record_count_actual": 1322,
+      "book_count": 57,
+      "chapter_count_detected": 575,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_missing": 757,
+        "text_ar_present": 1322,
+        "matn_ar_present": 1322,
+        "isnad_ar_present": 1221,
+        "grade_ar_missing": 1322,
+        "source_reference_missing": 1322,
+        "url_source_present": 1322,
+        "narrator_present": 565,
+        "narrator_already_arabic": 555,
+        "isnad_ar_missing": 101,
+        "narrator_untranslated_or_ambiguous": 10
+      }
+    },
+    {
+      "collection_id": "ahmad",
+      "collection_name_ar": "مسند أحمد",
+      "record_count_actual": 1374,
+      "book_count": 8,
+      "chapter_count_detected": 0,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_present": 1305,
+        "narrator_already_arabic": 1291,
+        "text_ar_present": 1374,
+        "matn_ar_present": 1374,
+        "isnad_ar_present": 1338,
+        "grade_ar_missing": 1374,
+        "source_reference_missing": 1374,
+        "url_source_present": 1374,
+        "text_ar_without_arabic_characters": 1371,
+        "isnad_ar_missing": 36,
+        "narrator_missing": 69,
+        "narrator_untranslated_or_ambiguous": 14
+      }
+    },
+    {
+      "collection_id": "bukhari",
+      "collection_name_ar": "صحيح البخاري",
+      "record_count_actual": 7252,
+      "book_count": 97,
+      "chapter_count_detected": 3570,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_present": 7163,
+        "narrator_already_arabic": 7159,
+        "text_ar_present": 7252,
+        "matn_ar_present": 7252,
+        "isnad_ar_present": 6819,
+        "grade_ar_missing": 7252,
+        "source_reference_missing": 7252,
+        "url_source_present": 7252,
+        "text_ar_without_arabic_characters": 7237,
+        "isnad_ar_missing": 433,
+        "narrator_missing": 89,
+        "narrator_untranslated_or_ambiguous": 4
+      }
+    },
+    {
+      "collection_id": "bulugh",
+      "collection_name_ar": "بلوغ المرام",
+      "record_count_actual": 1557,
+      "book_count": 16,
+      "chapter_count_detected": 18,
+      "duplicate_hadith_number_values": [
+        "532",
+        "533",
+        "782",
+        "1205",
+        "1206",
+        "1207",
+        "1208",
+        "1209",
+        "1210",
+        "1211",
+        "1212",
+        "1213",
+        "1214",
+        "1215",
+        "1319",
+        "1320",
+        "1321",
+        "1322",
+        "1323",
+        "1324",
+        "1325",
+        "1326",
+        "1327",
+        "1328",
+        "1329",
+        "1330",
+        "1331",
+        "1332",
+        "1418",
+        "1419",
+        "1420",
+        "1421",
+        "1422",
+        "1423",
+        "1424",
+        "1425",
+        "1426",
+        "1427",
+        "1428",
+        "1429",
+        "1430",
+        "1431",
+        "1432"
+      ],
+      "duplicate_hadith_number_value_count": 43,
+      "field_counts": {
+        "narrator_present": 1157,
+        "narrator_already_arabic": 1153,
+        "text_ar_present": 1557,
+        "matn_ar_present": 1556,
+        "isnad_ar_missing": 1322,
+        "grade_ar_missing": 1557,
+        "source_reference_missing": 1053,
+        "url_source_present": 1557,
+        "narrator_missing": 400,
+        "source_reference_present": 504,
+        "isnad_ar_present": 235,
+        "narrator_untranslated_or_ambiguous": 4,
+        "text_ar_without_arabic_characters": 1,
+        "matn_ar_missing": 1
+      }
+    },
+    {
+      "collection_id": "darimi",
+      "collection_name_ar": "سنن الدارمي",
+      "record_count_actual": 3406,
+      "book_count": 24,
+      "chapter_count_detected": 0,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_missing": 3406,
+        "text_ar_present": 3406,
+        "matn_ar_present": 3406,
+        "isnad_ar_present": 3406,
+        "grade_ar_missing": 3406,
+        "source_reference_missing": 3406,
+        "url_source_present": 3406,
+        "text_ar_without_arabic_characters": 106
+      }
+    },
+    {
+      "collection_id": "hisn",
+      "collection_name_ar": "حصن المسلم",
+      "record_count_actual": 0,
+      "book_count": 0,
+      "chapter_count_detected": 0,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {}
+    },
+    {
+      "collection_id": "ibnmajah",
+      "collection_name_ar": "سنن ابن ماجه",
+      "record_count_actual": 4339,
+      "book_count": 38,
+      "chapter_count_detected": 1515,
+      "duplicate_hadith_number_values": [
+        "2464",
+        "2476",
+        "2477",
+        "2528"
+      ],
+      "duplicate_hadith_number_value_count": 4,
+      "field_counts": {
+        "narrator_present": 4228,
+        "narrator_already_arabic": 4214,
+        "text_ar_present": 4339,
+        "matn_ar_present": 4339,
+        "isnad_ar_present": 4252,
+        "grade_ar_missing": 4339,
+        "source_reference_missing": 4339,
+        "url_source_present": 4339,
+        "text_ar_without_arabic_characters": 4121,
+        "isnad_ar_missing": 87,
+        "narrator_missing": 111,
+        "narrator_untranslated_or_ambiguous": 14
+      }
+    },
+    {
+      "collection_id": "malik",
+      "collection_name_ar": "موطأ الإمام مالك",
+      "record_count_actual": 1846,
+      "book_count": 61,
+      "chapter_count_detected": 0,
+      "duplicate_hadith_number_values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "13"
+      ],
+      "duplicate_hadith_number_value_count": 6,
+      "field_counts": {
+        "narrator_present": 1764,
+        "narrator_already_arabic": 1755,
+        "text_ar_present": 1846,
+        "matn_ar_present": 1846,
+        "isnad_ar_present": 751,
+        "grade_ar_missing": 1846,
+        "source_reference_missing": 1846,
+        "url_source_present": 1846,
+        "text_ar_without_arabic_characters": 1832,
+        "isnad_ar_missing": 1095,
+        "narrator_missing": 82,
+        "narrator_untranslated_or_ambiguous": 9
+      }
+    },
+    {
+      "collection_id": "mishkat",
+      "collection_name_ar": "مشكاة المصابيح",
+      "record_count_actual": 5306,
+      "book_count": 29,
+      "chapter_count_detected": 254,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_missing": 2496,
+        "text_ar_present": 5306,
+        "matn_ar_present": 5306,
+        "isnad_ar_missing": 4824,
+        "grade_ar_present": 4803,
+        "source_reference_missing": 5305,
+        "url_source_present": 5306,
+        "isnad_ar_present": 482,
+        "narrator_present": 2810,
+        "narrator_already_arabic": 2663,
+        "text_ar_without_arabic_characters": 102,
+        "grade_ar_missing": 503,
+        "narrator_untranslated_or_ambiguous": 147,
+        "source_reference_present": 1
+      }
+    },
+    {
+      "collection_id": "muslim",
+      "collection_name_ar": "صحيح مسلم",
+      "record_count_actual": 3087,
+      "book_count": 56,
+      "chapter_count_detected": 1332,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_present": 3020,
+        "narrator_already_arabic": 3013,
+        "text_ar_present": 3087,
+        "matn_ar_present": 3087,
+        "isnad_ar_present": 2638,
+        "grade_ar_missing": 3087,
+        "source_reference_missing": 3087,
+        "url_source_present": 3087,
+        "text_ar_without_arabic_characters": 3082,
+        "isnad_ar_missing": 449,
+        "narrator_missing": 67,
+        "narrator_untranslated_or_ambiguous": 7
+      }
+    },
+    {
+      "collection_id": "nasai",
+      "collection_name_ar": "سنن النسائي",
+      "record_count_actual": 5754,
+      "book_count": 52,
+      "chapter_count_detected": 2527,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_present": 5652,
+        "narrator_already_arabic": 5642,
+        "text_ar_present": 5754,
+        "matn_ar_present": 5754,
+        "isnad_ar_present": 5483,
+        "grade_ar_missing": 5754,
+        "source_reference_missing": 5754,
+        "url_source_present": 5754,
+        "text_ar_without_arabic_characters": 5705,
+        "narrator_missing": 102,
+        "isnad_ar_missing": 271,
+        "narrator_untranslated_or_ambiguous": 10
+      }
+    },
+    {
+      "collection_id": "nawawi40",
+      "collection_name_ar": "الأربعون النووية",
+      "record_count_actual": 42,
+      "book_count": 0,
+      "chapter_count_detected": 0,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_present": 42,
+        "narrator_already_arabic": 42,
+        "text_ar_present": 42,
+        "matn_ar_present": 42,
+        "isnad_ar_missing": 36,
+        "grade_ar_missing": 42,
+        "source_reference_present": 39,
+        "url_source_present": 42,
+        "isnad_ar_present": 6,
+        "source_reference_missing": 3
+      }
+    },
+    {
+      "collection_id": "qudsi40",
+      "collection_name_ar": "الأحاديث القدسية",
+      "record_count_actual": 40,
+      "book_count": 0,
+      "chapter_count_detected": 0,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_present": 40,
+        "narrator_already_arabic": 40,
+        "text_ar_present": 40,
+        "matn_ar_present": 40,
+        "isnad_ar_present": 24,
+        "grade_ar_missing": 40,
+        "source_reference_present": 39,
+        "url_source_present": 40,
+        "isnad_ar_missing": 16,
+        "source_reference_missing": 1
+      }
+    },
+    {
+      "collection_id": "riyadussalihin",
+      "collection_name_ar": "رياض الصالحين",
+      "record_count_actual": 1896,
+      "book_count": 20,
+      "chapter_count_detected": 368,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_present": 1852,
+        "narrator_already_arabic": 1851,
+        "text_ar_present": 1896,
+        "matn_ar_present": 1896,
+        "isnad_ar_present": 949,
+        "grade_ar_missing": 1896,
+        "source_reference_present": 1481,
+        "url_source_present": 1896,
+        "isnad_ar_missing": 947,
+        "narrator_missing": 44,
+        "source_reference_missing": 415,
+        "narrator_untranslated_or_ambiguous": 1,
+        "text_ar_without_arabic_characters": 44
+      }
+    },
+    {
+      "collection_id": "shahwaliullah40",
+      "collection_name_ar": "الأربعون لشاه ولي الله",
+      "record_count_actual": 40,
+      "book_count": 0,
+      "chapter_count_detected": 0,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_missing": 40,
+        "text_ar_present": 40,
+        "matn_ar_present": 40,
+        "isnad_ar_missing": 40,
+        "grade_ar_missing": 40,
+        "source_reference_missing": 40,
+        "url_source_present": 40,
+        "text_ar_without_arabic_characters": 40
+      }
+    },
+    {
+      "collection_id": "shamail",
+      "collection_name_ar": "الشمائل المحمدية",
+      "record_count_actual": 402,
+      "book_count": 57,
+      "chapter_count_detected": 0,
+      "duplicate_hadith_number_values": [],
+      "duplicate_hadith_number_value_count": 0,
+      "field_counts": {
+        "narrator_missing": 124,
+        "text_ar_present": 402,
+        "matn_ar_present": 395,
+        "isnad_ar_present": 381,
+        "grade_ar_missing": 402,
+        "source_reference_missing": 402,
+        "url_source_present": 402,
+        "narrator_present": 278,
+        "narrator_already_arabic": 276,
+        "isnad_ar_missing": 21,
+        "narrator_untranslated_or_ambiguous": 2,
+        "matn_ar_missing": 7,
+        "text_ar_without_arabic_characters": 1
+      }
+    },
+    {
+      "collection_id": "tirmidhi",
+      "collection_name_ar": "جامع الترمذي",
+      "record_count_actual": 3954,
+      "book_count": 49,
+      "chapter_count_detected": 2199,
+      "duplicate_hadith_number_values": [
+        "2735",
+        "3093",
+        "3723"
+      ],
+      "duplicate_hadith_number_value_count": 3,
+      "field_counts": {
+        "narrator_present": 3770,
+        "narrator_already_arabic": 3723,
+        "text_ar_present": 3954,
+        "matn_ar_present": 3954,
+        "isnad_ar_present": 3901,
+        "grade_ar_missing": 3954,
+        "source_reference_missing": 3954,
+        "url_source_present": 3954,
+        "text_ar_without_arabic_characters": 3515,
+        "narrator_untranslated_or_ambiguous": 47,
+        "narrator_missing": 184,
+        "isnad_ar_missing": 53
+      }
+    }
+  ],
+  "totals": {
+    "narrator_present": 37866,
+    "narrator_already_arabic": 37568,
+    "text_ar_present": 46891,
+    "matn_ar_present": 46883,
+    "isnad_ar_present": 36882,
+    "grade_ar_present": 9996,
+    "source_reference_missing": 44827,
+    "url_source_present": 46891,
+    "text_ar_without_arabic_characters": 32221,
+    "narrator_missing": 9025,
+    "isnad_ar_missing": 10009,
+    "narrator_untranslated_or_ambiguous": 298,
+    "grade_ar_missing": 36895,
+    "hadith_records": 46891,
+    "collections": 18,
+    "source_reference_present": 2064,
+    "matn_ar_missing": 8
+  },
+  "untranslated_narrator_values_top_100": [
+    {
+      "value": "isha",
+      "occurrences": 89
+    },
+    {
+      "value": "that",
+      "occurrences": 54
+    },
+    {
+      "value": "him",
+      "occurrences": 40
+    },
+    {
+      "value": "lt was",
+      "occurrences": 12
+    },
+    {
+      "value": "and",
+      "occurrences": 9
+    },
+    {
+      "value": "it was",
+      "occurrences": 9
+    },
+    {
+      "value": "a man",
+      "occurrences": 6
+    },
+    {
+      "value": "idi",
+      "occurrences": 4
+    },
+    {
+      "value": "who",
+      "occurrences": 4
+    },
+    {
+      "value": "also",
+      "occurrences": 4
+    },
+    {
+      "value": "ishah",
+      "occurrences": 3
+    },
+    {
+      "value": "his",
+      "occurrences": 3
+    },
+    {
+      "value": "people",
+      "occurrences": 3
+    },
+    {
+      "value": "her",
+      "occurrences": 3
+    },
+    {
+      "value": "then",
+      "occurrences": 3
+    },
+    {
+      "value": "a woman",
+      "occurrences": 2
+    },
+    {
+      "value": "this tradition saying",
+      "occurrences": 2
+    },
+    {
+      "value": "ash",
+      "occurrences": 2
+    },
+    {
+      "value": "has",
+      "occurrences": 2
+    },
+    {
+      "value": "ari",
+      "occurrences": 2
+    },
+    {
+      "value": "ibn",
+      "occurrences": 2
+    },
+    {
+      "value": "she",
+      "occurrences": 2
+    },
+    {
+      "value": "them",
+      "occurrences": 2
+    },
+    {
+      "value": "been",
+      "occurrences": 2
+    },
+    {
+      "value": "messenger",
+      "occurrences": 2
+    },
+    {
+      "value": "have",
+      "occurrences": 2
+    },
+    {
+      "value": "this story saying",
+      "occurrences": 1
+    },
+    {
+      "value": "a person",
+      "occurrences": 1
+    },
+    {
+      "value": "jabir",
+      "occurrences": 1
+    },
+    {
+      "value": "to me",
+      "occurrences": 1
+    },
+    {
+      "value": "tradition",
+      "occurrences": 1
+    },
+    {
+      "value": "ath",
+      "occurrences": 1
+    },
+    {
+      "value": "one",
+      "occurrences": 1
+    },
+    {
+      "value": "the people",
+      "occurrences": 1
+    },
+    {
+      "value": "everybody",
+      "occurrences": 1
+    },
+    {
+      "value": "the day he had married her",
+      "occurrences": 1
+    },
+    {
+      "value": "man",
+      "occurrences": 1
+    },
+    {
+      "value": "awwidh",
+      "occurrences": 1
+    },
+    {
+      "value": "dikarib",
+      "occurrences": 1
+    },
+    {
+      "value": "they",
+      "occurrences": 1
+    },
+    {
+      "value": "awiya",
+      "occurrences": 1
+    },
+    {
+      "value": "her grand-mother",
+      "occurrences": 1
+    },
+    {
+      "value": "alla",
+      "occurrences": 1
+    },
+    {
+      "value": "bad",
+      "occurrences": 1
+    },
+    {
+      "value": "mir",
+      "occurrences": 1
+    },
+    {
+      "value": "ribi",
+      "occurrences": 1
+    },
+    {
+      "value": "aib",
+      "occurrences": 1
+    },
+    {
+      "value": "here",
+      "occurrences": 1
+    },
+    {
+      "value": "was",
+      "occurrences": 1
+    },
+    {
+      "value": "had",
+      "occurrences": 1
+    },
+    {
+      "value": "his mother",
+      "occurrences": 1
+    },
+    {
+      "value": "his grandmothers",
+      "occurrences": 1
+    },
+    {
+      "value": "that he heard",
+      "occurrences": 1
+    },
+    {
+      "value": "his grandmother",
+      "occurrences": 1
+    },
+    {
+      "value": "to me, he said",
+      "occurrences": 1
+    },
+    {
+      "value": "the",
+      "occurrences": 1
+    }
+  ]
+}\n
