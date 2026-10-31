@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="قاعدة الأحاديث المستوردة من Jaguar16: 17 مجموعة حديثية وحصن المسلم، محفوظة للمراجعة العلمية.">
+<title>البيانات المستوردة قيد المراجعة | موسوعة الحديث</title>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">ح</span><span>موسوعة الحديث النبوي الشاملة<small>فهرس علمي موثّق</small></span></a><nav><a href="index.html">الرئيسية</a><a href="books.html">الكتب</a><a href="hadiths.html">الأحاديث المعتمدة</a><a href="imports.html" class="active">البيانات المستوردة</a><a href="authors.html">المؤلفون</a><a href="categories.html">التصنيفات</a><a href="sources.html">المصادر والمنهجية</a></nav></header>
+<main class="page-wrap">
+<div class="page-intro"><span class="eyebrow">دفعة بيانات بحثية</span><h1>مجموعات الحديث المستوردة</h1><p>تم استيراد النصوص العربية من قاعدة Jaguar16 v1.1.0 في ملفات منفصلة. هذه البيانات قيد المراجعة وليست اعتماداً علمياً نهائياً.</p></div>
+<section class="notice"><span class="notice-symbol">!</span><div><h3>تنبيه قبل الاستخدام</h3><p>المصدر يصرّح أن البيانات مستخرجة آلياً من Sunnah.com ولا يضمن اكتمالها أو صحتها. حُذفت الترجمات والحقول الإنجليزية، وحُفظت السجلات بحالة غير مراجعة. لا يُستنتج تصحيح الحديث من وجوده في المجموعة أو من حقل الدرجة المنقول.</p><p><a href="docs/JAGUAR16_IMPORT.md">منهج الاستيراد وحقوق البيانات</a> · <a href="https://github.com/Jaguar16/open-hadith-data/releases/tag/v1.1.0" target="_blank" rel="noopener">الإصدار الأصلي</a></p></div></section>
+<div class="stats"><div><strong id="collection-count">—</strong><span>مجموعة مستوردة</span></div><div><strong id="hadith-count">—</strong><span>سجل حديث</span></div><div><strong id="dua-count">—</strong><span>دعاء وذكر</span></div><div><strong>غير مراجعة</strong><span>حالة البيانات</span></div></div>
+<section class="section"><div class="section-heading"><div><span class="eyebrow">18 ملفاً مستقلاً</span><h2>المجموعات المتاحة</h2></div></div><div id="collection-list" class="feature-grid"><p>جارٍ تحميل فهرس الاستيراد…</p></div></section>
+</main>
+<footer class="site-footer"><div><b>موسوعة الحديث النبوي الشاملة</b><p>ننقل ولا ننسب لأنفسنا، نوثّق ولا نخمن.</p></div><div class="footer-links"><a href="hadiths.html">الأحاديث المعتمدة</a><a href="docs/JAGUAR16_IMPORT.md">منهج الاستيراد</a><a href="https://github.com/abud3d/hadith">المستودع</a></div><small>نسخة البحث والمراجعة · 2026</small></footer>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('data/imports/jaguar16-v1.1.0/manifest.json').then(r=>{if(!r.ok)throw Error('manifest');return r.json()}).then(m=>{
+ const hadiths=m.collections.reduce((n,x)=>n+x.hadith_records_detected,0);
+ const duas=m.collections.reduce((n,x)=>n+x.duas_detected,0);
+ document.getElementById('collection-count').textContent=m.imported_collections;
+ document.getElementById('hadith-count').textContent=hadiths.toLocaleString('ar-SA');
+ document.getElementById('dua-count').textContent=duas.toLocaleString('ar-SA');
+ document.getElementById('collection-list').innerHTML=m.collections.map(x=>{
+  const count=x.hadith_records_detected?x.hadith_records_detected.toLocaleString('ar-SA')+' حديث':'';
+  const dua=x.duas_detected?x.duas_detected.toLocaleString('ar-SA')+' دعاء':'';
+  return '<a class="feature-card" href="data/imports/jaguar16-v1.1.0/'+encodeURIComponent(x.file)+'"><span class="feature-icon">۞</span><h3>'+esc(x.name_ar||x.id)+'</h3><p>'+[count,dua].filter(Boolean).join(' · ')+'</p><b>فتح ملف البيانات ←</b></a>';
+ }).join('');
+}).catch(()=>document.getElementById('collection-list').textContent='تعذر تحميل فهرس البيانات المستوردة.');
+</script>
+</body></html>
