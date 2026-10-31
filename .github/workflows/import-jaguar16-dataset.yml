@@ -1,0 +1,40 @@
+name: Import Arabic hadith dataset (research snapshot)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/IMPORT_JAGUAR16_NOW"
+      - ".github/workflows/import-jaguar16-dataset.yml"
+      - "scripts/import_jaguar16_dataset.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-jaguar16-dataset
+  cancel-in-progress: false
+
+jobs:
+  import-arabic-only:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Download pinned upstream JSON release
+        run: |
+          curl --fail --location --retry 3 --output /tmp/collections-json.zip \
+            https://github.com/Jaguar16/open-hadith-data/releases/download/v1.1.0/collections-json.zip
+          echo "13ffb061ea3afbfb009c015d76daf4a5c131fa966574f77ab8c2841a019972d2  /tmp/collections-json.zip" | sha256sum --check
+      - name: Import Arabic fields and mark all records unreviewed
+        run: |
+          python3 scripts/import_jaguar16_dataset.py \
+            --zip /tmp/collections-json.zip \
+            --out data/imports/jaguar16-v1.1.0
+      - name: Commit imported snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/imports/jaguar16-v1.1.0
+          git commit -m "Import Arabic-only hadith dataset v1.1.0 for review" || echo "No changes to commit"
+          git push
