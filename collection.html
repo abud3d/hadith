@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="تصفح النسخة الأولى من مجموعات الحديث المستوردة، قبل التدقيق وإضافة المراجع.">
+<title>تصفح المجموعة | موسوعة الحديث النبوي</title>
+<link rel="stylesheet" href="assets/css/site.css">
+<style>
+.version-banner{padding:14px 18px;margin:0 0 22px;background:#f7f1e4;border:1px solid #e7d9bb;border-radius:7px;color:#69532f;font-size:13px}
+.collection-toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.collection-toolbar input{flex:1;min-width:220px;font:14px "IBM Plex Sans Arabic";border:1px solid var(--line);background:#fff;border-radius:5px;padding:12px}
+.record-card{background:#fff;border:1px solid var(--line);border-radius:7px;padding:20px;margin:0 0 14px}
+.record-meta{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px}
+.record-context{font-size:12px;color:var(--muted);margin-bottom:8px}
+.record-card h2{font:700 20px Amiri;color:var(--green);margin:6px 0}
+.record-card .matn{font:20px/2.1 Amiri;color:#263c32;white-space:pre-wrap}
+.record-card details{border-top:1px solid var(--line);margin-top:12px;padding-top:9px;font-size:13px}
+.record-card summary{cursor:pointer;color:var(--green);font-weight:600}
+.record-card details p{white-space:pre-wrap;overflow-wrap:anywhere}
+.record-card a{color:var(--green);text-decoration:underline}
+.pager{display:flex;align-items:center;justify-content:center;gap:14px;margin:24px 0}
+.pager button{border:1px solid var(--line);background:#fff;padding:8px 16px;border-radius:5px;font:13px "IBM Plex Sans Arabic";cursor:pointer}
+.pager button:disabled{opacity:.4;cursor:not-allowed}
+</style>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">ح</span><span>موسوعة الحديث النبوي الشاملة<small>فهرس علمي موثّق</small></span></a><nav><a href="index.html">الرئيسية</a><a href="books.html">الكتب</a><a href="hadiths.html">الأحاديث الموثقة</a><a class="active" href="imports.html">النسخة الأولى</a><a href="authors.html">المؤلفون</a><a href="categories.html">التصنيفات</a><a href="sources.html">المصادر والمنهجية</a></nav></header>
+<main class="page-wrap">
+<div class="page-intro"><span class="eyebrow">النسخة 1 · قبل التدقيق وإضافة المراجع</span><h1 id="collection-title">تحميل المجموعة…</h1><p id="collection-subtitle">نسخة بحثية أولية منشورة للقراءة والفحص، وليست طبعة محققة أو اعتماداً علمياً.</p></div>
+<div class="version-banner"><strong>تنبيه علمي:</strong> النصوص مستوردة آلياً من قاعدة Jaguar16 التي تصرّح باستخراجها من Sunnah.com، وتقرّ بعدم ضمان الاكتمال أو الدقة. لا تعتمد هذه الصفحة لإثبات صحة الحديث أو ضبط ألفاظه أو أرقامه. ستُحفظ نتائج التدقيق والمراجع في النسخة 2 دون طمس هذه النسخة.</div>
+<div class="collection-toolbar"><input id="search" type="search" placeholder="ابحث في رقم الحديث أو نصه أو الراوي…"><span class="status" id="result-count">جارٍ التحميل</span></div>
+<div id="records"><p>جارٍ تحميل سجلات المجموعة…</p></div>
+<div class="pager"><button id="prev" disabled>السابق</button><span id="page-info">—</span><button id="next" disabled>التالي</button></div>
+<p><a href="imports.html">← العودة إلى مجموعات النسخة الأولى</a></p>
+</main>
+<footer class="site-footer"><div><b>موسوعة الحديث النبوي الشاملة</b><p>النسخة 1: نقل بحثي أولي قبل التدقيق وإضافة المراجع.</p></div><div class="footer-links"><a href="hadiths.html">الأحاديث الموثقة</a><a href="docs/JAGUAR16_IMPORT.md">مصدر البيانات</a><a href="docs/ARABIC_REVIEW.md">تقرير الفحص</a></div><small>2026 · النسخة 1</small></footer>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const params=new URLSearchParams(location.search),id=params.get('id');
+const pageSize=25;let allRecords=[],filtered=[],page=0;
+const title=document.getElementById('collection-title'),records=document.getElementById('records');
+function flatten(node,context=[],out=[]){
+ if(Array.isArray(node)){node.forEach(x=>flatten(x,context,out));return out}
+ if(!node||typeof node!=='object')return out;
+ const isRecord=Object.prototype.hasOwnProperty.call(node,'hadith_number')&&['text_ar','matn_ar','isnad_ar'].some(k=>node[k]);
+ if(isRecord){out.push({...node,_context:context});return out}
+ const label=node.name_ar||node.title_ar||node.book_name_ar||node.chapter_name_ar||node.name||node.title;
+ const next=label&&typeof label==='string'&&!context.includes(label)?[...context,label]:context;
+ Object.values(node).forEach(v=>{if(v&&typeof v==='object')flatten(v,next,out)});
+ return out;
+}
+function render(){
+ const start=page*pageSize,items=filtered.slice(start,start+pageSize);
+ records.innerHTML=items.length?items.map(h=>{
+  const main=h.matn_ar||h.text_ar||'النص غير متاح في حقل المتن';
+  const source=h.url_source?'<p><a href="'+esc(h.url_source)+'" target="_blank" rel="noopener">فتح رابط المصدر الأصلي</a></p>':'';
+  const details=[['النص الكامل',h.text_ar],['الإسناد',h.isnad_ar],['المتن',h.matn_ar],['الراوي',h.narrator],['الحكم المنقول',h.grade_ar],['مرجع المصدر',h.source_reference],['معرّف المصدر',h.source_id]].filter(x=>x[1]);
+  return '<article class="record-card"><div class="record-meta"><span class="chip">رقم '+esc(h.hadith_number)+'</span><span class="chip">نسخة أولية غير مدققة</span></div><div class="record-context">'+esc((h._context||[]).join(' / '))+'</div><h2>'+(h.narrator?'الراوي: '+esc(h.narrator):'رواية رقم '+esc(h.hadith_number))+'</h2><p class="matn">'+esc(main)+'</p><details><summary>تفاصيل السجل والحقول المتاحة</summary>'+details.map(x=>'<p><strong>'+esc(x[0])+':</strong><br>'+esc(x[1])+'</p>').join('')+source+'</details></article>';
+ }).join(''):'<div class="detail-panel">لا توجد نتائج مطابقة.</div>';
+ document.getElementById('result-count').textContent=filtered.length.toLocaleString('ar-SA')+' سجل';
+ document.getElementById('page-info').textContent=(filtered.length?start+1:0).toLocaleString('ar-SA')+'–'+Math.min(start+pageSize,filtered.length).toLocaleString('ar-SA')+' من '+filtered.length.toLocaleString('ar-SA');
+ document.getElementById('prev').disabled=page===0;
+ document.getElementById('next').disabled=start+pageSize>=filtered.length;
+}
+async function init(){
+ if(!id||!/^(abudawud|adab|ahmad|bukhari|bulugh|darimi|ibnmajah|malik|mishkat|muslim|nasai|nawawi40|qudsi40|riyadussalihin|shahwaliullah40|shamail|tirmidhi|hisn)$/.test(id)){title.textContent='مجموعة غير معروفة';records.textContent='الرابط غير صالح.';return}
+ try{
+  const mr=await fetch('data/imports/jaguar16-v1.1.0/manifest.json');if(!mr.ok)throw Error('manifest');const manifest=await mr.json();
+  const meta=manifest.collections.find(x=>x.id===id);if(!meta)throw Error('collection');
+  title.textContent=meta.name_ar||id;
+  document.title=title.textContent+' | النسخة 1';
+  document.getElementById('collection-subtitle').textContent='النسخة 1 قبل التدقيق وإضافة المراجع · '+(meta.hadith_records_detected||meta.duas_detected||0).toLocaleString('ar-SA')+' سجل وفق manifest المصدر.';
+  const r=await fetch('data/imports/jaguar16-v1.1.0/'+encodeURIComponent(meta.file));if(!r.ok)throw Error('data');const data=await r.json();
+  allRecords=flatten(data);filtered=allRecords;render();
+  if(id==='hisn'&&!allRecords.length){records.innerHTML='<p class="detail-panel">هذا الملف للأدعية والأذكار وليس مجموعة أحاديث، ويُعرض هنا في النسخة الأولية عبر ملف البيانات الأصلي.</p><p><a href="data/imports/jaguar16-v1.1.0/hisn.json">فتح ملف حصن المسلم JSON</a></p>'}
+ }catch(e){title.textContent='تعذر تحميل المجموعة';records.textContent='تعذر قراءة الملف. يمكنك العودة إلى فهرس المجموعات.'}
+}
+document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();filtered=!q?allRecords:allRecords.filter(h=>[h.hadith_number,h.text_ar,h.matn_ar,h.isnad_ar,h.narrator,h.grade_ar,...(h._context||[])].join(' ').toLowerCase().includes(q));page=0;render()});
+document.getElementById('prev').addEventListener('click',()=>{if(page>0){page--;render()}});
+document.getElementById('next').addEventListener('click',()=>{if((page+1)*pageSize<filtered.length){page++;render()}});
+init();
+</script>
+</body></html>
