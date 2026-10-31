@@ -15,17 +15,16 @@
       "duplicate_hadith_number_value_count": 0,
       "field_counts": {
         "narrator_present": 4220,
-        "narrator_already_arabic": 4191,
+        "narrator_untranslated_or_ambiguous": 3074,
         "text_ar_present": 5274,
         "matn_ar_present": 5274,
         "isnad_ar_present": 4996,
         "grade_ar_present": 5193,
         "source_reference_missing": 5274,
         "url_source_present": 5274,
-        "text_ar_without_arabic_characters": 5064,
+        "narrator_exact_match_arabic_suggestion": 1146,
         "narrator_missing": 1054,
         "isnad_ar_missing": 278,
-        "narrator_untranslated_or_ambiguous": 29,
         "grade_ar_missing": 81
       }
     },
@@ -46,9 +45,9 @@
         "source_reference_missing": 1322,
         "url_source_present": 1322,
         "narrator_present": 565,
-        "narrator_already_arabic": 555,
+        "narrator_untranslated_or_ambiguous": 487,
         "isnad_ar_missing": 101,
-        "narrator_untranslated_or_ambiguous": 10
+        "narrator_exact_match_arabic_suggestion": 78
       }
     },
     {
@@ -61,17 +60,16 @@
       "duplicate_hadith_number_value_count": 0,
       "field_counts": {
         "narrator_present": 1305,
-        "narrator_already_arabic": 1291,
+        "narrator_untranslated_or_ambiguous": 1297,
         "text_ar_present": 1374,
         "matn_ar_present": 1374,
         "isnad_ar_present": 1338,
         "grade_ar_missing": 1374,
         "source_reference_missing": 1374,
         "url_source_present": 1374,
-        "text_ar_without_arabic_characters": 1371,
+        "narrator_exact_match_arabic_suggestion": 8,
         "isnad_ar_missing": 36,
-        "narrator_missing": 69,
-        "narrator_untranslated_or_ambiguous": 14
+        "narrator_missing": 69
       }
     },
     {
@@ -84,17 +82,16 @@
       "duplicate_hadith_number_value_count": 0,
       "field_counts": {
         "narrator_present": 7163,
-        "narrator_already_arabic": 7159,
+        "narrator_exact_match_arabic_suggestion": 2678,
         "text_ar_present": 7252,
         "matn_ar_present": 7252,
         "isnad_ar_present": 6819,
         "grade_ar_missing": 7252,
         "source_reference_missing": 7252,
         "url_source_present": 7252,
-        "text_ar_without_arabic_characters": 7237,
+        "narrator_untranslated_or_ambiguous": 4485,
         "isnad_ar_missing": 433,
-        "narrator_missing": 89,
-        "narrator_untranslated_or_ambiguous": 4
+        "narrator_missing": 89
       }
     },
     {
@@ -151,18 +148,17 @@
       "duplicate_hadith_number_value_count": 43,
       "field_counts": {
         "narrator_present": 1157,
-        "narrator_already_arabic": 1153,
+        "narrator_exact_match_arabic_suggestion": 336,
         "text_ar_present": 1557,
         "matn_ar_present": 1556,
         "isnad_ar_missing": 1322,
         "grade_ar_missing": 1557,
         "source_reference_missing": 1053,
         "url_source_present": 1557,
+        "narrator_untranslated_or_ambiguous": 821,
         "narrator_missing": 400,
         "source_reference_present": 504,
         "isnad_ar_present": 235,
-        "narrator_untranslated_or_ambiguous": 4,
-        "text_ar_without_arabic_characters": 1,
         "matn_ar_missing": 1
       }
     },
@@ -181,8 +177,7 @@
         "isnad_ar_present": 3406,
         "grade_ar_missing": 3406,
         "source_reference_missing": 3406,
-        "url_source_present": 3406,
-        "text_ar_without_arabic_characters": 106
+        "url_source_present": 3406
       }
     },
     {
@@ -210,17 +205,16 @@
       "duplicate_hadith_number_value_count": 4,
       "field_counts": {
         "narrator_present": 4228,
-        "narrator_already_arabic": 4214,
+        "narrator_exact_match_arabic_suggestion": 41,
         "text_ar_present": 4339,
         "matn_ar_present": 4339,
         "isnad_ar_present": 4252,
         "grade_ar_missing": 4339,
         "source_reference_missing": 4339,
         "url_source_present": 4339,
-        "text_ar_without_arabic_characters": 4121,
+        "narrator_untranslated_or_ambiguous": 4187,
         "isnad_ar_missing": 87,
-        "narrator_missing": 111,
-        "narrator_untranslated_or_ambiguous": 14
+        "narrator_missing": 111
       }
     },
     {
@@ -240,17 +234,16 @@
       "duplicate_hadith_number_value_count": 6,
       "field_counts": {
         "narrator_present": 1764,
-        "narrator_already_arabic": 1755,
+        "narrator_untranslated_or_ambiguous": 1763,
         "text_ar_present": 1846,
         "matn_ar_present": 1846,
         "isnad_ar_present": 751,
         "grade_ar_missing": 1846,
         "source_reference_missing": 1846,
         "url_source_present": 1846,
-        "text_ar_without_arabic_characters": 1832,
         "isnad_ar_missing": 1095,
         "narrator_missing": 82,
-        "narrator_untranslated_or_ambiguous": 9
+        "narrator_exact_match_arabic_suggestion": 1
       }
     },
     {
@@ -271,10 +264,9 @@
         "url_source_present": 5306,
         "isnad_ar_present": 482,
         "narrator_present": 2810,
-        "narrator_already_arabic": 2663,
-        "text_ar_without_arabic_characters": 102,
+        "narrator_untranslated_or_ambiguous": 2137,
+        "narrator_exact_match_arabic_suggestion": 673,
         "grade_ar_missing": 503,
-        "narrator_untranslated_or_ambiguous": 147,
         "source_reference_present": 1
       }
     },
@@ -288,17 +280,16 @@
       "duplicate_hadith_number_value_count": 0,
       "field_counts": {
         "narrator_present": 3020,
-        "narrator_already_arabic": 3013,
+        "narrator_untranslated_or_ambiguous": 2273,
         "text_ar_present": 3087,
         "matn_ar_present": 3087,
         "isnad_ar_present": 2638,
         "grade_ar_missing": 3087,
         "source_reference_missing": 3087,
         "url_source_present": 3087,
-        "text_ar_without_arabic_characters": 3082,
         "isnad_ar_missing": 449,
-        "narrator_missing": 67,
-        "narrator_untranslated_or_ambiguous": 7
+        "narrator_exact_match_arabic_suggestion": 747,
+        "narrator_missing": 67
       }
     },
     {
@@ -311,17 +302,16 @@
       "duplicate_hadith_number_value_count": 0,
       "field_counts": {
         "narrator_present": 5652,
-        "narrator_already_arabic": 5642,
+        "narrator_untranslated_or_ambiguous": 5494,
         "text_ar_present": 5754,
         "matn_ar_present": 5754,
         "isnad_ar_present": 5483,
         "grade_ar_missing": 5754,
         "source_reference_missing": 5754,
         "url_source_present": 5754,
-        "text_ar_without_arabic_characters": 5705,
         "narrator_missing": 102,
         "isnad_ar_missing": 271,
-        "narrator_untranslated_or_ambiguous": 10
+        "narrator_exact_match_arabic_suggestion": 158
       }
     },
     {
@@ -334,13 +324,14 @@
       "duplicate_hadith_number_value_count": 0,
       "field_counts": {
         "narrator_present": 42,
-        "narrator_already_arabic": 42,
+        "narrator_untranslated_or_ambiguous": 33,
         "text_ar_present": 42,
         "matn_ar_present": 42,
         "isnad_ar_missing": 36,
         "grade_ar_missing": 42,
         "source_reference_present": 39,
         "url_source_present": 42,
+        "narrator_exact_match_arabic_suggestion": 9,
         "isnad_ar_present": 6,
         "source_reference_missing": 3
       }
@@ -355,7 +346,7 @@
       "duplicate_hadith_number_value_count": 0,
       "field_counts": {
         "narrator_present": 40,
-        "narrator_already_arabic": 40,
+        "narrator_untranslated_or_ambiguous": 38,
         "text_ar_present": 40,
         "matn_ar_present": 40,
         "isnad_ar_present": 24,
@@ -363,7 +354,8 @@
         "source_reference_present": 39,
         "url_source_present": 40,
         "isnad_ar_missing": 16,
-        "source_reference_missing": 1
+        "source_reference_missing": 1,
+        "narrator_exact_match_arabic_suggestion": 2
       }
     },
     {
@@ -376,7 +368,7 @@
       "duplicate_hadith_number_value_count": 0,
       "field_counts": {
         "narrator_present": 1852,
-        "narrator_already_arabic": 1851,
+        "narrator_untranslated_or_ambiguous": 1036,
         "text_ar_present": 1896,
         "matn_ar_present": 1896,
         "isnad_ar_present": 949,
@@ -386,8 +378,7 @@
         "isnad_ar_missing": 947,
         "narrator_missing": 44,
         "source_reference_missing": 415,
-        "narrator_untranslated_or_ambiguous": 1,
-        "text_ar_without_arabic_characters": 44
+        "narrator_exact_match_arabic_suggestion": 816
       }
     },
     {
@@ -405,8 +396,7 @@
         "isnad_ar_missing": 40,
         "grade_ar_missing": 40,
         "source_reference_missing": 40,
-        "url_source_present": 40,
-        "text_ar_without_arabic_characters": 40
+        "url_source_present": 40
       }
     },
     {
@@ -426,11 +416,10 @@
         "source_reference_missing": 402,
         "url_source_present": 402,
         "narrator_present": 278,
-        "narrator_already_arabic": 276,
+        "narrator_exact_match_arabic_suggestion": 104,
+        "narrator_untranslated_or_ambiguous": 174,
         "isnad_ar_missing": 21,
-        "narrator_untranslated_or_ambiguous": 2,
-        "matn_ar_missing": 7,
-        "text_ar_without_arabic_characters": 1
+        "matn_ar_missing": 7
       }
     },
     {
@@ -447,15 +436,14 @@
       "duplicate_hadith_number_value_count": 3,
       "field_counts": {
         "narrator_present": 3770,
-        "narrator_already_arabic": 3723,
+        "narrator_untranslated_or_ambiguous": 2742,
         "text_ar_present": 3954,
         "matn_ar_present": 3954,
         "isnad_ar_present": 3901,
         "grade_ar_missing": 3954,
         "source_reference_missing": 3954,
         "url_source_present": 3954,
-        "text_ar_without_arabic_characters": 3515,
-        "narrator_untranslated_or_ambiguous": 47,
+        "narrator_exact_match_arabic_suggestion": 1028,
         "narrator_missing": 184,
         "isnad_ar_missing": 53
       }
@@ -463,17 +451,16 @@
   ],
   "totals": {
     "narrator_present": 37866,
-    "narrator_already_arabic": 37568,
+    "narrator_untranslated_or_ambiguous": 30041,
     "text_ar_present": 46891,
     "matn_ar_present": 46883,
     "isnad_ar_present": 36882,
     "grade_ar_present": 9996,
     "source_reference_missing": 44827,
     "url_source_present": 46891,
-    "text_ar_without_arabic_characters": 32221,
+    "narrator_exact_match_arabic_suggestion": 7825,
     "narrator_missing": 9025,
     "isnad_ar_missing": 10009,
-    "narrator_untranslated_or_ambiguous": 298,
     "grade_ar_missing": 36895,
     "hadith_records": 46891,
     "collections": 18,
@@ -482,228 +469,404 @@
   },
   "untranslated_narrator_values_top_100": [
     {
+      "value": "It was",
+      "occurrences": 4564
+    },
+    {
+      "value": "Malik",
+      "occurrences": 593
+    },
+    {
+      "value": "Aishah",
+      "occurrences": 503
+    },
+    {
+      "value": "Ibn `Abbas",
+      "occurrences": 478
+    },
+    {
+      "value": "Ibn 'Abbas",
+      "occurrences": 448
+    },
+    {
+      "value": "Ibn 'Umar",
+      "occurrences": 435
+    },
+    {
+      "value": "It was narrated that Abu Hurairah",
+      "occurrences": 385
+    },
+    {
+      "value": "the Prophet",
+      "occurrences": 332
+    },
+    {
+      "value": "Ibn `Umar",
+      "occurrences": 323
+    },
+    {
+      "value": "God's messenger",
+      "occurrences": 323
+    },
+    {
+      "value": "Abdullah",
+      "occurrences": 315
+    },
+    {
+      "value": "It was narrated that 'Aishah",
+      "occurrences": 296
+    },
+    {
+      "value": "It was narrated from Abu Hurairah that the Messenger of Allah",
+      "occurrences": 274
+    },
+    {
+      "value": "A'isha",
+      "occurrences": 234
+    },
+    {
+      "value": "AbuHurayrah",
+      "occurrences": 192
+    },
+    {
+      "value": "Abdullah bin `Umar",
+      "occurrences": 181
+    },
+    {
+      "value": "It was narrated that Ibn 'Abbas",
+      "occurrences": 168
+    },
+    {
+      "value": "Anas b. Malik",
+      "occurrences": 160
+    },
+    {
+      "value": "Jabir bin `Abdullah",
+      "occurrences": 160
+    },
+    {
+      "value": "Abu Hurayra",
+      "occurrences": 158
+    },
+    {
+      "value": "It was narrated that Anas bin Malik",
+      "occurrences": 142
+    },
+    {
+      "value": "Ibn Umar",
+      "occurrences": 139
+    },
+    {
+      "value": "It was narrated that Anas",
+      "occurrences": 131
+    },
+    {
+      "value": "It was narrated that Jabir",
+      "occurrences": 124
+    },
+    {
+      "value": "It is",
+      "occurrences": 122
+    },
+    {
+      "value": "It was narrated that Ibn 'Umar",
+      "occurrences": 119
+    },
+    {
+      "value": "Abu Sa`id Al-Khudri",
+      "occurrences": 117
+    },
+    {
+      "value": "Abu Sa'id al-Khudri",
+      "occurrences": 112
+    },
+    {
+      "value": "Ibn Mas'ud",
+      "occurrences": 108
+    },
+    {
+      "value": "It was narrated from Abu Hurairah that the Prophet",
+      "occurrences": 107
+    },
+    {
+      "value": "Abu Hurairah narrated that the Messenger of Allah",
+      "occurrences": 101
+    },
+    {
+      "value": "God's Messenger",
+      "occurrences": 97
+    },
+    {
+      "value": "Umm Salamah",
+      "occurrences": 96
+    },
+    {
       "value": "isha",
       "occurrences": 89
+    },
+    {
+      "value": "Abbas",
+      "occurrences": 77
+    },
+    {
+      "value": "Abdullah ibn Amr ibn al-'As",
+      "occurrences": 73
+    },
+    {
+      "value": "Al-Bara",
+      "occurrences": 73
+    },
+    {
+      "value": "Nafi`",
+      "occurrences": 68
+    },
+    {
+      "value": "his father",
+      "occurrences": 66
+    },
+    {
+      "value": "Abdur",
+      "occurrences": 66
+    },
+    {
+      "value": "Abdullah ibn Mas'ud",
+      "occurrences": 65
+    },
+    {
+      "value": "Ali ibn AbuTalib",
+      "occurrences": 65
+    },
+    {
+      "value": "It was narrated that 'Abdullah",
+      "occurrences": 65
+    },
+    {
+      "value": "Jabir bin 'Abdullah",
+      "occurrences": 64
+    },
+    {
+      "value": "Sahl bin Sa`d",
+      "occurrences": 61
+    },
+    {
+      "value": "that the Messenger of Allah said",
+      "occurrences": 59
+    },
+    {
+      "value": "She",
+      "occurrences": 56
+    },
+    {
+      "value": "Abu Hurayrah",
+      "occurrences": 55
+    },
+    {
+      "value": "It was narrated that Aishah",
+      "occurrences": 55
     },
     {
       "value": "that",
       "occurrences": 54
     },
     {
+      "value": "Nafi",
+      "occurrences": 51
+    },
+    {
+      "value": "Jabir b. 'Abdullah",
+      "occurrences": 51
+    },
+    {
+      "value": "It has been",
+      "occurrences": 51
+    },
+    {
+      "value": "Imran bin Husain",
+      "occurrences": 50
+    },
+    {
+      "value": "It was narrated that 'Ali",
+      "occurrences": 50
+    },
+    {
+      "value": "Abu Sa'eed Al-Khudri",
+      "occurrences": 50
+    },
+    {
+      "value": "Abu Bakra",
+      "occurrences": 49
+    },
+    {
+      "value": "Urwa",
+      "occurrences": 49
+    },
+    {
+      "value": "AbuSa'id al-Khudri",
+      "occurrences": 48
+    },
+    {
+      "value": "Abdullah bin 'Amr",
+      "occurrences": 48
+    },
+    {
+      "value": "Salim",
+      "occurrences": 45
+    },
+    {
+      "value": "Masruq",
+      "occurrences": 44
+    },
+    {
+      "value": "It was narrated that Abu Sa'eed Al-Khudri",
+      "occurrences": 44
+    },
+    {
+      "value": "Nafi'",
+      "occurrences": 42
+    },
+    {
+      "value": "Abdullah bin 'Umar",
+      "occurrences": 42
+    },
+    {
+      "value": "Jabir b. Samura",
+      "occurrences": 42
+    },
+    {
       "value": "him",
       "occurrences": 40
     },
     {
-      "value": "lt was",
-      "occurrences": 12
+      "value": "Abu Musa Al-Ash'ari",
+      "occurrences": 40
     },
     {
-      "value": "and",
-      "occurrences": 9
+      "value": "Abdullah bin `Amr",
+      "occurrences": 40
     },
     {
-      "value": "it was",
-      "occurrences": 9
+      "value": "Abu Sa`id",
+      "occurrences": 40
     },
     {
-      "value": "a man",
-      "occurrences": 6
+      "value": "Amr bin Shu'aib",
+      "occurrences": 39
     },
     {
-      "value": "idi",
-      "occurrences": 4
+      "value": "It was narrated from Anas bin Malik that the Messenger of Allah",
+      "occurrences": 39
     },
     {
-      "value": "who",
-      "occurrences": 4
+      "value": "Al-Bara'",
+      "occurrences": 38
     },
     {
-      "value": "also",
-      "occurrences": 4
+      "value": "Abu Umamah",
+      "occurrences": 38
     },
     {
-      "value": "ishah",
-      "occurrences": 3
+      "value": "Ibn Shihab",
+      "occurrences": 37
     },
     {
-      "value": "his",
-      "occurrences": 3
+      "value": "Abu Sa'id",
+      "occurrences": 37
     },
     {
-      "value": "people",
-      "occurrences": 3
+      "value": "Abdullah bin `Abbas",
+      "occurrences": 36
     },
     {
-      "value": "her",
-      "occurrences": 3
+      "value": "It was narrated that Jabir bin 'Abdullah",
+      "occurrences": 36
     },
     {
-      "value": "then",
-      "occurrences": 3
+      "value": "Um Salama",
+      "occurrences": 35
     },
     {
-      "value": "a woman",
-      "occurrences": 2
+      "value": "It was narrated that Abu Dharr",
+      "occurrences": 35
     },
     {
-      "value": "this tradition saying",
-      "occurrences": 2
+      "value": "Adi bin Hatim",
+      "occurrences": 34
     },
     {
-      "value": "ash",
-      "occurrences": 2
+      "value": "Jarir",
+      "occurrences": 33
     },
     {
-      "value": "has",
-      "occurrences": 2
+      "value": "Qatada",
+      "occurrences": 33
     },
     {
-      "value": "ari",
-      "occurrences": 2
+      "value": "Abu Sa'eed",
+      "occurrences": 33
     },
     {
-      "value": "ibn",
-      "occurrences": 2
+      "value": "It was narrated that Ibn Abbas",
+      "occurrences": 33
     },
     {
-      "value": "she",
-      "occurrences": 2
+      "value": "Sa`id bin Jubair",
+      "occurrences": 31
     },
     {
-      "value": "them",
-      "occurrences": 2
+      "value": "It was narrated that 'Abdullah bin 'Amr",
+      "occurrences": 31
     },
     {
-      "value": "been",
-      "occurrences": 2
+      "value": "Sahl",
+      "occurrences": 30
     },
     {
-      "value": "messenger",
-      "occurrences": 2
+      "value": "Ibn",
+      "occurrences": 30
     },
     {
-      "value": "have",
-      "occurrences": 2
+      "value": "Mujahid",
+      "occurrences": 30
     },
     {
-      "value": "this story saying",
-      "occurrences": 1
+      "value": "Maimuna",
+      "occurrences": 30
     },
     {
-      "value": "a person",
-      "occurrences": 1
+      "value": "Buraidah",
+      "occurrences": 29
     },
     {
-      "value": "jabir",
-      "occurrences": 1
+      "value": "Abu Musa Al-Ash`ari",
+      "occurrences": 29
     },
     {
-      "value": "to me",
-      "occurrences": 1
+      "value": "Sahl bin Sa'd",
+      "occurrences": 29
     },
     {
-      "value": "tradition",
-      "occurrences": 1
+      "value": "It was narrated that Umm Salamah",
+      "occurrences": 29
     },
     {
-      "value": "ath",
-      "occurrences": 1
+      "value": "Abu Umama",
+      "occurrences": 28
     },
     {
-      "value": "one",
-      "occurrences": 1
+      "value": "Nafi from Abdullah ibn Umar that the Messenger of Allah",
+      "occurrences": 28
     },
     {
-      "value": "the people",
-      "occurrences": 1
+      "value": "Umar ibn al-Khattab",
+      "occurrences": 27
     },
     {
-      "value": "everybody",
-      "occurrences": 1
+      "value": "Jabir bin",
+      "occurrences": 27
     },
     {
-      "value": "the day he had married her",
-      "occurrences": 1
-    },
-    {
-      "value": "man",
-      "occurrences": 1
-    },
-    {
-      "value": "awwidh",
-      "occurrences": 1
-    },
-    {
-      "value": "dikarib",
-      "occurrences": 1
-    },
-    {
-      "value": "they",
-      "occurrences": 1
-    },
-    {
-      "value": "awiya",
-      "occurrences": 1
-    },
-    {
-      "value": "her grand-mother",
-      "occurrences": 1
-    },
-    {
-      "value": "alla",
-      "occurrences": 1
-    },
-    {
-      "value": "bad",
-      "occurrences": 1
-    },
-    {
-      "value": "mir",
-      "occurrences": 1
-    },
-    {
-      "value": "ribi",
-      "occurrences": 1
-    },
-    {
-      "value": "aib",
-      "occurrences": 1
-    },
-    {
-      "value": "here",
-      "occurrences": 1
-    },
-    {
-      "value": "was",
-      "occurrences": 1
-    },
-    {
-      "value": "had",
-      "occurrences": 1
-    },
-    {
-      "value": "his mother",
-      "occurrences": 1
-    },
-    {
-      "value": "his grandmothers",
-      "occurrences": 1
-    },
-    {
-      "value": "that he heard",
-      "occurrences": 1
-    },
-    {
-      "value": "his grandmother",
-      "occurrences": 1
-    },
-    {
-      "value": "to me, he said",
-      "occurrences": 1
-    },
-    {
-      "value": "the",
-      "occurrences": 1
+      "value": "Thabit",
+      "occurrences": 27
     }
   ]
-}\n
+}
