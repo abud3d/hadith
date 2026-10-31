@@ -1,0 +1,460 @@
+{
+  "schema_version": "1.0.0",
+  "notice": "Initial candidate catalog only. Bibliographic identity and classifications require source review. No hadith text or edition data is included.",
+  "books": [
+    {
+      "book_id": "sahih-al-bukhari",
+      "title_ar": "صحيح البخاري",
+      "author_id": "bukhari",
+      "alternate_titles": [],
+      "category_ids": [
+        "sihah",
+        "jawami"
+      ],
+      "primary_category_id": "sihah",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "sahih-muslim",
+      "title_ar": "صحيح مسلم",
+      "author_id": "muslim",
+      "alternate_titles": [],
+      "category_ids": [
+        "sihah",
+        "jawami"
+      ],
+      "primary_category_id": "sihah",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "sahih-ibn-khuzaimah",
+      "title_ar": "صحيح ابن خزيمة",
+      "author_id": "ibn-khuzaimah",
+      "alternate_titles": [],
+      "category_ids": [
+        "sihah"
+      ],
+      "primary_category_id": "sihah",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "sahih-ibn-hibban",
+      "title_ar": "صحيح ابن حبان",
+      "author_id": "ibn-hibban",
+      "alternate_titles": [],
+      "category_ids": [
+        "sihah"
+      ],
+      "primary_category_id": "sihah",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "mustadrak-al-hakim",
+      "title_ar": "المستدرك على الصحيحين",
+      "author_id": "hakim",
+      "alternate_titles": [],
+      "category_ids": [
+        "mustadrakat"
+      ],
+      "primary_category_id": "mustadrakat",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "sunan-abi-dawud",
+      "title_ar": "سنن أبي داود",
+      "author_id": "abu-dawud",
+      "alternate_titles": [],
+      "category_ids": [
+        "sunan"
+      ],
+      "primary_category_id": "sunan",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "jami-al-tirmidhi",
+      "title_ar": "الجامع (سنن الترمذي)",
+      "author_id": "tirmidhi",
+      "alternate_titles": [],
+      "category_ids": [
+        "sunan",
+        "jawami"
+      ],
+      "primary_category_id": "sunan",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "sunan-al-nasai",
+      "title_ar": "سنن النسائي (المجتبى)",
+      "author_id": "nasai",
+      "alternate_titles": [],
+      "category_ids": [
+        "sunan"
+      ],
+      "primary_category_id": "sunan",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "sunan-ibn-majah",
+      "title_ar": "سنن ابن ماجه",
+      "author_id": "ibn-majah",
+      "alternate_titles": [],
+      "category_ids": [
+        "sunan"
+      ],
+      "primary_category_id": "sunan",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "sunan-al-daraqutni",
+      "title_ar": "سنن الدارقطني",
+      "author_id": "daraqutni",
+      "alternate_titles": [],
+      "category_ids": [
+        "sunan"
+      ],
+      "primary_category_id": "sunan",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "al-sunan-al-kubra-bayhaqi",
+      "title_ar": "السنن الكبرى",
+      "author_id": "bayhaqi",
+      "alternate_titles": [],
+      "category_ids": [
+        "sunan"
+      ],
+      "primary_category_id": "sunan",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "al-jami-al-saghir",
+      "title_ar": "الجامع الصغير",
+      "author_id": "suyuti",
+      "alternate_titles": [],
+      "category_ids": [
+        "jawami"
+      ],
+      "primary_category_id": "jawami",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "jam-al-jawami",
+      "title_ar": "جمع الجوامع",
+      "author_id": "suyuti",
+      "alternate_titles": [],
+      "category_ids": [
+        "jawami"
+      ],
+      "primary_category_id": "jawami",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "musnad-ahmad",
+      "title_ar": "مسند الإمام أحمد",
+      "author_id": "ahmad-ibn-hanbal",
+      "alternate_titles": [],
+      "category_ids": [
+        "masanid"
+      ],
+      "primary_category_id": "masanid",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "musnad-al-tayalisi",
+      "title_ar": "مسند أبي داود الطيالسي",
+      "author_id": "tayalisi",
+      "alternate_titles": [],
+      "category_ids": [
+        "masanid"
+      ],
+      "primary_category_id": "masanid",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "musnad-abi-yala",
+      "title_ar": "مسند أبي يعلى",
+      "author_id": "abu-yala",
+      "alternate_titles": [],
+      "category_ids": [
+        "masanid"
+      ],
+      "primary_category_id": "masanid",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "al-bahr-al-zakhkhar",
+      "title_ar": "مسند البزار (البحر الزخار)",
+      "author_id": "bazzar",
+      "alternate_titles": [],
+      "category_ids": [
+        "masanid"
+      ],
+      "primary_category_id": "masanid",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "al-muwatta",
+      "title_ar": "الموطأ",
+      "author_id": "malik",
+      "alternate_titles": [],
+      "category_ids": [
+        "muwattaat"
+      ],
+      "primary_category_id": "muwattaat",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "musannaf-abd-alrazzaq",
+      "title_ar": "المصنف",
+      "author_id": "abd-alrazzaq",
+      "alternate_titles": [],
+      "category_ids": [
+        "musannafat"
+      ],
+      "primary_category_id": "musannafat",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "musannaf-ibn-abi-shayba",
+      "title_ar": "المصنف",
+      "author_id": "ibn-abi-shayba",
+      "alternate_titles": [],
+      "category_ids": [
+        "musannafat"
+      ],
+      "primary_category_id": "musannafat",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "al-mujam-al-kabir",
+      "title_ar": "المعجم الكبير",
+      "author_id": "tabarani",
+      "alternate_titles": [],
+      "category_ids": [
+        "maajim"
+      ],
+      "primary_category_id": "maajim",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "al-mujam-al-awsat",
+      "title_ar": "المعجم الأوسط",
+      "author_id": "tabarani",
+      "alternate_titles": [],
+      "category_ids": [
+        "maajim"
+      ],
+      "primary_category_id": "maajim",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "al-mujam-al-saghir",
+      "title_ar": "المعجم الصغير",
+      "author_id": "tabarani",
+      "alternate_titles": [],
+      "category_ids": [
+        "maajim"
+      ],
+      "primary_category_id": "maajim",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "ilal-ibn-abi-hatim",
+      "title_ar": "علل الحديث",
+      "author_id": "ibn-abi-hatim",
+      "alternate_titles": [],
+      "category_ids": [
+        "ilal"
+      ],
+      "primary_category_id": "ilal",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "al-ilal-wa-marifat-al-rijal",
+      "title_ar": "العلل ومعرفة الرجال",
+      "author_id": "ahmad-ibn-hanbal",
+      "alternate_titles": [],
+      "category_ids": [
+        "ilal",
+        "rijal"
+      ],
+      "primary_category_id": "ilal",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "tahdhib-al-kamal",
+      "title_ar": "تهذيب الكمال",
+      "author_id": "muzzi",
+      "alternate_titles": [],
+      "category_ids": [
+        "rijal"
+      ],
+      "primary_category_id": "rijal",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "tahdhib-al-tahdhib",
+      "title_ar": "تهذيب التهذيب",
+      "author_id": "ibn-hajar",
+      "alternate_titles": [],
+      "category_ids": [
+        "rijal"
+      ],
+      "primary_category_id": "rijal",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "taqrib-al-tahdhib",
+      "title_ar": "تقريب التهذيب",
+      "author_id": "ibn-hajar",
+      "alternate_titles": [],
+      "category_ids": [
+        "rijal"
+      ],
+      "primary_category_id": "rijal",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "nasb-al-raya",
+      "title_ar": "نصب الراية",
+      "author_id": "zaylai",
+      "alternate_titles": [],
+      "category_ids": [
+        "takhrij"
+      ],
+      "primary_category_id": "takhrij",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    },
+    {
+      "book_id": "al-talkhis-al-habir",
+      "title_ar": "التلخيص الحبير",
+      "author_id": "ibn-hajar",
+      "alternate_titles": [],
+      "category_ids": [
+        "takhrij"
+      ],
+      "primary_category_id": "takhrij",
+      "bibliographic_status": "candidate",
+      "verification_source_ids": [],
+      "edition_ids": [],
+      "rights_status": "not_applicable_to_metadata_only",
+      "notes": "بيانات تعريفية أولية؛ يلزم التحقق الببليوغرافي قبل اعتماد السجل."
+    }
+  ]
+}
