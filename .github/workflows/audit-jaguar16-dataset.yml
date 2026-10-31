@@ -1,5 +1,5 @@
 name: Audit and Arabic enrichment of imported hadith data
-# Rebuilds a separate, reversible review layer; never edits source snapshots. Mapping or comparison changes trigger a fresh report with a Bukhari comparison plus exact-match suggestions for missing isnad only; never infer matn from remaining text.
+# Rebuilds a separate, reversible review layer; never edits source snapshots. Mapping or comparison changes trigger a fresh report with a Bukhari comparison plus exact-match suggestions for missing isnad only; never infer matn from remaining text; report only safe exact matches.
 
 on:
   workflow_dispatch:
