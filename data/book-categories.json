@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "categories": [
+    {
+      "id": "sihah",
+      "name_ar": "الصحاح",
+      "description_ar": "مصنفات اشتهرت بالتزام مؤلفيها شروطاً للصحة؛ ولا يعني ذلك الحكم بصحة كل رواية في كل كتاب أُدرج هنا.",
+      "status": "candidate"
+    },
+    {
+      "id": "sunan",
+      "name_ar": "السنن",
+      "description_ar": "مصنفات مرتبة غالباً على أبواب الأحكام.",
+      "status": "candidate"
+    },
+    {
+      "id": "jawami",
+      "name_ar": "الجوامع",
+      "description_ar": "مصنفات تجمع أبواباً متعددة من موضوعات الدين والحديث.",
+      "status": "candidate"
+    },
+    {
+      "id": "masanid",
+      "name_ar": "المسانيد",
+      "description_ar": "مصنفات ترتب المرويات غالباً على أسماء الصحابة.",
+      "status": "candidate"
+    },
+    {
+      "id": "muwattaat",
+      "name_ar": "الموطآت",
+      "description_ar": "مصنفات ذات ترتيب فقهي أو موضوعي عُرفت بهذا الوصف.",
+      "status": "candidate"
+    },
+    {
+      "id": "musannafat",
+      "name_ar": "المصنفات",
+      "description_ar": "مصنفات حديثية مرتبة على الأبواب وتضم المرفوع والموقوف والمقطوع بحسب الكتاب.",
+      "status": "candidate"
+    },
+    {
+      "id": "maajim",
+      "name_ar": "المعاجم",
+      "description_ar": "مصنفات ترتب المرويات وفق شيوخ المصنف أو ترتيب آخر خاص.",
+      "status": "candidate"
+    },
+    {
+      "id": "mustadrakat",
+      "name_ar": "المستدركات",
+      "description_ar": "مصنفات تستدرك على كتب أو شروط سابقة؛ ولا يدل الوصف وحده على صحة كل ما فيها.",
+      "status": "candidate"
+    },
+    {
+      "id": "ilal",
+      "name_ar": "كتب العلل",
+      "description_ar": "مراجع لدراسة علل الأحاديث وطرقها.",
+      "status": "candidate"
+    },
+    {
+      "id": "rijal",
+      "name_ar": "كتب الرجال",
+      "description_ar": "مراجع تراجم الرواة وأحوالهم.",
+      "status": "candidate"
+    },
+    {
+      "id": "takhrij",
+      "name_ar": "كتب التخريج",
+      "description_ar": "مراجع عزو الأحاديث وجمع طرقها ومناقشة أحكامها.",
+      "status": "candidate"
+    }
+  ]
+}
