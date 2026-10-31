@@ -1,7 +1,7 @@
 {
   "status": "review_suggestions_only",
   "method": "exact match against a small curated dictionary; no fuzzy matching",
-  "matched_records": 13308,
+  "matched_records": 13589,
   "suggestions": [
     {
       "collection_id": "abudawud",
@@ -433,6 +433,15 @@
       "narrator_original": "Abdullah ibn Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:133",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "135",
+      "reference": "Sunan Abi Dawud 135",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:135",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -1562,6 +1571,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "495",
+      "reference": "Sunan Abi Dawud 495",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:495",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "508",
       "reference": "Sunan Abi Dawud 508",
       "narrator_original": "Anas",
@@ -1621,6 +1639,15 @@
       "narrator_original": "Anas ibn Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:521",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "524",
+      "reference": "Sunan Abi Dawud 524",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:524",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -1877,6 +1904,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "617",
+      "reference": "Sunan Abi Dawud 617",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:617",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "623",
       "reference": "Sunan Abi Dawud 623",
       "narrator_original": "Abu Hurairah",
@@ -1963,6 +1999,15 @@
       "narrator_original": "Abdullah ibn Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:647",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "653",
+      "reference": "Sunan Abi Dawud 653",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:653",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -2957,6 +3002,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "1079",
+      "reference": "Sunan Abi Dawud 1079",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1079",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "1081",
       "reference": "Sunan Abi Dawud 1081",
       "narrator_original": "Ibn 'Umar",
@@ -3007,6 +3061,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:1112",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "1113",
+      "reference": "Sunan Abi Dawud 1113",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1113",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -3155,6 +3218,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "1152",
+      "reference": "Sunan Abi Dawud 1152",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1152",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "1156",
       "reference": "Sunan Abi Dawud 1156",
       "narrator_original": "Abdullah ibn Umar",
@@ -3268,6 +3340,15 @@
       "narrator_original": "Ibn 'Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:1189",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "1194",
+      "reference": "Sunan Abi Dawud 1194",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1194",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -4091,11 +4172,47 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "1390",
+      "reference": "Sunan Abi Dawud 1390",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1390",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "1394",
+      "reference": "Sunan Abi Dawud 1394",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1394",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "1395",
+      "reference": "Sunan Abi Dawud 1395",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1395",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "1396",
       "reference": "Sunan Abi Dawud 1396",
       "narrator_original": "Ibn Mas'ud",
       "narrator_ar": "عبد الله بن مسعود رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:1396",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "1398",
+      "reference": "Sunan Abi Dawud 1398",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1398",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -4343,6 +4460,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "1464",
+      "reference": "Sunan Abi Dawud 1464",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1464",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "1466",
       "reference": "Sunan Abi Dawud 1466",
       "narrator_original": "Umm Salamah",
@@ -4433,6 +4559,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "1502",
+      "reference": "Sunan Abi Dawud 1502",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1502",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "1504",
       "reference": "Sunan Abi Dawud 1504",
       "narrator_original": "AbuHurayrah",
@@ -4501,6 +4636,15 @@
       "narrator_original": "Jabir ibn Abdullah",
       "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:1533",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "1535",
+      "reference": "Sunan Abi Dawud 1535",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1535",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -4829,6 +4973,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "1683",
+      "reference": "Sunan Abi Dawud 1683",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1683",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "1684",
       "reference": "Sunan Abi Dawud 1684",
       "narrator_original": "Abu Musa",
@@ -4861,6 +5014,24 @@
       "narrator_original": "Anas",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:1693",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "1698",
+      "reference": "Sunan Abi Dawud 1698",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1698",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "1710",
+      "reference": "Sunan Abi Dawud 1710",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:1710",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -5779,6 +5950,15 @@
       "narrator_original": "Abdullah ibn Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:2049",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "2051",
+      "reference": "Sunan Abi Dawud 2051",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2051",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -7007,6 +7187,24 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "2487",
+      "reference": "Sunan Abi Dawud 2487",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2487",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "2489",
+      "reference": "Sunan Abi Dawud 2489",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2489",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "2495",
       "reference": "Sunan Abi Dawud 2495",
       "narrator_original": "Abu Hurairah",
@@ -7052,6 +7250,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "2519",
+      "reference": "Sunan Abi Dawud 2519",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2519",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "2520",
       "reference": "Sunan Abi Dawud 2520",
       "narrator_original": "Abdullah ibn Abbas",
@@ -7066,6 +7273,24 @@
       "narrator_original": "Aisha",
       "narrator_ar": "عائشة أم المؤمنين رضي الله عنها",
       "url_source": "https://sunnah.com/abudawud:2523",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "2526",
+      "reference": "Sunan Abi Dawud 2526",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2526",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "2528",
+      "reference": "Sunan Abi Dawud 2528",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2528",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -7349,6 +7574,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "2607",
+      "reference": "Sunan Abi Dawud 2607",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2607",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "2609",
       "reference": "Sunan Abi Dawud 2609",
       "narrator_original": "AbuHurayrah",
@@ -7493,6 +7727,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "2694",
+      "reference": "Sunan Abi Dawud 2694",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2694",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "2698",
       "reference": "Sunan Abi Dawud 2698",
       "narrator_original": "Abdullah ibn Umar",
@@ -7507,6 +7750,24 @@
       "narrator_original": "Abdullah ibn Umar",
       "narrator_ar": "عبد الله بن عمر رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:2701",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "2712",
+      "reference": "Sunan Abi Dawud 2712",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2712",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "2715",
+      "reference": "Sunan Abi Dawud 2715",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2715",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -7601,6 +7862,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "2751",
+      "reference": "Sunan Abi Dawud 2751",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2751",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "2764",
       "reference": "Sunan Abi Dawud 2764",
       "narrator_original": "Aisha",
@@ -7651,6 +7921,15 @@
       "narrator_original": "Abdullah ibn Umar",
       "narrator_ar": "عبد الله بن عمر رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:2782",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "2789",
+      "reference": "Sunan Abi Dawud 2789",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2789",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -7862,6 +8141,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "2857",
+      "reference": "Sunan Abi Dawud 2857",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2857",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "2859",
       "reference": "Sunan Abi Dawud 2859",
       "narrator_original": "Abdullah ibn Abbas",
@@ -7988,6 +8276,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "2885",
+      "reference": "Sunan Abi Dawud 2885",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2885",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "2886",
       "reference": "Sunan Abi Dawud 2886",
       "narrator_original": "Jabir",
@@ -8038,6 +8335,15 @@
       "narrator_original": "Abdullah ibn Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:2905",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "2911",
+      "reference": "Sunan Abi Dawud 2911",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:2911",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -8384,6 +8690,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "3088",
+      "reference": "Sunan Abi Dawud 3088",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3088",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "3091",
       "reference": "Sunan Abi Dawud 3091",
       "narrator_original": "Abu Musa",
@@ -8456,6 +8771,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "3107",
+      "reference": "Sunan Abi Dawud 3107",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3107",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "3108",
       "reference": "Sunan Abi Dawud 3108",
       "narrator_original": "Anas",
@@ -8524,6 +8848,15 @@
       "narrator_original": "Aishah",
       "narrator_ar": "عائشة أم المؤمنين رضي الله عنها",
       "url_source": "https://sunnah.com/abudawud:3122",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "3123",
+      "reference": "Sunan Abi Dawud 3123",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3123",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -9059,6 +9392,24 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "3273",
+      "reference": "Sunan Abi Dawud 3273",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3273",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "3274",
+      "reference": "Sunan Abi Dawud 3274",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3274",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "3275",
       "reference": "Sunan Abi Dawud 3275",
       "narrator_original": "Abdullah ibn Abbas",
@@ -9325,6 +9676,15 @@
       "narrator_original": "Abdullah ibn Umar",
       "narrator_ar": "عبد الله بن عمر رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:3354",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "3357",
+      "reference": "Sunan Abi Dawud 3357",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3357",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -9644,6 +10004,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "3456",
+      "reference": "Sunan Abi Dawud 3456",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3456",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "3460",
       "reference": "Sunan Abi Dawud 3460",
       "narrator_original": "AbuHurayrah",
@@ -9950,6 +10319,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "3530",
+      "reference": "Sunan Abi Dawud 3530",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3530",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "3532",
       "reference": "Sunan Abi Dawud 3532",
       "narrator_original": "Aishah",
@@ -10004,11 +10382,29 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "3540",
+      "reference": "Sunan Abi Dawud 3540",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3540",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "3545",
       "reference": "Sunan Abi Dawud 3545",
       "narrator_original": "Jabir",
       "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:3545",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "3547",
+      "reference": "Sunan Abi Dawud 3547",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3547",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -10117,6 +10513,15 @@
       "narrator_original": "Anas ibn Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:3578",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "3580",
+      "reference": "Sunan Abi Dawud 3580",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3580",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -10265,6 +10670,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "3646",
+      "reference": "Sunan Abi Dawud 3646",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3646",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "3649",
       "reference": "Sunan Abi Dawud 3649",
       "narrator_original": "Abu Hurairah",
@@ -10315,6 +10729,15 @@
       "narrator_original": "AbuHurayrah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:3662",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "3663",
+      "reference": "Sunan Abi Dawud 3663",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3663",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -10378,6 +10801,15 @@
       "narrator_original": "Abu Musa",
       "narrator_ar": "أبو موسى الأشعري رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:3684",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "3685",
+      "reference": "Sunan Abi Dawud 3685",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3685",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -10661,6 +11093,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "3770",
+      "reference": "Sunan Abi Dawud 3770",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3770",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "3771",
       "reference": "Sunan Abi Dawud 3771",
       "narrator_original": "Anas",
@@ -10801,6 +11242,15 @@
       "narrator_original": "Jabir ibn Abdullah",
       "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:3807",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "3811",
+      "reference": "Sunan Abi Dawud 3811",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3811",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -11003,6 +11453,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "3869",
+      "reference": "Sunan Abi Dawud 3869",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3869",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "3872",
       "reference": "Sunan Abi Dawud 3872",
       "narrator_original": "Abu Hurairah",
@@ -11062,6 +11521,15 @@
       "narrator_original": "Anas",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:3890",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "3893",
+      "reference": "Sunan Abi Dawud 3893",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:3893",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -11444,6 +11912,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "4011",
+      "reference": "Sunan Abi Dawud 4011",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4011",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "4019",
       "reference": "Sunan Abi Dawud 4019",
       "narrator_original": "AbuHurayrah",
@@ -11611,6 +12088,24 @@
       "narrator_original": "Jabir ibn Abdullah",
       "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:4062",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "4068",
+      "reference": "Sunan Abi Dawud 4068",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4068",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "4069",
+      "reference": "Sunan Abi Dawud 4069",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4069",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -12443,6 +12938,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "4265",
+      "reference": "Sunan Abi Dawud 4265",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4265",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "4275",
       "reference": "Sunan Abi Dawud 4275",
       "narrator_original": "Ibn 'Abbas",
@@ -12484,6 +12988,15 @@
       "narrator_original": "Anas ibn Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:4307",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "4309",
+      "reference": "Sunan Abi Dawud 4309",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4309",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -12560,6 +13073,24 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "4342",
+      "reference": "Sunan Abi Dawud 4342",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4342",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "4343",
+      "reference": "Sunan Abi Dawud 4343",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4343",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "4353",
       "reference": "Sunan Abi Dawud 4353",
       "narrator_original": "Aisha",
@@ -12614,6 +13145,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "4376",
+      "reference": "Sunan Abi Dawud 4376",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4376",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "4386",
       "reference": "Sunan Abi Dawud 4386",
       "narrator_original": "Abdullah ibn Umar",
@@ -12628,6 +13168,15 @@
       "narrator_original": "Abdullah ibn Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:4387",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "4390",
+      "reference": "Sunan Abi Dawud 4390",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4390",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -13073,6 +13622,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "4566",
+      "reference": "Sunan Abi Dawud 4566",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4566",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "4572",
       "reference": "Sunan Abi Dawud 4572",
       "narrator_original": "Ibn 'Abbas",
@@ -13141,6 +13699,15 @@
       "narrator_original": "Abdullah ibn Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/abudawud:4582",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "4588",
+      "reference": "Sunan Abi Dawud 4588",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4588",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -13442,6 +14009,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "4742",
+      "reference": "Sunan Abi Dawud 4742",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4742",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "4743",
       "reference": "Sunan Abi Dawud 4743",
       "narrator_original": "Abu Hurairah",
@@ -13501,6 +14077,15 @@
       "narrator_original": "Abu Dharr",
       "narrator_ar": "أبو ذر الغفاري رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:4759",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "4771",
+      "reference": "Sunan Abi Dawud 4771",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4771",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -13757,6 +14342,24 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "4844",
+      "reference": "Sunan Abi Dawud 4844",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4844",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "4845",
+      "reference": "Sunan Abi Dawud 4845",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4845",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "4855",
       "reference": "Sunan Abi Dawud 4855",
       "narrator_original": "AbuHurayrah",
@@ -13771,6 +14374,15 @@
       "narrator_original": "AbuHurayrah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:4856",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "4857",
+      "reference": "Sunan Abi Dawud 4857",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4857",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -14108,11 +14720,29 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "4941",
+      "reference": "Sunan Abi Dawud 4941",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4941",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "4942",
       "reference": "Sunan Abi Dawud 4942",
       "narrator_original": "AbuHurayrah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:4942",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "4943",
+      "reference": "Sunan Abi Dawud 4943",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:4943",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -14293,6 +14923,15 @@
       "narrator_original": "Anas ibn Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:5002",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "5005",
+      "reference": "Sunan Abi Dawud 5005",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:5005",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -14846,6 +15485,15 @@
     },
     {
       "collection_id": "abudawud",
+      "hadith_number": "5152",
+      "reference": "Sunan Abi Dawud 5152",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:5152",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
       "hadith_number": "5153",
       "reference": "Sunan Abi Dawud 5153",
       "narrator_original": "Abu Hurairah",
@@ -15085,6 +15733,15 @@
       "narrator_original": "Abu Qatadah",
       "narrator_ar": "أبو قتادة الأنصاري رضي الله عنه",
       "url_source": "https://sunnah.com/abudawud:5228",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "abudawud",
+      "hadith_number": "5235",
+      "reference": "Sunan Abi Dawud 5235",
+      "narrator_original": "Abdullah ibn Amr ibn al-'As",
+      "narrator_ar": "عبد الله بن عمرو بن العاص رضي الله عنهما",
+      "url_source": "https://sunnah.com/abudawud:5235",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -17821,6 +18478,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ahmad:63",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ahmad",
+      "hadith_number": "67",
+      "reference": "Musnad Ahmad ibn Hanbal 67",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ahmad:67",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -60017,11 +60683,29 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "943",
+      "reference": "Sunan Ibn Majah 943",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:943",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "946",
       "reference": "Sunan Ibn Majah 946",
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:946",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "950",
+      "reference": "Sunan Ibn Majah 950",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:950",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -60296,11 +60980,29 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "1110",
+      "reference": "Sunan Ibn Majah 1110",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1110",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "1114",
       "reference": "Sunan Ibn Majah 1114",
       "narrator_original": "It was narrated that Jabir",
       "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
       "url_source": "https://sunnah.com/ibnmajah:1114",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "1121",
+      "reference": "Sunan Ibn Majah 1121",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1121",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -60368,6 +61070,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "1167",
+      "reference": "Sunan Ibn Majah 1167",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1167",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "1183",
       "reference": "Sunan Ibn Majah 1183",
       "narrator_original": "It was narrated that Anas bin Malik",
@@ -60391,6 +61102,24 @@
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:1214",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "1216",
+      "reference": "Sunan Ibn Majah 1216",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1216",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "1217",
+      "reference": "Sunan Ibn Majah 1217",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1217",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -60530,6 +61259,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "1372",
+      "reference": "Sunan Ibn Majah 1372",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1372",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "1374",
       "reference": "Sunan Ibn Majah 1374",
       "narrator_original": "It was narrated that Abu Hurairah",
@@ -60598,6 +61336,15 @@
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:1420",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "1427",
+      "reference": "Sunan Ibn Majah 1427",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1427",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -60683,6 +61430,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "1488",
+      "reference": "Sunan Ibn Majah 1488",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1488",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "1491",
       "reference": "Sunan Ibn Majah 1491",
       "narrator_original": "It was narrated that Anas bin Malik",
@@ -60755,6 +61511,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "1539",
+      "reference": "Sunan Ibn Majah 1539",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1539",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "1543",
       "reference": "Sunan Ibn Majah 1543",
       "narrator_original": "It was narrated that Abu Hurairah",
@@ -60814,6 +61579,15 @@
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:1576",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "1603",
+      "reference": "Sunan Ibn Majah 1603",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1603",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -61007,6 +61781,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "1676",
+      "reference": "Sunan Ibn Majah 1676",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1676",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "1679",
       "reference": "Sunan Ibn Majah 1679",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -61106,6 +61889,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "1750",
+      "reference": "Sunan Ibn Majah 1750",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1750",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "1752",
       "reference": "Sunan Ibn Majah 1752",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -61120,6 +61912,24 @@
       "narrator_original": "It was narrated that Anas bin Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:1754",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "1761",
+      "reference": "Sunan Ibn Majah 1761",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1761",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "1764",
+      "reference": "Sunan Ibn Majah 1764",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:1764",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -61610,6 +62420,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "2102",
+      "reference": "Sunan Ibn Majah 2102",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2102",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "2104",
       "reference": "Sunan Ibn Majah 2104",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -61664,6 +62483,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "2140",
+      "reference": "Sunan Ibn Majah 2140",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2140",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "2149",
       "reference": "Sunan Ibn Majah 2149",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -61709,11 +62537,29 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "2174",
+      "reference": "Sunan Ibn Majah 2174",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2174",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "2175",
       "reference": "Sunan Ibn Majah 2175",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:2175",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "2178",
+      "reference": "Sunan Ibn Majah 2178",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2178",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -61826,6 +62672,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "2255",
+      "reference": "Sunan Ibn Majah 2255",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2255",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "2257",
       "reference": "Sunan Ibn Majah 2257",
       "narrator_original": "It was narrated that Abu Hurairah",
@@ -61907,6 +62762,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "2308",
+      "reference": "Sunan Ibn Majah 2308",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2308",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "2318",
       "reference": "Sunan Ibn Majah 2318",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -61957,6 +62821,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:2358",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "2359",
+      "reference": "Sunan Ibn Majah 2359",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2359",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -62056,6 +62929,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:2403",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "2411",
+      "reference": "Sunan Ibn Majah 2411",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2411",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -62213,6 +63095,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "2478",
+      "reference": "Sunan Ibn Majah 2478",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2478",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "2492",
       "reference": "Sunan Ibn Majah 2492",
       "narrator_original": "It was narrated that Jabir",
@@ -62281,6 +63172,15 @@
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:2554",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "2562",
+      "reference": "Sunan Ibn Majah 2562",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2562",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -62425,6 +63325,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:2676",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "2687",
+      "reference": "Sunan Ibn Majah 2687",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2687",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -62582,6 +63491,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "2774",
+      "reference": "Sunan Ibn Majah 2774",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2774",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "2779",
       "reference": "Sunan Ibn Majah 2779",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -62632,6 +63550,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:2802",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "2804",
+      "reference": "Sunan Ibn Majah 2804",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2804",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -62717,6 +63644,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "2888",
+      "reference": "Sunan Ibn Majah 2888",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2888",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "2889",
       "reference": "Sunan Ibn Majah 2889",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -62740,6 +63676,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:2892",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "2899",
+      "reference": "Sunan Ibn Majah 2899",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:2899",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -62861,6 +63806,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "3113",
+      "reference": "Sunan Ibn Majah 3113",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3113",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "3114",
       "reference": "Sunan Ibn Majah 3114",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -62902,6 +63856,15 @@
       "narrator_original": "It was narrated that Anas bin Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:3155",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "3168",
+      "reference": "Sunan Ibn Majah 3168",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3168",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -62951,6 +63914,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "3233",
+      "reference": "Sunan Ibn Majah 3233",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3233",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "3243",
       "reference": "Sunan Ibn Majah 3243",
       "narrator_original": "It was narrated that Anas bin Malik",
@@ -62987,6 +63959,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "3266",
+      "reference": "Sunan Ibn Majah 3266",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3266",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "3290",
       "reference": "Sunan Ibn Majah 3290",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -63001,6 +63982,15 @@
       "narrator_original": "It was narrated that Anas",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:3293",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "3297",
+      "reference": "Sunan Ibn Majah 3297",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3297",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -63109,6 +64099,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:3358",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "3374",
+      "reference": "Sunan Ibn Majah 3374",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3374",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -63302,6 +64301,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "3476",
+      "reference": "Sunan Ibn Majah 3476",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3476",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "3479",
       "reference": "Sunan Ibn Majah 3479",
       "narrator_original": "Anas bin Malik",
@@ -63325,6 +64333,24 @@
       "narrator_original": "It was narrated that Jabir",
       "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
       "url_source": "https://sunnah.com/ibnmajah:3496",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "3498",
+      "reference": "Sunan Ibn Majah 3498",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3498",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "3505",
+      "reference": "Sunan Ibn Majah 3505",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3505",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -63415,6 +64441,15 @@
       "narrator_original": "It was narrated that Anas bin Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:3565",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "3582",
+      "reference": "Sunan Ibn Majah 3582",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3582",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -63563,6 +64598,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "3717",
+      "reference": "Sunan Ibn Majah 3717",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3717",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "3727",
       "reference": "Sunan Ibn Majah 3727",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -63662,11 +64706,29 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "3786",
+      "reference": "Sunan Ibn Majah 3786",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3786",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "3788",
       "reference": "Sunan Ibn Majah 3788",
       "narrator_original": "It was narrated that Anas bin Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:3788",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "3792",
+      "reference": "Sunan Ibn Majah 3792",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3792",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -63770,11 +64832,38 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "3886",
+      "reference": "Sunan Ibn Majah 3886",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3886",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "3894",
+      "reference": "Sunan Ibn Majah 3894",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3894",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "3901",
       "reference": "Sunan Ibn Majah 3901",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:3901",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "3906",
+      "reference": "Sunan Ibn Majah 3906",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3906",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -63860,6 +64949,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "3940",
+      "reference": "Sunan Ibn Majah 3940",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3940",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "3947",
       "reference": "Sunan Ibn Majah 3947",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -63910,6 +65008,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:3976",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "3977",
+      "reference": "Sunan Ibn Majah 3977",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:3977",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -64076,6 +65183,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "4078",
+      "reference": "Sunan Ibn Majah 4078",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:4078",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "4080",
       "reference": "Sunan Ibn Majah 4080",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -64157,6 +65273,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "4132",
+      "reference": "Sunan Ibn Majah 4132",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:4132",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "4135",
       "reference": "Sunan Ibn Majah 4135",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -64166,11 +65291,29 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "4136",
+      "reference": "Sunan Ibn Majah 4136",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:4136",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "4137",
       "reference": "Sunan Ibn Majah 4137",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:4137",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "4142",
+      "reference": "Sunan Ibn Majah 4142",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:4142",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -64364,6 +65507,15 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "4240",
+      "reference": "Sunan Ibn Majah 4240",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:4240",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "4244",
       "reference": "Sunan Ibn Majah 4244",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -64378,6 +65530,24 @@
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:4246",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "4247",
+      "reference": "Sunan Ibn Majah 4247",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:4247",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "4248",
+      "reference": "Sunan Ibn Majah 4248",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:4248",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -64409,11 +65579,29 @@
     },
     {
       "collection_id": "ibnmajah",
+      "hadith_number": "4262",
+      "reference": "Sunan Ibn Majah 4262",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:4262",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
       "hadith_number": "4266",
       "reference": "Sunan Ibn Majah 4266",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:4266",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "4268",
+      "reference": "Sunan Ibn Majah 4268",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:4268",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -64432,6 +65620,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:4282",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "4293",
+      "reference": "Sunan Ibn Majah 4293",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:4293",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -64477,6 +65674,24 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/ibnmajah:4319",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "4320",
+      "reference": "Sunan Ibn Majah 4320",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:4320",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "ibnmajah",
+      "hadith_number": "4326",
+      "reference": "Sunan Ibn Majah 4326",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/ibnmajah:4326",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -83390,6 +84605,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "1",
+      "reference": "Sunan an-Nasa'i 1",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:1",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "6",
       "reference": "Sunan an-Nasa'i 6",
       "narrator_original": "It was narrated that Anas bin Malik",
@@ -83422,6 +84646,15 @@
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:10",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "11",
+      "reference": "Sunan an-Nasa'i 11",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:11",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -83476,6 +84709,15 @@
       "narrator_original": "It was narrated that Ibn 'Umar",
       "narrator_ar": "عبد الله بن عمر رضي الله عنهما",
       "url_source": "https://sunnah.com/nasai:37",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "40",
+      "reference": "Sunan an-Nasa'i 40",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:40",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -84200,6 +85442,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "309",
+      "reference": "Sunan an-Nasa'i 309",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:309",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "310",
       "reference": "Sunan an-Nasa'i 310",
       "narrator_original": "It was narrated that 'Aishah",
@@ -84277,6 +85528,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:338",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "339",
+      "reference": "Sunan an-Nasa'i 339",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:339",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -84677,6 +85937,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "466",
+      "reference": "Sunan an-Nasa'i 466",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:466",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "467",
       "reference": "Sunan an-Nasa'i 467",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -84785,6 +86054,24 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "515",
+      "reference": "Sunan an-Nasa'i 515",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:515",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "516",
+      "reference": "Sunan an-Nasa'i 516",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:516",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "517",
       "reference": "Sunan an-Nasa'i 517",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -84884,6 +86171,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "550",
+      "reference": "Sunan an-Nasa'i 550",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:550",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "552",
       "reference": "Sunan an-Nasa'i 552",
       "narrator_original": "It was narrated that Anas bin Malik",
@@ -84907,6 +86203,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:554",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "555",
+      "reference": "Sunan an-Nasa'i 555",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:555",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -85082,6 +86387,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "670",
+      "reference": "Sunan an-Nasa'i 670",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:670",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "671",
       "reference": "Sunan an-Nasa'i 671",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -85150,6 +86464,15 @@
       "narrator_original": "It was narrated that Anas bin Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:702",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "705",
+      "reference": "Sunan an-Nasa'i 705",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:705",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -85334,6 +86657,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "823",
+      "reference": "Sunan an-Nasa'i 823",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:823",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "828",
       "reference": "Sunan an-Nasa'i 828",
       "narrator_original": "It was narrated that Abu Hurairah",
@@ -85424,11 +86756,29 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "864",
+      "reference": "Sunan an-Nasa'i 864",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:864",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "865",
       "reference": "Sunan an-Nasa'i 865",
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:865",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "866",
+      "reference": "Sunan an-Nasa'i 866",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:866",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -86657,6 +88007,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "1833",
+      "reference": "Sunan an-Nasa'i 1833",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:1833",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "1834",
       "reference": "Sunan an-Nasa'i 1834",
       "narrator_original": "It was narrated that Abu Hurairah",
@@ -86734,6 +88093,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:1875",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "1876",
+      "reference": "Sunan an-Nasa'i 1876",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:1876",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -86851,6 +88219,15 @@
       "narrator_original": "It was narrated that Jabir",
       "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
       "url_source": "https://sunnah.com/nasai:1962",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "1965",
+      "reference": "Sunan an-Nasa'i 1965",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:1965",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -87359,6 +88736,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "2149",
+      "reference": "Sunan an-Nasa'i 2149",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2149",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "2150",
       "reference": "Sunan an-Nasa'i 2150",
       "narrator_original": "It was narrated that Abu Hurairah",
@@ -87458,6 +88844,24 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "2202",
+      "reference": "Sunan an-Nasa'i 2202",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2202",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "2203",
+      "reference": "Sunan an-Nasa'i 2203",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2203",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "2204",
       "reference": "Sunan an-Nasa'i 2204",
       "narrator_original": "It was narrated that Abu Hurairah",
@@ -87526,6 +88930,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:2218",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "2219",
+      "reference": "Sunan an-Nasa'i 2219",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2219",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -87962,11 +89375,56 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "2470",
+      "reference": "Sunan an-Nasa'i 2470",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2470",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "2471",
+      "reference": "Sunan an-Nasa'i 2471",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2471",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "2472",
+      "reference": "Sunan an-Nasa'i 2472",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2472",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "2481",
       "reference": "Sunan an-Nasa'i 2481",
       "narrator_original": "It was narrated that Ibn 'Umar",
       "narrator_ar": "عبد الله بن عمر رضي الله عنهما",
       "url_source": "https://sunnah.com/nasai:2481",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "2482",
+      "reference": "Sunan an-Nasa'i 2482",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2482",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "2495",
+      "reference": "Sunan an-Nasa'i 2495",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2495",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -88052,6 +89510,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "2523",
+      "reference": "Sunan an-Nasa'i 2523",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2523",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "2527",
       "reference": "Sunan an-Nasa'i 2527",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -88120,6 +89587,15 @@
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:2547",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "2548",
+      "reference": "Sunan an-Nasa'i 2548",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2548",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -88228,6 +89704,15 @@
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:2622",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "2623",
+      "reference": "Sunan an-Nasa'i 2623",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2623",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -88772,6 +90257,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "2878",
+      "reference": "Sunan an-Nasa'i 2878",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:2878",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "2893",
       "reference": "Sunan an-Nasa'i 2893",
       "narrator_original": "It was narrated that Anas",
@@ -88988,6 +90482,24 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "3095",
+      "reference": "Sunan an-Nasa'i 3095",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3095",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "3097",
+      "reference": "Sunan an-Nasa'i 3097",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3097",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "3098",
       "reference": "Sunan an-Nasa'i 3098",
       "narrator_original": "Abu Hurairah",
@@ -89006,11 +90518,29 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "3108",
+      "reference": "Sunan an-Nasa'i 3108",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3108",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "3110",
       "reference": "Sunan an-Nasa'i 3110",
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:3110",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "3111",
+      "reference": "Sunan an-Nasa'i 3111",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3111",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -89024,11 +90554,29 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "3113",
+      "reference": "Sunan an-Nasa'i 3113",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3113",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "3114",
       "reference": "Sunan an-Nasa'i 3114",
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:3114",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "3120",
+      "reference": "Sunan an-Nasa'i 3120",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3120",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -89096,6 +90644,24 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "3147",
+      "reference": "Sunan an-Nasa'i 3147",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3147",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "3151",
+      "reference": "Sunan an-Nasa'i 3151",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3151",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "3152",
       "reference": "Sunan an-Nasa'i 3152",
       "narrator_original": "It was narrated that Abu Hurairah",
@@ -89128,6 +90694,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:3161",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "3165",
+      "reference": "Sunan an-Nasa'i 3165",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3165",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -89411,6 +90986,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "3242",
+      "reference": "Sunan an-Nasa'i 3242",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3242",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "3246",
       "reference": "Sunan an-Nasa'i 3246",
       "narrator_original": "It was narrated that Abu Hurairah",
@@ -89452,6 +91036,15 @@
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:3265",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "3267",
+      "reference": "Sunan an-Nasa'i 3267",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3267",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -89807,11 +91400,29 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "3435",
+      "reference": "Sunan an-Nasa'i 3435",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3435",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "3436",
       "reference": "Sunan an-Nasa'i 3436",
       "narrator_original": "It was narrated that Anas",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:3436",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "3438",
+      "reference": "Sunan an-Nasa'i 3438",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3438",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -89965,6 +91576,15 @@
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:3480",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "3482",
+      "reference": "Sunan an-Nasa'i 3482",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3482",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -90446,6 +92066,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "3805",
+      "reference": "Sunan an-Nasa'i 3805",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3805",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "3807",
       "reference": "Sunan an-Nasa'i 3807",
       "narrator_original": "It was narrated that 'Aishah",
@@ -90523,6 +92152,15 @@
       "narrator_original": "It was narrated that Ibn 'Umar",
       "narrator_ar": "عبد الله بن عمر رضي الله عنهما",
       "url_source": "https://sunnah.com/nasai:3829",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "3831",
+      "reference": "Sunan an-Nasa'i 3831",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3831",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -90649,6 +92287,15 @@
       "narrator_original": "It was narrated that Anas bin Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:3941",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "3942",
+      "reference": "Sunan an-Nasa'i 3942",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:3942",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -91112,6 +92759,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "4196",
+      "reference": "Sunan an-Nasa'i 4196",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:4196",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "4199",
       "reference": "Sunan an-Nasa'i 4199",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -91553,6 +93209,15 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "4461",
+      "reference": "Sunan an-Nasa'i 4461",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:4461",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "4462",
       "reference": "Sunan an-Nasa'i 4462",
       "narrator_original": "It was narrated from Abu Hurairah that the Messenger of Allah",
@@ -91567,6 +93232,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:4486",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "4487",
+      "reference": "Sunan an-Nasa'i 4487",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:4487",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -91666,6 +93340,15 @@
       "narrator_original": "It was narrated that Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/nasai:4506",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "4507",
+      "reference": "Sunan an-Nasa'i 4507",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:4507",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -92291,6 +93974,24 @@
     },
     {
       "collection_id": "nasai",
+      "hadith_number": "4860",
+      "reference": "Sunan an-Nasa'i 4860",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:4860",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "4861",
+      "reference": "Sunan an-Nasa'i 4861",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:4861",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
       "hadith_number": "4869",
       "reference": "Sunan an-Nasa'i 4869",
       "narrator_original": "It was narrated that Ibn 'Abbas",
@@ -92431,6 +94132,15 @@
       "narrator_original": "It was narrated that Jabir",
       "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
       "url_source": "https://sunnah.com/nasai:4976",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "nasai",
+      "hadith_number": "4980",
+      "reference": "Sunan an-Nasa'i 4980",
+      "narrator_original": "It was narrated from Abu Hurairah that the Prophet",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/nasai:4980",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -108734,6 +110444,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "721",
+      "reference": "Jami` at-Tirmidhi 721",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:721",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "722",
       "reference": "Jami` at-Tirmidhi 722",
       "narrator_original": "Abu Hurairah",
@@ -109832,6 +111551,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "933",
+      "reference": "Jami` at-Tirmidhi 933",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:933",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "937",
       "reference": "Jami` at-Tirmidhi 937",
       "narrator_original": "Ibn Umar",
@@ -110089,6 +111817,15 @@
       "narrator_original": "Jabir bin Abdullah",
       "narrator_ar": "جابر بن عبد الله رضي الله عنهما",
       "url_source": "https://sunnah.com/tirmidhi:997",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1001",
+      "reference": "Jami` at-Tirmidhi 1001",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1001",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -111461,6 +113198,24 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "1325",
+      "reference": "Jami` at-Tirmidhi 1325",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1325",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1326",
+      "reference": "Jami` at-Tirmidhi 1326",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1326",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "1331",
       "reference": "Jami` at-Tirmidhi 1331",
       "narrator_original": "Ali",
@@ -111497,11 +113252,47 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "1348",
+      "reference": "Jami` at-Tirmidhi 1348",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1348",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "1353",
       "reference": "Jami` at-Tirmidhi 1353",
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:1353",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1354",
+      "reference": "Jami` at-Tirmidhi 1354",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1354",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1355",
+      "reference": "Jami` at-Tirmidhi 1355",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1355",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1356",
+      "reference": "Jami` at-Tirmidhi 1356",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1356",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -113729,6 +115520,33 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "1927",
+      "reference": "Jami` at-Tirmidhi 1927",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1927",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1929",
+      "reference": "Jami` at-Tirmidhi 1929",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1929",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1930",
+      "reference": "Jami` at-Tirmidhi 1930",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1930",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "1933",
       "reference": "Jami` at-Tirmidhi 1933",
       "narrator_original": "Anas",
@@ -113756,6 +115574,33 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "1954",
+      "reference": "Jami` at-Tirmidhi 1954",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1954",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1958",
+      "reference": "Jami` at-Tirmidhi 1958",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1958",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1964",
+      "reference": "Jami` at-Tirmidhi 1964",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1964",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "1973",
       "reference": "Jami` at-Tirmidhi 1973",
       "narrator_original": "Aishah",
@@ -113774,11 +115619,47 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "1979",
+      "reference": "Jami` at-Tirmidhi 1979",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1979",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1981",
+      "reference": "Jami` at-Tirmidhi 1981",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1981",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1985",
+      "reference": "Jami` at-Tirmidhi 1985",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1985",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "1987",
       "reference": "Jami` at-Tirmidhi 1987",
       "narrator_original": "Abu Dharr",
       "narrator_ar": "أبو ذر الغفاري رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:1987",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "1988",
+      "reference": "Jami` at-Tirmidhi 1988",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:1988",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -113828,6 +115709,24 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2008",
+      "reference": "Jami` at-Tirmidhi 2008",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2008",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2009",
+      "reference": "Jami` at-Tirmidhi 2009",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2009",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2014",
       "reference": "Jami` at-Tirmidhi 2014",
       "narrator_original": "Ibn 'Abbas",
@@ -113855,11 +115754,38 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2023",
+      "reference": "Jami` at-Tirmidhi 2023",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2023",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2025",
+      "reference": "Jami` at-Tirmidhi 2025",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2025",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2028",
       "reference": "Jami` at-Tirmidhi 2028",
       "narrator_original": "Ibn 'Umar",
       "narrator_ar": "عبد الله بن عمر رضي الله عنهما",
       "url_source": "https://sunnah.com/tirmidhi:2028",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2029",
+      "reference": "Jami` at-Tirmidhi 2029",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2029",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -113878,6 +115804,15 @@
       "narrator_original": "Aishah",
       "narrator_ar": "عائشة أم المؤمنين رضي الله عنها",
       "url_source": "https://sunnah.com/tirmidhi:2039",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2041",
+      "reference": "Jami` at-Tirmidhi 2041",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2041",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -113990,6 +115925,24 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2090",
+      "reference": "Jami` at-Tirmidhi 2090",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2090",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2091",
+      "reference": "Jami` at-Tirmidhi 2091",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2091",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2102",
       "reference": "Jami` at-Tirmidhi 2102",
       "narrator_original": "Abdullah bin Mas'ud",
@@ -114022,6 +115975,15 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:2111",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2117",
+      "reference": "Jami` at-Tirmidhi 2117",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2117",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -114085,6 +116047,15 @@
       "narrator_original": "Abdullah bin Mas'ud",
       "narrator_ar": "عبد الله بن مسعود رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:2137",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2138",
+      "reference": "Jami` at-Tirmidhi 2138",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2138",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -114179,6 +116150,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2195",
+      "reference": "Jami` at-Tirmidhi 2195",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2195",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2196",
       "reference": "Jami` at-Tirmidhi 2196",
       "narrator_original": "Umm Salamah",
@@ -114193,6 +116173,51 @@
       "narrator_original": "Anas bin Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:2205",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2208",
+      "reference": "Jami` at-Tirmidhi 2208",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2208",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2211",
+      "reference": "Jami` at-Tirmidhi 2211",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2211",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2216",
+      "reference": "Jami` at-Tirmidhi 2216",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2216",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2218",
+      "reference": "Jami` at-Tirmidhi 2218",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2218",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2228",
+      "reference": "Jami` at-Tirmidhi 2228",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2228",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -114215,6 +116240,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2243",
+      "reference": "Jami` at-Tirmidhi 2243",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2243",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2245",
       "reference": "Jami` at-Tirmidhi 2245",
       "narrator_original": "It was narrated that Anas",
@@ -114233,11 +116267,38 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2266",
+      "reference": "Jami` at-Tirmidhi 2266",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2266",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2268",
       "reference": "Jami` at-Tirmidhi 2268",
       "narrator_original": "Ibn 'Umar",
       "narrator_ar": "عبد الله بن عمر رضي الله عنهما",
       "url_source": "https://sunnah.com/tirmidhi:2268",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2269",
+      "reference": "Jami` at-Tirmidhi 2269",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2269",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2270",
+      "reference": "Jami` at-Tirmidhi 2270",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2270",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -114269,6 +116330,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2307",
+      "reference": "Jami` at-Tirmidhi 2307",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2307",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2310",
       "reference": "Jami` at-Tirmidhi 2310",
       "narrator_original": "Aishah",
@@ -114278,11 +116348,92 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2311",
+      "reference": "Jami` at-Tirmidhi 2311",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2311",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2313",
+      "reference": "Jami` at-Tirmidhi 2313",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2313",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2314",
+      "reference": "Jami` at-Tirmidhi 2314",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2314",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2317",
+      "reference": "Jami` at-Tirmidhi 2317",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2317",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2322",
+      "reference": "Jami` at-Tirmidhi 2322",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2322",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2324",
+      "reference": "Jami` at-Tirmidhi 2324",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2324",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2331",
+      "reference": "Jami` at-Tirmidhi 2331",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2331",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2345",
       "reference": "Jami` at-Tirmidhi 2345",
       "narrator_original": "Anas bin Malik",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:2345",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2353",
+      "reference": "Jami` at-Tirmidhi 2353",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2353",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2354",
+      "reference": "Jami` at-Tirmidhi 2354",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2354",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -114341,11 +116492,56 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2373",
+      "reference": "Jami` at-Tirmidhi 2373",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2373",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2375",
+      "reference": "Jami` at-Tirmidhi 2375",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2375",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2378",
+      "reference": "Jami` at-Tirmidhi 2378",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2378",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2383",
+      "reference": "Jami` at-Tirmidhi 2383",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2383",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2385",
       "reference": "Jami` at-Tirmidhi 2385",
       "narrator_original": "Anas",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:2385",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2388",
+      "reference": "Jami` at-Tirmidhi 2388",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2388",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -114364,6 +116560,69 @@
       "narrator_original": "Aishah",
       "narrator_ar": "عائشة أم المؤمنين رضي الله عنها",
       "url_source": "https://sunnah.com/tirmidhi:2397",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2399",
+      "reference": "Jami` at-Tirmidhi 2399",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2399",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2404",
+      "reference": "Jami` at-Tirmidhi 2404",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2404",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2409",
+      "reference": "Jami` at-Tirmidhi 2409",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2409",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2418",
+      "reference": "Jami` at-Tirmidhi 2418",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2418",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2419",
+      "reference": "Jami` at-Tirmidhi 2419",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2419",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2420",
+      "reference": "Jami` at-Tirmidhi 2420",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2420",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2425",
+      "reference": "Jami` at-Tirmidhi 2425",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2425",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -114409,6 +116668,15 @@
       "narrator_original": "Ibn 'Abbas",
       "narrator_ar": "عبد الله بن عباس رضي الله عنهما",
       "url_source": "https://sunnah.com/tirmidhi:2461",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2466",
+      "reference": "Jami` at-Tirmidhi 2466",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2466",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -114494,6 +116762,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2513",
+      "reference": "Jami` at-Tirmidhi 2513",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2513",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2516",
       "reference": "Jami` at-Tirmidhi 2516",
       "narrator_original": "Ibn 'Abbas",
@@ -114503,11 +116780,47 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2523",
+      "reference": "Jami` at-Tirmidhi 2523",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2523",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2525",
+      "reference": "Jami` at-Tirmidhi 2525",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2525",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2526",
       "reference": "Jami` at-Tirmidhi 2526",
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:2526",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2529",
+      "reference": "Jami` at-Tirmidhi 2529",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2529",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2537",
+      "reference": "Jami` at-Tirmidhi 2537",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2537",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -114539,11 +116852,74 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "2554",
+      "reference": "Jami` at-Tirmidhi 2554",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2554",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2557",
+      "reference": "Jami` at-Tirmidhi 2557",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2557",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2560",
+      "reference": "Jami` at-Tirmidhi 2560",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2560",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2561",
+      "reference": "Jami` at-Tirmidhi 2561",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2561",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "2567",
       "reference": "Jami` at-Tirmidhi 2567",
       "narrator_original": "Abdullah bin Mas'ud",
       "narrator_ar": "عبد الله بن مسعود رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:2567",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2569",
+      "reference": "Jami` at-Tirmidhi 2569",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2569",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2574",
+      "reference": "Jami` at-Tirmidhi 2574",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2574",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2578",
+      "reference": "Jami` at-Tirmidhi 2578",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2578",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -114571,6 +116947,24 @@
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:2592",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2599",
+      "reference": "Jami` at-Tirmidhi 2599",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2599",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "2601",
+      "reference": "Jami` at-Tirmidhi 2601",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:2601",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -117248,6 +119642,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "3292",
+      "reference": "Jami` at-Tirmidhi 3292",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3292",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "3300",
       "reference": "Jami` at-Tirmidhi 3300",
       "narrator_original": "Ali bin Abi Talib",
@@ -117878,6 +120281,15 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "3479",
+      "reference": "Jami` at-Tirmidhi 3479",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3479",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "3480",
       "reference": "Jami` at-Tirmidhi 3480",
       "narrator_original": "Aishah",
@@ -117950,11 +120362,47 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "3497",
+      "reference": "Jami` at-Tirmidhi 3497",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3497",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3498",
+      "reference": "Jami` at-Tirmidhi 3498",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3498",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "3502",
       "reference": "Jami` at-Tirmidhi 3502",
       "narrator_original": "Ibn `Umar",
       "narrator_ar": "عبد الله بن عمر رضي الله عنهما",
       "url_source": "https://sunnah.com/tirmidhi:3502",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3507",
+      "reference": "Jami` at-Tirmidhi 3507",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3507",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3509",
+      "reference": "Jami` at-Tirmidhi 3509",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3509",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -118013,11 +120461,56 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "3538",
+      "reference": "Jami` at-Tirmidhi 3538",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3538",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3541",
+      "reference": "Jami` at-Tirmidhi 3541",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3541",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3542",
+      "reference": "Jami` at-Tirmidhi 3542",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3542",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3543",
+      "reference": "Jami` at-Tirmidhi 3543",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3543",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "3544",
       "reference": "Jami` at-Tirmidhi 3544",
       "narrator_original": "Anas",
       "narrator_ar": "أنس بن مالك رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:3544",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3545",
+      "reference": "Jami` at-Tirmidhi 3545",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3545",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {
@@ -118148,11 +120641,47 @@
     },
     {
       "collection_id": "tirmidhi",
+      "hadith_number": "3596",
+      "reference": "Jami` at-Tirmidhi 3596",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3596",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3598",
+      "reference": "Jami` at-Tirmidhi 3598",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3598",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
       "hadith_number": "3601",
       "reference": "Jami` at-Tirmidhi 3601",
       "narrator_original": "Abu Hurairah",
       "narrator_ar": "أبو هريرة رضي الله عنه",
       "url_source": "https://sunnah.com/tirmidhi:3601",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3602",
+      "reference": "Jami` at-Tirmidhi 3602",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3602",
+      "status": "suggested_exact_dictionary_match_not_independently_verified"
+    },
+    {
+      "collection_id": "tirmidhi",
+      "hadith_number": "3604",
+      "reference": "Jami` at-Tirmidhi 3604",
+      "narrator_original": "Abu Hurairah narrated that the Messenger of Allah",
+      "narrator_ar": "أبو هريرة رضي الله عنه",
+      "url_source": "https://sunnah.com/tirmidhi:3604",
       "status": "suggested_exact_dictionary_match_not_independently_verified"
     },
     {

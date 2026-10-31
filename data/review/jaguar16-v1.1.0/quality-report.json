@@ -15,14 +15,14 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 4220,
-        "narrator_untranslated_or_ambiguous": 2534,
+        "narrator_untranslated_or_ambiguous": 2461,
         "text_ar_present": 5274,
         "matn_ar_present": 5274,
         "isnad_ar_present": 4996,
         "grade_ar_present": 5193,
         "source_reference_missing": 5274,
         "url_source_present": 5274,
-        "narrator_exact_match_arabic_suggestion": 1686,
+        "narrator_exact_match_arabic_suggestion": 1759,
         "narrator_missing": 1054,
         "isnad_ar_missing": 278,
         "grade_ar_missing": 81
@@ -60,14 +60,14 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 1305,
-        "narrator_untranslated_or_ambiguous": 1282,
+        "narrator_untranslated_or_ambiguous": 1281,
         "text_ar_present": 1374,
         "matn_ar_present": 1374,
         "isnad_ar_present": 1338,
         "grade_ar_missing": 1374,
         "source_reference_missing": 1374,
         "url_source_present": 1374,
-        "narrator_exact_match_arabic_suggestion": 23,
+        "narrator_exact_match_arabic_suggestion": 24,
         "isnad_ar_missing": 36,
         "narrator_missing": 69
       }
@@ -205,14 +205,14 @@
       "repeated_number_value_count": 4,
       "field_counts": {
         "narrator_present": 4228,
-        "narrator_exact_match_arabic_suggestion": 705,
+        "narrator_exact_match_arabic_suggestion": 766,
         "text_ar_present": 4339,
         "matn_ar_present": 4339,
         "isnad_ar_present": 4252,
         "grade_ar_missing": 4339,
         "source_reference_missing": 4339,
         "url_source_present": 4339,
-        "narrator_untranslated_or_ambiguous": 3523,
+        "narrator_untranslated_or_ambiguous": 3462,
         "isnad_ar_missing": 87,
         "narrator_missing": 111
       }
@@ -302,15 +302,15 @@
       "repeated_number_value_count": 0,
       "field_counts": {
         "narrator_present": 5652,
-        "narrator_untranslated_or_ambiguous": 4472,
+        "narrator_exact_match_arabic_suggestion": 1235,
         "text_ar_present": 5754,
         "matn_ar_present": 5754,
         "isnad_ar_present": 5483,
         "grade_ar_missing": 5754,
         "source_reference_missing": 5754,
         "url_source_present": 5754,
+        "narrator_untranslated_or_ambiguous": 4417,
         "narrator_missing": 102,
-        "narrator_exact_match_arabic_suggestion": 1180,
         "isnad_ar_missing": 271
       }
     },
@@ -436,14 +436,14 @@
       "repeated_number_value_count": 3,
       "field_counts": {
         "narrator_present": 3770,
-        "narrator_exact_match_arabic_suggestion": 1564,
+        "narrator_exact_match_arabic_suggestion": 1655,
         "text_ar_present": 3954,
         "matn_ar_present": 3954,
         "isnad_ar_present": 3901,
         "grade_ar_missing": 3954,
         "source_reference_missing": 3954,
         "url_source_present": 3954,
-        "narrator_untranslated_or_ambiguous": 2206,
+        "narrator_untranslated_or_ambiguous": 2115,
         "narrator_missing": 184,
         "isnad_ar_missing": 53
       }
@@ -451,14 +451,14 @@
   ],
   "totals": {
     "narrator_present": 37866,
-    "narrator_untranslated_or_ambiguous": 24558,
+    "narrator_untranslated_or_ambiguous": 24277,
     "text_ar_present": 46891,
     "matn_ar_present": 46883,
     "isnad_ar_present": 36882,
     "grade_ar_present": 9996,
     "source_reference_missing": 44827,
     "url_source_present": 46891,
-    "narrator_exact_match_arabic_suggestion": 13308,
+    "narrator_exact_match_arabic_suggestion": 13589,
     "narrator_missing": 9025,
     "isnad_ar_missing": 10009,
     "grade_ar_missing": 36895,
@@ -493,14 +493,6 @@
       "occurrences": 122
     },
     {
-      "value": "It was narrated from Abu Hurairah that the Prophet",
-      "occurrences": 107
-    },
-    {
-      "value": "Abu Hurairah narrated that the Messenger of Allah",
-      "occurrences": 101
-    },
-    {
       "value": "God's Messenger",
       "occurrences": 97
     },
@@ -511,10 +503,6 @@
     {
       "value": "Abbas",
       "occurrences": 77
-    },
-    {
-      "value": "Abdullah ibn Amr ibn al-'As",
-      "occurrences": 73
     },
     {
       "value": "Al-Bara",
@@ -866,6 +854,18 @@
     },
     {
       "value": "Tawus",
+      "occurrences": 22
+    },
+    {
+      "value": "Samurah ibn Jundub",
+      "occurrences": 22
+    },
+    {
+      "value": "It was narrated that `Ali bin Abi Talib",
+      "occurrences": 22
+    },
+    {
+      "value": "Abdullah bin Mas`ud",
       "occurrences": 22
     }
   ]
