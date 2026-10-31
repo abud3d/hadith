@@ -161,8 +161,8 @@ def main():
         "method": "exact match against a small curated dictionary; no fuzzy matching",
         "matched_records": len(suggestions),
         "suggestions": suggestions,
-    }, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
-    (OUT / "narrator-map.json").write_text(json.dumps(NARRATORS, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (OUT / "narrator-map.json").write_text(json.dumps(NARRATORS, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"collections": totals["collections"], "records": totals["hadith_records"], "arabic_narrator_suggestions": len(suggestions), "unmapped_narrator_values": len(unmatched)}, ensure_ascii=False))
 
 if __name__ == "__main__":
