@@ -467,6 +467,32 @@
     "source_reference_present": 2064,
     "matn_ar_missing": 8
   },
+  "existing_bukhari_record_comparisons": [
+    {
+      "trusted_record_id": "bukhari-1",
+      "hadith_number": "1",
+      "imported_matches_for_number": 1,
+      "imported_reference": "Sahih al-Bukhari 1",
+      "imported_url_source": "https://sunnah.com/bukhari:1",
+      "narrator_original": "Umar bin Al-Khattab",
+      "narrator_ar_suggestion": "عمر بن الخطاب رضي الله عنه",
+      "full_text_matches_after_arabic_normalization": false,
+      "matn_field_matches_after_arabic_normalization": false,
+      "status": "comparison_only_requires_human_source_review"
+    },
+    {
+      "trusted_record_id": "bukhari-2",
+      "hadith_number": "2",
+      "imported_matches_for_number": 1,
+      "imported_reference": "Sahih al-Bukhari 2",
+      "imported_url_source": "https://sunnah.com/bukhari:2",
+      "narrator_original": "Aisha",
+      "narrator_ar_suggestion": "عائشة أم المؤمنين رضي الله عنها",
+      "full_text_matches_after_arabic_normalization": false,
+      "matn_field_matches_after_arabic_normalization": false,
+      "status": "comparison_only_requires_human_source_review"
+    }
+  ],
   "untranslated_narrator_values_top_100": [
     {
       "value": "It was",
