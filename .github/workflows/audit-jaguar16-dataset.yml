@@ -1,0 +1,32 @@
+name: Audit and Arabic enrichment of imported hadith data
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/audit_jaguar16_dataset.py"
+      - ".github/workflows/audit-jaguar16-dataset.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audit-jaguar16-dataset
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Audit source snapshot and build separate Arabic suggestion layer
+        run: python3 scripts/audit_jaguar16_dataset.py
+      - name: Commit audit reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/review/jaguar16-v1.1.0
+          git commit -m "Add quality audit and Arabic narrator suggestions" || echo "No changes to commit"
+          git pull --rebase origin main
+          git push
