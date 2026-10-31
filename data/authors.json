@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "authors": [
+    {
+      "author_id": "bukhari",
+      "name_ar": "محمد بن إسماعيل البخاري",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "muslim",
+      "name_ar": "مسلم بن الحجاج",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "ibn-khuzaimah",
+      "name_ar": "محمد بن إسحاق ابن خزيمة",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "ibn-hibban",
+      "name_ar": "محمد بن حبان",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "hakim",
+      "name_ar": "محمد بن عبد الله الحاكم النيسابوري",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "abu-dawud",
+      "name_ar": "سليمان بن الأشعث السجستاني",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "tirmidhi",
+      "name_ar": "محمد بن عيسى الترمذي",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "nasai",
+      "name_ar": "أحمد بن شعيب النسائي",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "ibn-majah",
+      "name_ar": "محمد بن يزيد ابن ماجه",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "daraqutni",
+      "name_ar": "علي بن عمر الدارقطني",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "bayhaqi",
+      "name_ar": "أحمد بن الحسين البيهقي",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "suyuti",
+      "name_ar": "جلال الدين عبد الرحمن السيوطي",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "ahmad-ibn-hanbal",
+      "name_ar": "أحمد بن حنبل",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "tayalisi",
+      "name_ar": "سليمان بن داود الطيالسي",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "abu-yala",
+      "name_ar": "أحمد بن علي الموصلي",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "bazzar",
+      "name_ar": "أحمد بن عمرو البزار",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "malik",
+      "name_ar": "مالك بن أنس",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "abd-alrazzaq",
+      "name_ar": "عبد الرزاق بن همام الصنعاني",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "ibn-abi-shayba",
+      "name_ar": "عبد الله بن محمد ابن أبي شيبة",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "tabarani",
+      "name_ar": "سليمان بن أحمد الطبراني",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "ibn-abi-hatim",
+      "name_ar": "عبد الرحمن بن محمد ابن أبي حاتم",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "muzzi",
+      "name_ar": "جمال الدين يوسف بن عبد الرحمن المزي",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "ibn-hajar",
+      "name_ar": "أحمد بن علي ابن حجر العسقلاني",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    },
+    {
+      "author_id": "zaylai",
+      "name_ar": "جمال الدين عبد الله بن يوسف الزيلعي",
+      "alternate_names": [],
+      "verification_status": "needs_review",
+      "verification_source_ids": []
+    }
+  ]
+}
